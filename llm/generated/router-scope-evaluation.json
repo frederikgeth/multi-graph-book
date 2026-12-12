@@ -885,7 +885,7 @@
     },
     "misconceptions": {
       "path": "llm/misconceptions.toml",
-      "sha256": "8d484a32a356c99fda0a64b99b300a7851261676743a081757f91ad104e0082b"
+      "sha256": "129bfc3ca01e4e6cfa32de72f9fc4d6596d4b2ba8c7b02bfe067419e6405e669"
     }
   },
   "purpose": "Router scope-gate measurement on synthetic paraphrases; not a deployment error-rate estimate.",

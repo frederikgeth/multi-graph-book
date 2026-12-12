@@ -2108,3 +2108,37 @@ reviewer = ""
 review_date = ""
 unresolved_issue = "The witness concerns the linear voltage model; AC error, injections outside the declared set, Wasserstein and ellipsoidal sets, three-phase coupling, and source-faithful reproduction of the published feeder studies are not covered here. Independent scientific review remains pending."
 
+
+[[claim]]
+claim_id = "TR-XFMR-CORE-001"
+exactness_object = "equation_identity"
+preservation_dimensions = ['terminal_behavior', 'phase_neutral']
+chapter = "docs/src/transformations/fixed-linear-transformer-factor-completion.md"
+claim_text = "A three-phase coil-coordinate core admittance Y=y_s*I+y_m*(J-I) has sequence admittances y1=y2=y_s-y_m and y0=y_s+2*y_m; identical uncoupled per-limb shunts (y_m=0) therefore force y0=y1, any other zero-sequence magnetizing admittance requires inter-limb coupling y_m=(y0-y1)/3, the matrix is passive exactly when Re(y0) and Re(y1) are non-negative, and a balanced positive-sequence excitation draws the same current whatever y0 is."
+status = "established_result"
+claim_type = "theorem"
+verification = "self-checked"
+evidence_type = "algebraic_derivation_with_executable_sequence_transform_check"
+citation_keys = []
+model_scope = "fixed linear phasor three-phase core admittances in coil coordinates that are invariant under cyclic permutation of the three limbs"
+assumptions = "symmetric limbs; linear magnetizing and core-loss behavior; the core admittance is placed across one winding's coils; the sequence transform is the unitary Fortescue matrix"
+reviewer = ""
+review_date = ""
+unresolved_issue = "The physical premise that a three-limb core-type unit has a zero-sequence magnetizing admittance much larger than its positive-sequence one, because the zero-sequence flux has no iron return path, is not yet supported by a verified citation in this book. Asymmetric limbs (the middle limb's shorter magnetic path), tank losses, and five-limb or shell cores are not covered. Independent review pending."
+
+[[claim]]
+claim_id = "TR-XFMR-CORE-002"
+exactness_object = "boundary_behavior"
+preservation_dimensions = ['terminal_behavior', 'phase_neutral', 'state']
+chapter = "docs/src/transformations/fixed-linear-transformer-factor-completion.md"
+claim_text = "For a 1:1 per-unit star-star unit without a delta winding, fed with balanced voltages at an unearthed primary star and supplying one phase-to-neutral load from a solidly earthed secondary star, the load sees the series impedance z+1/(3*y0), so in the declared fixture the loaded-phase voltage is 0.030 pu with a per-limb core (y0=y1) and 0.902 pu with a coupled core realizing the declared y0, while with the primary star earthed both give 0.989 pu."
+status = "established_result"
+claim_type = "empirical"
+verification = "self-checked"
+evidence_type = "closed_form_derivation_and_independent_direct_linear_solve"
+citation_keys = []
+model_scope = "fixed linear phasor star-star transformer in per unit with a stiff balanced primary source, magnetizing branch on the primary coils, no delta winding, and one phase-to-neutral impedance load"
+assumptions = "z=0.01+0.04j pu leakage per leg; y1=0.002-0.01j pu; declared y0=1/(0.1+1j) pu for the coupled core, an illustration rather than typical data; z_load=1 pu; secondary star solidly earthed"
+reviewer = ""
+review_date = ""
+unresolved_issue = "The fixture values are illustrations; the size of the difference for a real unit depends on its tested zero-sequence magnetizing impedance. Units with a delta winding, an impedance-earthed primary star, a weak source, or saturation are not covered. Independent review pending."

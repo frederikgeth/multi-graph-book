@@ -857,3 +857,63 @@ finding_codes = []
 related_finding_codes = []
 fixture_ids = []
 
+
+[[knowledge]]
+id = "PSK-000020"
+kind = "scope-boundary"
+title = "A per-limb magnetizing branch fixes the zero-sequence magnetizing admittance to the positive-sequence one"
+scientific_statement = "Identical uncoupled per-limb core shunts have equal zero-, positive- and negative-sequence magnetizing admittance, so they cannot represent a three-phase core whose zero-sequence magnetizing admittance differs, such as a three-limb core-type unit; a coil-coordinate core matrix realizes a declared y0 only with inter-limb coupling (y0-y1)/3, a balanced no-load test does not identify y0, and y0 decides the terminal voltages when zero-sequence current has no path other than the magnetizing branch, as for a star-star unit with an unearthed primary star and no delta winding, while it drops out when the primary star is earthed to a stiff source."
+scope = "Fixed linear phasor three-phase transformer core admittances in coil coordinates that are invariant under cyclic permutation of the limbs, and their effect on unbalanced steady-state terminal voltages."
+evidence_status = "established_result"
+does_not_establish = [
+  "The zero-sequence magnetizing admittance of any particular unit; it must come from a zero-sequence test or the manufacturer.",
+  "That a three-limb unit's y0 is much larger than its y1; that physical premise still needs a verified citation in this book.",
+  "How large the difference is when a delta winding, an impedance-earthed star, or a weak source provides part of the zero-sequence path.",
+  "That a cyclically symmetric core matrix models asymmetric limb lengths, tank losses, saturation, inrush, or five-limb and shell cores.",
+]
+
+[knowledge.book]
+claim_ids = ["TR-XFMR-CORE-001", "TR-XFMR-CORE-002"]
+misconception_ids = ["per-limb-core-shunt-covers-every-core"]
+certificate_ids = []
+counterexample_ids = []
+artifact_paths = ["experiments/generated/core-zero-sequence-witness.json"]
+source_paths = [
+  "docs/src/transformations/fixed-linear-transformer-factor-completion.md",
+  "experiments/transformations/CoreZeroSequenceWitness.jl",
+  "experiments/test/core_zero_sequence_witness.jl",
+]
+
+[knowledge.scope_boundary]
+established_within = "Exact sequence decomposition of a cyclically symmetric three-phase coil-coordinate core admittance, and the closed-form and directly solved loaded-phase voltage of a declared star-star fixture with an unearthed or earthed primary star."
+boundary_conditions = [
+  "The three limbs are interchangeable under cyclic permutation, so the core matrix is circulant.",
+  "The core is fixed and linear and is placed across one winding's coils.",
+  "The fixture has no delta winding, a stiff balanced source, and a single phase-to-neutral impedance load.",
+]
+outside_scope = [
+  "The physical value of a unit's zero-sequence magnetizing admittance and its relation to core construction.",
+  "Delta windings, impedance-earthed stars, weak sources, and multiple unbalanced loads.",
+  "Asymmetric limb lengths, tank losses, saturation, inrush, harmonics, and five-limb or shell cores.",
+]
+unsafe_extensions = [
+  "Using the no-load test's per-limb admittance as the zero-sequence magnetizing admittance of a three-limb unit.",
+  "Quoting the fixture's voltages as typical of real transformers.",
+  "Treating agreement under balanced conditions as evidence that the core form is right.",
+]
+required_evidence = [
+  "A verified citation or measurement for the zero-sequence magnetizing admittance of the core form being modeled.",
+  "A witness with a delta winding or impedance earthing before claiming the size of the effect there.",
+]
+reproducer_commands = [
+  "julia --project=experiments experiments/test/core_zero_sequence_witness.jl",
+  "julia --project=experiments experiments/run_core_zero_sequence_witness.jl",
+]
+review_status = "Self-checked by closed form and an independent direct linear solve; independent scientific review and a verified literature citation for the three-limb premise are pending."
+
+[knowledge.executable]
+implementation_status = "not_applicable"
+contract_ids = []
+finding_codes = []
+related_finding_codes = []
+fixture_ids = []

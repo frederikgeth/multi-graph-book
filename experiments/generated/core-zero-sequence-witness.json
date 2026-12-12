@@ -1,0 +1,113 @@
+{
+    "checks": {
+        "balanced_excitation_cannot_distinguish_cores": true,
+        "closed_form_matches_direct_solve": true,
+        "coupled_core_is_passive": true,
+        "coupled_core_realizes_declared_y0": true,
+        "earthed_primary_core_form_drops_out": true,
+        "unearthed_primary_core_form_decides_load_voltage": true,
+        "per_limb_core_has_equal_sequence_admittances": true
+    },
+    "model": {
+        "solves": "closed form z + 1/(3 y0) and a direct linear solve of the coil and terminal equations",
+        "core": "coil-coordinate admittance Y = y_s I + y_m (J - I) on the primary coils",
+        "per_limb_diagonal": "y_m = 0, so y0 = y1",
+        "source": "stiff balanced positive-sequence primary voltages",
+        "values": "declared illustrations, not typical data",
+        "unit": "three-phase star-star, 1:1 in per unit, no delta winding",
+        "secondary": "star solidly earthed; one phase-to-neutral impedance load on phase a",
+        "three_limb_coupled": "y_s = (y0 + 2 y1)/3, y_m = (y0 - y1)/3 with a declared y0"
+    },
+    "sequence_admittances": {
+        "per_limb_diagonal": {
+            "y1": {
+                "re": 0.002,
+                "im": -0.010000000000000002
+            },
+            "off_diagonal": 1.371419323662774e-18,
+            "y2": {
+                "re": 0.002,
+                "im": -0.010000000000000002
+            },
+            "y0": {
+                "re": 0.002000000000000001,
+                "im": -0.010000000000000004
+            }
+        },
+        "three_limb_coupled": {
+            "y1": {
+                "re": 0.001999999999999987,
+                "im": -0.010000000000000021
+            },
+            "off_diagonal": 1.1443916996305594e-16,
+            "y2": {
+                "re": 0.0019999999999999875,
+                "im": -0.010000000000000021
+            },
+            "y0": {
+                "re": 0.09900990099009904,
+                "im": -0.9900990099009903
+            }
+        }
+    },
+    "fixture_pu": {
+        "y1": {
+            "re": 0.002,
+            "im": -0.01
+        },
+        "y0_three_limb": {
+            "re": 0.09900990099009901,
+            "im": -0.9900990099009901
+        },
+        "z_load": {
+            "re": 1,
+            "im": 0
+        },
+        "z_leak": {
+            "re": 0.01,
+            "im": 0.04
+        }
+    },
+    "claim_id": "TR-XFMR-CORE-002",
+    "source_fixture": "core_zero_sequence_witness_v0.1.0",
+    "balanced_current_difference": 1.2247012598303362e-16,
+    "witness_id": "TR-XFMR-CORE-002",
+    "related_claim_ids": [
+        "TR-XFMR-CORE-001"
+    ],
+    "interpretation": "Identical uncoupled per-limb magnetizing shunts fix the zero-sequence magnetizing admittance equal to the positive-sequence one. With an unearthed primary star and no delta winding, a phase-to-neutral load sees the zero-sequence magnetizing impedance in series, so the per-limb model collapses the loaded-phase voltage where a coupled core with a larger y0 does not; with the primary star earthed to a stiff source the core form drops out. A balanced no-load excitation draws the same current from both cores.",
+    "rows": [
+        {
+            "direct_residual": 1.1102230246251565e-16,
+            "closed_form_minus_direct_pu": 2.9869505988083325e-16,
+            "loaded_phase_voltage_pu": 0.030360087996833988,
+            "primary_star_voltage_pu": 0.992350520065708,
+            "core_model": "per_limb_diagonal",
+            "primary_star": "unearthed"
+        },
+        {
+            "direct_residual": 2.4532694666933987e-18,
+            "closed_form_minus_direct_pu": 0,
+            "loaded_phase_voltage_pu": 0.9893234499974651,
+            "primary_star_voltage_pu": 0,
+            "core_model": "per_limb_diagonal",
+            "primary_star": "earthed"
+        },
+        {
+            "direct_residual": 2.7894008272968645e-16,
+            "closed_form_minus_direct_pu": 2.351490101248793e-16,
+            "loaded_phase_voltage_pu": 0.9024321737099774,
+            "primary_star_voltage_pu": 0.3023110367427678,
+            "core_model": "three_limb_coupled",
+            "primary_star": "unearthed"
+        },
+        {
+            "direct_residual": 0,
+            "closed_form_minus_direct_pu": 0,
+            "loaded_phase_voltage_pu": 0.9893234499974651,
+            "primary_star_voltage_pu": 0,
+            "core_model": "three_limb_coupled",
+            "primary_star": "earthed"
+        }
+    ]
+}

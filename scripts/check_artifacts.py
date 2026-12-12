@@ -35,6 +35,7 @@ BALANCED_TRANSMISSION_WITNESS = GENERATED / "balanced-transmission-witness.json"
 BALANCED_TRANSMISSION_REPRODUCTION = GENERATED / "balanced-transmission-independent-reproduction.json"
 KRON_WARD_SCENARIO = GENERATED / "kron-ward-scenario-comparison.json"
 ROBUST_OPTI_KRON = GENERATED / "robust-opti-kron-witness.json"
+CORE_ZERO_SEQUENCE = GENERATED / "core-zero-sequence-witness.json"
 CERTIFIED_APPROXIMATION = GENERATED / "certified-approximation-witness.json"
 NONLINEAR_WARD_WITNESS = GENERATED / "nonlinear-ward-witness.json"
 SOLVER_DIAGNOSTICS_CROSSWALK = GENERATED / "solver-diagnostics-crosswalk.json"
@@ -1033,6 +1034,21 @@ def main() -> int:
     ):
         if robust_ok.get("checks", {}).get(name) is not True:
             errors.append(f"robust Opti-KRON witness check failed: {name}")
+
+    core_z0 = load_json(CORE_ZERO_SEQUENCE)
+    if core_z0.get("claim_id") not in claim_ids or core_z0.get("witness_id") != "TR-XFMR-CORE-002":
+        errors.append("core zero-sequence witness uses an invalid claim or witness ID")
+    for name in (
+        "per_limb_core_has_equal_sequence_admittances",
+        "coupled_core_realizes_declared_y0",
+        "balanced_excitation_cannot_distinguish_cores",
+        "coupled_core_is_passive",
+        "closed_form_matches_direct_solve",
+        "unearthed_primary_core_form_decides_load_voltage",
+        "earthed_primary_core_form_drops_out",
+    ):
+        if core_z0.get("checks", {}).get(name) is not True:
+            errors.append(f"core zero-sequence witness check failed: {name}")
 
     approximation = load_json(CERTIFIED_APPROXIMATION)
     if approximation.get("claim_id") not in claim_ids or approximation.get("witness_id") != "TR-KRON-003":

@@ -117,7 +117,7 @@
     "schema_version": "0.6.0"
   },
   "book": {
-    "corpus_sha256": "6e70f6d8b87239d71b6db0ca11f1463a4c627a16a55d96fa4ab0cdcebae443fd",
+    "corpus_sha256": "19bbd6299021b71acb45c9cc10d90ba9fc113df79872d184f254a500da9549fb",
     "knowledge_ids": [
       "PSK-000001",
       "PSK-000002",
@@ -137,9 +137,10 @@
       "PSK-000016",
       "PSK-000017",
       "PSK-000018",
-      "PSK-000019"
+      "PSK-000019",
+      "PSK-000020"
     ],
-    "manifest_sha256": "d27948f30e4eab606f959c5aeb8b3c293e2281c9287de515bc334f698ad9c674",
+    "manifest_sha256": "1373d5708b864a8ecad388c17d8650d10a04e3c3439636070d2e334e915e4448",
     "release": {
       "external_reviewed_claims": 0,
       "independent_human_double_coding": false,
@@ -574,9 +575,14 @@
       "contracts": [],
       "implementation_status": "not_applicable",
       "repository": null
+    },
+    "PSK-000020": {
+      "contracts": [],
+      "implementation_status": "not_applicable",
+      "repository": null
     }
   },
   "pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-  "pair_sha256": "e4841896a7a1f8f6d3d81899cd0a62b0e9f36427b37c2f73c22072d5d7509753",
+  "pair_sha256": "e5e6a2582d32fe79b640fb480c1c8ead740fcc1deb193f487a2e05b4c1ab0e9a",
   "schema_version": "0.2.0"
 }

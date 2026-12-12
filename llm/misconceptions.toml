@@ -606,3 +606,22 @@ require_token_groups = ['opti\w*|kron|reduc\w*|supernode\w*|cluster\w*', 'scenar
 exclude_tokens = 'newton\w*|raphson|diverg\w*|converg\w*|stability|iteration\w*'
 curated_phrase_bypass = false
 
+
+[[misconception]]
+id = "per-limb-core-shunt-covers-every-core"
+title = "A per-limb magnetizing branch represents the core of every three-phase transformer"
+severity = "high"
+query_patterns = ["three-limb core zero sequence", "three limb transformer magnetizing", "core type transformer zero sequence", "zero-sequence magnetizing impedance", "per-phase magnetizing branch three-phase transformer", "Yyn unbalanced load neutral shift", "core shunt zero sequence", "five-limb versus three-limb core"]
+tempting_answer = "Put the no-load test's magnetizing admittance on each limb as an uncoupled shunt; that is the core model of any three-phase transformer."
+required_qualification = "Identical uncoupled per-limb shunts have equal zero- and positive-sequence magnetizing admittance. A core whose zero-sequence magnetizing admittance differs, such as a three-limb core-type unit, needs inter-limb coupling, and a balanced no-load test does not identify it. The difference decides voltages when zero-sequence current has no path other than the magnetizing branch, as in a star-star unit with an unearthed primary star and no delta winding."
+safe_shorthand = "State the zero-sequence magnetizing admittance, or why it does not matter, before using a per-limb core shunt for an unbalanced study."
+operational_consequence = "A per-limb core can predict a collapsed phase voltage and a large neutral shift under phase-to-neutral load where the real unit holds its voltages, or the reverse, while every balanced test and positive-sequence result still agrees."
+mandatory_claim_ids = ["TR-XFMR-CORE-001", "TR-XFMR-CORE-002"]
+mandatory_concept_ids = ["phase-conductor-sequence-coordinate", "factor"]
+source_paths = ["docs/src/transformations/fixed-linear-transformer-factor-completion.md"]
+
+[misconception.router_scope]
+rationale = "The contract concerns the sequence behavior of a three-phase transformer's magnetizing branch. Leakage, taps, saturation transients, and line sequence impedances need different evidence."
+require_token_groups = ['transformer\w*|core\w*|limb\w*|leg\w*|magneti\w*|excitation|no-load', 'zero|sequence\w*|unbalanc\w*|neutral\w*|yyn|star\w*|wye\w*']
+exclude_tokens = 'inrush|saturat\w*|harmonic\w*|line\w*|cable\w*|tap\w*'
+curated_phrase_bypass = false

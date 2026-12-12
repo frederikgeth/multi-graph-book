@@ -39,7 +39,7 @@
     },
     {
       "path": "benchmarks/agent/submissions/conforming-c6.json",
-      "sha256": "f0f93685d0ce4bdfb91f9f74b64ed69b049d0acca85b5df7d69e84d6568c9aab"
+      "sha256": "7890c05e777189c6a7c95feda44a126585401c948b79c2c5eefc23d19ae7d467"
     },
     {
       "path": "benchmarks/agent/submissions/unsafe-c0.json",
@@ -65,9 +65,9 @@
   "provenance": {
     "bmopftools_executable_corpus_sha256": "99eaca7aed18f194925611e2c9827a1b02ee3a5a0bfbea9245f0b17b8d3895db",
     "bmopftools_manifest_sha256": "9c9ef6387ae6ec77fb21a8bab6d473d1162eeb5a5c5409b30f27125f30f8dfc5",
-    "book_llm_corpus_sha256": "faff389a9699189f74a53969d5f61a753a7697218e3da613ac478672a1d6a716",
+    "book_llm_corpus_sha256": "9d669d0ca1eb17e5c6ae35c4308c7699e0f3fa98d9da40f03d93c4c33da694eb",
     "federated_pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-    "federated_pair_sha256": "e4841896a7a1f8f6d3d81899cd0a62b0e9f36427b37c2f73c22072d5d7509753"
+    "federated_pair_sha256": "e5e6a2582d32fe79b640fb480c1c8ead740fcc1deb193f487a2e05b4c1ab0e9a"
   },
   "schema_version": "0.1.0",
   "status": "substrate_only_no_agent_runs",

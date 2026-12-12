@@ -50,24 +50,26 @@
       "TR-XFMR-003",
       "TR-XFMR-004",
       "TR-XFMR-005",
-      "TR-XFMR-006"
+      "TR-XFMR-006",
+      "TR-XFMR-CORE-001",
+      "TR-XFMR-CORE-002"
     ],
-    "total": 124,
+    "total": 126,
     "verification": {
       "externally-reviewed": 0,
       "independently-implemented": 6,
-      "self-checked": 118
+      "self-checked": 120
     }
   },
   "knowledge": {
     "execution_status": {
       "implemented": 14,
-      "not_applicable": 5
+      "not_applicable": 6
     },
-    "total": 19
+    "total": 20
   },
   "misconceptions": {
-    "psk_linked": 19,
+    "psk_linked": 20,
     "psk_links": {
       "apparent-power-limit-implies-current-admissibility": [],
       "base-state-equivalent-is-globally-exact": [
@@ -105,6 +107,9 @@
       "one-universal-network-graph": [],
       "parallel-admittance-implies-decision-equivalence": [
         "PSK-000001"
+      ],
+      "per-limb-core-shunt-covers-every-core": [
+        "PSK-000020"
       ],
       "power-balance-enforces-kcl-at-zero-voltage": [],
       "primal-equivalence-preserves-raw-multipliers": [],
@@ -146,7 +151,7 @@
       ],
       "zero-parameter-means-absent-term": []
     },
-    "total": 38,
+    "total": 39,
     "unlinked_ids": [
       "apparent-power-limit-implies-current-admissibility",
       "constant-pf-capability-is-clipping",
@@ -169,12 +174,12 @@
       "zero-parameter-means-absent-term"
     ]
   },
-  "pair_sha256": "e4841896a7a1f8f6d3d81899cd0a62b0e9f36427b37c2f73c22072d5d7509753",
+  "pair_sha256": "e5e6a2582d32fe79b640fb480c1c8ead740fcc1deb193f487a2e05b4c1ab0e9a",
   "schema_version": "1.0.0",
   "source_sha256": {
-    "claims/claims.toml": "505e916e16cb14b101a7aa328cfb4e439ec0b888c26c0e15e995da9467854fdb",
-    "generated/federated-knowledge-pair-manifest.json": "48ecf35cf7e59cc9f120c2f1e6a94ab982f635b91dc217482b416b5df3e48eca",
-    "knowledge/psk.toml": "73e48d683f0eaf2c476fb8f9464a2920a19172a39b090639b4766d2f1c162398",
-    "llm/misconceptions.toml": "8d484a32a356c99fda0a64b99b300a7851261676743a081757f91ad104e0082b"
+    "claims/claims.toml": "19be554c8b5107c35bae9b450bb5ee7fa8ddf85c12dd945aa6d49bcef4b6a1cd",
+    "generated/federated-knowledge-pair-manifest.json": "4d60013742eea437518a85864e423245e3da85d02d7c4add27706512db3072dd",
+    "knowledge/psk.toml": "9e24e20af8f63255e98aa48a0c1cdc7bb2a81678b989d162002a6d212275380f",
+    "llm/misconceptions.toml": "129bfc3ca01e4e6cfa32de72f9fc4d6596d4b2ba8c7b02bfe067419e6405e669"
   }
 }
