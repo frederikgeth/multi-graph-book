@@ -1,13 +1,13 @@
 # [Knowledge-base indexes](@id knowledge-base-index)
 
-<!-- generated-from claims/claims.toml sha256:505e916e16cb14b101a7aa328cfb4e439ec0b888c26c0e15e995da9467854fdb -->
+<!-- generated-from claims/claims.toml sha256:19be554c8b5107c35bae9b450bb5ee7fa8ddf85c12dd945aa6d49bcef4b6a1cd -->
 This page is generated from `claims/claims.toml` and the JSON artifacts under
 `experiments/generated/`. It is the HTML knowledge base's retrieval layer; the curated
 PDF route does not attempt to reproduce these indexes as a linear chapter sequence.
 For a compact visual summary of notation, terminology distinctions, coverage gaps, and
 verification state, see the [evidence map and verification summary](evidence-map.md).
 
-**Indexed claims:** 124
+**Indexed claims:** 126
 **Indexed chapters:** 51
 
 ## Claims by type
@@ -32,7 +32,7 @@ verification state, see the [evidence map and verification summary](evidence-map
 | `TOPOLOGY-001` — For a fixed switch state, topological nodes are the connected components of the closed-switch connectivity graph; compiling them into bus--branch buses is a state-conditioned quotient that requires provenance and does not preserve switching decisions by itself. | [Node--breaker, bus--breaker, and topology processing](../foundations/node-breaker-topology-processing.md) | `self-checked` |
 | `TRANSFORM-SEM-001` — Transformation certificates should distinguish typed structure, constitutive behaviour, decision semantics, and provenance; a structure-changing rewrite may remain exact for a narrower observation family only when its forgotten information, target closure, and recovery or constraint maps are declared. | [Transformation semantics and register](../foundations/transformation-semantics-register.md) | `self-checked` |
 
-### `empirical` (43)
+### `empirical` (44)
 
 | Claim | Chapter | Verification |
 | --- | --- | --- |
@@ -79,6 +79,7 @@ verification state, see the [evidence map and verification summary](evidence-map
 | `TR-XFMR-008` — In the recorded 11-terminal WYE/WYE/DELTA tap case, a phase-selective unbalanced second scenario can be handled without collapsing the transformer or its phase identities: exact enumeration of the nine ordered tap pairs preserves branch completeness and exposes the per-phase scenario directions explicitly. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `self-checked` |
 | `TR-XFMR-009` — For the recorded 11-terminal WYE/WYE/DELTA case, a three-scenario phase-selective tap path can be enumerated exactly over the 3^3 ordered tap triples, with consecutive tap movement charged explicitly and each scenario retaining its own phase directions. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `independently-implemented` |
 | `TR-XFMR-010` — In the recorded three-scenario tap path, enumerating all 27 ordered tap triples and then applying an explicit at-most-one-movement policy leaves 15 admissible branches; the policy is a decision constraint and must not be inferred from the unconstrained best path. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `independently-implemented` |
+| `TR-XFMR-CORE-002` — For a 1:1 per-unit star-star unit without a delta winding, fed with balanced voltages at an unearthed primary star and supplying one phase-to-neutral load from a solidly earthed secondary star, the load sees the series impedance z+1/(3*y0), so in the declared fixture the loaded-phase voltage is 0.030 pu with a per-limb core (y0=y1) and 0.902 pu with a coupled core realizing the declared y0, while with the primary star earthed both give 0.989 pu. | [Fixed-linear transformer factor completion](../transformations/fixed-linear-transformer-factor-completion.md) | `self-checked` |
 
 ### `practice` (5)
 
@@ -103,7 +104,7 @@ verification state, see the [evidence map and verification summary](evidence-map
 | `COUPLED-CORRIDOR-001` — Physically parallel line sections need not be parallel in the bus multigraph; a source model can retain stable line assets plus oriented section-to-section coupling records, with each connected coupling group compiling into one joint electrical factor before inversion or nodal stamping. | [A coupled multi-voltage corridor](../cases/coupled-multivoltage-corridor.md) | `self-checked` |
 | `TRANSFORM-CATALOG-001` — The guarded-normalization catalogue treats coordinate normalization, series elimination, parallel bundling, switch contraction, multiwinding compilation, and rooted-tree views as distinct rule families whose acceptance depends on declared closure, recovery, constraint, and provenance guards. | [Guarded normalization rules](../transformations/guarded-normalization.md) | `self-checked` |
 
-### `theorem` (53)
+### `theorem` (54)
 
 | Claim | Chapter | Verification |
 | --- | --- | --- |
@@ -160,12 +161,13 @@ verification state, see the [evidence map and verification summary](evidence-map
 | `TR-XFMR-004` — A fixed linear transformer completion with declared voltage transfer T, leakage map B=T*A, excitation placement S, and transformer-internal grounding has terminal admittance Ycomplete=B^H*Ycoil*B+S^T*Y0*S+Yground; the power-dual and component-current recovery maps preserve the declared leakage-path limits, while adjustable transfers must remain parameterized decision factors. | [Fixed-linear transformer factor completion](../transformations/fixed-linear-transformer-factor-completion.md) | `self-checked` |
 | `TR-XFMR-005` — A continuous or discrete scalar winding tap compiles exactly as a retained parameterized transformer factor when coefficient_xkc(tap)=tap*base_coefficient_xkc and the decision identity and domain are mapped identically; freezing the tap at its start value is generally only an inner restriction, and in the recorded discrete witness it loses the 1.05 optimum and increases the winding-current objective by 671.060 A. | [Parameterized transformer tap decisions](../transformations/parameterized-transformer-tap-decisions.md) | `self-checked` |
 | `TR-XFMR-006` — A retained finite scalar transformer tap factor embeds exactly into unchanged multiconductor AC voltage, KCL, power-balance, voltage-limit, and recovered leakage-current constraints by pointwise evaluation; in the recorded 11-terminal WYE/WYE/DELTA case, direct source and parameterized target subproblems agree at all three taps, select 0.95 with served fraction 1.2305865, and freezing the 1.00 start loses 0.0601126 served fraction (0.090169 MW). | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `self-checked` |
+| `TR-XFMR-CORE-001` — A three-phase coil-coordinate core admittance Y=y_s*I+y_m*(J-I) has sequence admittances y1=y2=y_s-y_m and y0=y_s+2*y_m; identical uncoupled per-limb shunts (y_m=0) therefore force y0=y1, any other zero-sequence magnetizing admittance requires inter-limb coupling y_m=(y0-y1)/3, the matrix is passive exactly when Re(y0) and Re(y1) are non-negative, and a balanced positive-sequence excitation draws the same current whatever y0 is. | [Fixed-linear transformer factor completion](../transformations/fixed-linear-transformer-factor-completion.md) | `self-checked` |
 
 ## Claims by verification state
 
 | Verification | Claims |
 | --- | ---: |
-| `self-checked` | 118 |
+| `self-checked` | 120 |
 | `independently-implemented` | 6 |
 | `externally-reviewed` | 0 |
 
@@ -293,6 +295,8 @@ verification state, see the [evidence map and verification summary](evidence-map
 | `TR-XFMR-008` | This is a finite local witness, not a global unbalanced OPF guarantee; extend the contract to richer multiwinding controls, topology decisions, and independently assembled physical models. |
 | `TR-XFMR-009` | This remains a finite local path witness, not a global unbalanced multi-period OPF guarantee; extend to richer controls, topology decisions, switching operation limits, and independently assembled physical models. |
 | `TR-XFMR-010` | Extend operation-count, dwell-time, deadband, and switching-cost semantics to richer multiwinding controls and globally certified multi-period OPF models. |
+| `TR-XFMR-CORE-001` | The physical premise that a three-limb core-type unit has a zero-sequence magnetizing admittance much larger than its positive-sequence one, because the zero-sequence flux has no iron return path, is not yet supported by a verified citation in this book. Asymmetric limbs (the middle limb's shorter magnetic path), tank losses, and five-limb or shell cores are not covered. Independent review pending. |
+| `TR-XFMR-CORE-002` | The fixture values are illustrations; the size of the difference for a real unit depends on its tested zero-sequence magnetizing impedance. Units with a delta winding, an impedance-earthed primary star, a weak source, or saturation are not covered. Independent review pending. |
 | `TRANSFORM-CATALOG-001` | Attach executable certificates to the remaining catalogue rows and review rewrite-system termination, critical-pair, and confluence conditions. |
 | `TRANSFORM-SEM-001` | Add independently reviewed formal signatures for closure and composition across larger transformation families. |
 | `VOCAB-BRIDGE-001` | Obtain terminology review from representatives of power engineering, software and network data, mathematical modelling, graph theory, and graph machine learning. |
@@ -303,7 +307,7 @@ These retrieval facets are provisional and path-derived. They are navigation aid
 additional verification labels; explicit facet fields can replace them when the claims
 schema is normalised.
 
-### `decision-cases` (41)
+### `decision-cases` (43)
 
 | Claim | Chapter | Type |
 | --- | --- | --- |
@@ -348,6 +352,8 @@ schema is normalised.
 | `TR-XFMR-008` — In the recorded 11-terminal WYE/WYE/DELTA tap case, a phase-selective unbalanced second scenario can be handled without collapsing the transformer or its phase identities: exact enumeration of the nine ordered tap pairs preserves branch completeness and exposes the per-phase scenario directions explicitly. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `empirical` |
 | `TR-XFMR-009` — For the recorded 11-terminal WYE/WYE/DELTA case, a three-scenario phase-selective tap path can be enumerated exactly over the 3^3 ordered tap triples, with consecutive tap movement charged explicitly and each scenario retaining its own phase directions. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `empirical` |
 | `TR-XFMR-010` — In the recorded three-scenario tap path, enumerating all 27 ordered tap triples and then applying an explicit at-most-one-movement policy leaves 15 admissible branches; the policy is a decision constraint and must not be inferred from the unconstrained best path. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `empirical` |
+| `TR-XFMR-CORE-001` — A three-phase coil-coordinate core admittance Y=y_s*I+y_m*(J-I) has sequence admittances y1=y2=y_s-y_m and y0=y_s+2*y_m; identical uncoupled per-limb shunts (y_m=0) therefore force y0=y1, any other zero-sequence magnetizing admittance requires inter-limb coupling y_m=(y0-y1)/3, the matrix is passive exactly when Re(y0) and Re(y1) are non-negative, and a balanced positive-sequence excitation draws the same current whatever y0 is. | [Fixed-linear transformer factor completion](../transformations/fixed-linear-transformer-factor-completion.md) | `theorem` |
+| `TR-XFMR-CORE-002` — For a 1:1 per-unit star-star unit without a delta winding, fed with balanced voltages at an unearthed primary star and supplying one phase-to-neutral load from a solidly earthed secondary star, the load sees the series impedance z+1/(3*y0), so in the declared fixture the loaded-phase voltage is 0.030 pu with a per-limb core (y0=y1) and 0.902 pu with a coupled core realizing the declared y0, while with the primary star earthed both give 0.989 pu. | [Fixed-linear transformer factor completion](../transformations/fixed-linear-transformer-factor-completion.md) | `empirical` |
 
 ### `general` (3)
 
@@ -513,7 +519,7 @@ schema is normalised.
 | `LIT-PAR-001` — For fixed scalar AC pi-line models on common endpoints, dominance of normalized squared member currents for all endpoint voltages certifies a redundant current limit; with apparent-power ratings the shared terminal-voltage magnitude cancels in the comparison, giving a sufficient redundancy test using auxiliary quadratic sets, not the original apparent-power feasible regions. Checking both terminals certifies removal of both directional limits without aggregating members. | [A plausible model gives the wrong answer](../start/first-failure-parallel-branches.md) | `theorem` |
 | `PRACTICE-ARCH-001` — The representation implementation record keeps public API maturity, fixture coverage, direct-versus-related evidence, and not-yet-tested rows separate from the normative mathematical representation definitions. | [Representation implementation record](../literature/representation-implementation-record.md) | `practice` |
 
-### `transformations` (46)
+### `transformations` (48)
 
 | Claim | Chapter | Type |
 | --- | --- | --- |
@@ -562,6 +568,8 @@ schema is normalised.
 | `TR-XFMR-008` — In the recorded 11-terminal WYE/WYE/DELTA tap case, a phase-selective unbalanced second scenario can be handled without collapsing the transformer or its phase identities: exact enumeration of the nine ordered tap pairs preserves branch completeness and exposes the per-phase scenario directions explicitly. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `empirical` |
 | `TR-XFMR-009` — For the recorded 11-terminal WYE/WYE/DELTA case, a three-scenario phase-selective tap path can be enumerated exactly over the 3^3 ordered tap triples, with consecutive tap movement charged explicitly and each scenario retaining its own phase directions. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `empirical` |
 | `TR-XFMR-010` — In the recorded three-scenario tap path, enumerating all 27 ordered tap triples and then applying an explicit at-most-one-movement policy leaves 15 admissible branches; the policy is a decision constraint and must not be inferred from the unconstrained best path. | [Transformer tap AC decision case](../cases/transformer-tap-ac-decision.md) | `empirical` |
+| `TR-XFMR-CORE-001` — A three-phase coil-coordinate core admittance Y=y_s*I+y_m*(J-I) has sequence admittances y1=y2=y_s-y_m and y0=y_s+2*y_m; identical uncoupled per-limb shunts (y_m=0) therefore force y0=y1, any other zero-sequence magnetizing admittance requires inter-limb coupling y_m=(y0-y1)/3, the matrix is passive exactly when Re(y0) and Re(y1) are non-negative, and a balanced positive-sequence excitation draws the same current whatever y0 is. | [Fixed-linear transformer factor completion](../transformations/fixed-linear-transformer-factor-completion.md) | `theorem` |
+| `TR-XFMR-CORE-002` — For a 1:1 per-unit star-star unit without a delta winding, fed with balanced voltages at an unearthed primary star and supplying one phase-to-neutral load from a solidly earthed secondary star, the load sees the series impedance z+1/(3*y0), so in the declared fixture the loaded-phase voltage is 0.030 pu with a per-limb core (y0=y1) and 0.902 pu with a coupled core realizing the declared y0, while with the primary star earthed both give 0.989 pu. | [Fixed-linear transformer factor completion](../transformations/fixed-linear-transformer-factor-completion.md) | `empirical` |
 | `TRANSFORM-CATALOG-001` — The guarded-normalization catalogue treats coordinate normalization, series elimination, parallel bundling, switch contraction, multiwinding compilation, and rooted-tree views as distinct rule families whose acceptance depends on declared closure, recovery, constraint, and provenance guards. | [Guarded normalization rules](../transformations/guarded-normalization.md) | `proposal` |
 
 ## Generated artifacts
@@ -582,6 +590,7 @@ schema is normalised.
 | `connection-map-independent-reproduction.json` | `LOAD-CONNECTION-001` — generated evidence |
 | `coordinate-normalization-certificate.json` | `TR-COORD-001` — generated evidence |
 | `coordinate-series-composition-certificate.json` | `TR-COMP-001` — generated evidence |
+| `core-zero-sequence-witness.json` | `TR-XFMR-CORE-002` — core_zero_sequence_witness_v0.1.0 |
 | `coupled-corridor-lattice-witness.json` | `COUPLED-CORRIDOR-002` — two reciprocal fixed-linear scalar series sections on four retained terminal-voltage coordinates |
 | `data-model-crosswalk-witness.json` | `DATA-XWALK-001` — data/running-network/v0.1.0.json |
 | `degree-two-series-certificate.json` | `TR-SER-001` — generated evidence |

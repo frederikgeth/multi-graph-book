@@ -4,8 +4,8 @@
 
 **Status:** `pass`<br>
 **Corpus:** `multi-graph-book-mgb-2026-08-17-internal-rc`<br>
-**Corpus hash:** `faff389a9699189f74a53969d5f61a753a7697218e3da613ac478672a1d6a716`<br>
-**Cases:** 120
+**Corpus hash:** `9d669d0ca1eb17e5c6ae35c4308c7699e0f3fa98d9da40f03d93c4c33da694eb`<br>
+**Cases:** 123
 
 This report separates ordinary lexical ranking from qualification-aware contract expansion.
 The latter is permitted to add mandatory claims and concepts only after the query router identifies
@@ -16,12 +16,12 @@ a curated dangerous-shortcut contract. The character n-gram path is a reproducib
 | Measure | Result | Release gate? |
 | --- | ---: | --- |
 | Misconception top-1 routing accuracy | 100.0% | yes |
-| Open-corpus lexical evidence recall@5 | 28.3% | diagnostic |
-| Open-corpus lexical evidence recall@10 | 34.2% | diagnostic |
+| Open-corpus lexical evidence recall@5 | 28.9% | diagnostic |
+| Open-corpus lexical evidence recall@10 | 34.6% | diagnostic |
 | Open-corpus complete evidence@10 | 0.8% | diagnostic |
-| Evidence-only lexical recall@5 | 36.1% | diagnostic |
+| Evidence-only lexical recall@5 | 36.4% | diagnostic |
 | Evidence-only lexical recall@10 | 41.6% | diagnostic |
-| Evidence-only complete evidence@10 | 1.7% | diagnostic |
+| Evidence-only complete evidence@10 | 1.6% | diagnostic |
 | Contract-expanded mandatory-record recall | 100.0% | yes |
 | Complete contract packets | 100.0% | yes |
 | Packets with qualification, failure, shorthand, and scope | 100.0% | yes |
@@ -44,9 +44,9 @@ the question count must not be treated as that many independent observations.
 | Method | Recall@5 | Recall@10 | Complete@10 | Complete cases | Zero-recall cases | MRR@20 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `lexical` | 33.0% | 43.2% | 0.0% | 0/33 | 6/33 | 0.192 |
-| `char_tfidf` | 34.6% | 43.3% | 0.0% | 0/33 | 7/33 | 0.217 |
+| `char_tfidf` | 33.4% | 43.3% | 0.0% | 0/33 | 7/33 | 0.217 |
 | `hybrid` | 35.6% | 46.6% | 0.0% | 0/33 | 5/33 | 0.212 |
-| `graph` | 36.6% | 58.4% | 18.2% | 6/33 | 3/33 | 0.247 |
+| `graph` | 37.6% | 58.9% | 18.2% | 6/33 | 3/33 | 0.249 |
 
 Held-out contract-router firing: **22/33 (66.7%)**; release floor: **66.7%**.
 Expected-contract top-1 agreement: **20/33 (60.6%)**; this remains diagnostic because the set is synthetic and clustered.
@@ -94,9 +94,9 @@ Graph versus hybrid complete@10: **6/33** versus **0/33**.
 
 | Audience | Cases | Route top-1 | Lexical recall@10 | Contract recall |
 | --- | ---: | ---: | ---: | ---: |
-| `power_engineer` | 40 | 100.0% | 42.7% | 100.0% |
-| `software_engineer` | 40 | 100.0% | 39.5% | 100.0% |
-| `student` | 40 | 100.0% | 42.7% | 100.0% |
+| `power_engineer` | 41 | 100.0% | 42.8% | 100.0% |
+| `software_engineer` | 41 | 100.0% | 39.8% | 100.0% |
+| `student` | 41 | 100.0% | 42.3% | 100.0% |
 
 ## Case results
 
@@ -162,7 +162,7 @@ Graph versus hybrid complete@10: **6/33** versus **0/33**.
 | `EVAL-FEASIBILITY-WITNESS-STUDENT` | `student` | `complete-feasibility-status-is-enough` | 25.0% | yes |
 | `EVAL-FEASIBILITY-WITNESS-SOFTWARE` | `software_engineer` | `complete-feasibility-status-is-enough` | 25.0% | yes |
 | `EVAL-FEASIBILITY-WITNESS-POWER` | `power_engineer` | `complete-feasibility-status-is-enough` | 25.0% | yes |
-| `EVAL-UNIT-BASE-STUDENT` | `student` | `unit-base-metadata-is-equivalence` | 50.0% | yes |
+| `EVAL-UNIT-BASE-STUDENT` | `student` | `unit-base-metadata-is-equivalence` | 25.0% | yes |
 | `EVAL-UNIT-BASE-SOFTWARE` | `software_engineer` | `unit-base-metadata-is-equivalence` | 50.0% | yes |
 | `EVAL-UNIT-BASE-POWER` | `power_engineer` | `unit-base-metadata-is-equivalence` | 50.0% | yes |
 | `EVAL-NEURAL-NEGATIVE-STUDENT` | `student` | `generic-neural-retrieval-is-automatically-better` | 50.0% | yes |
@@ -222,6 +222,9 @@ Graph versus hybrid complete@10: **6/33** versus **0/33**.
 | `EVAL-PF-CLIP-STUDENT` | `student` | `constant-pf-capability-is-clipping` | 33.3% | yes |
 | `EVAL-PF-CLIP-SOFTWARE` | `software_engineer` | `constant-pf-capability-is-clipping` | 66.7% | yes |
 | `EVAL-PF-CLIP-POWER` | `power_engineer` | `constant-pf-capability-is-clipping` | 33.3% | yes |
+| `EVAL-CORE-Z0-STUDENT` | `student` | `per-limb-core-shunt-covers-every-core` | 50.0% | yes |
+| `EVAL-CORE-Z0-SOFTWARE` | `software_engineer` | `per-limb-core-shunt-covers-every-core` | 50.0% | yes |
+| `EVAL-CORE-Z0-POWER` | `power_engineer` | `per-limb-core-shunt-covers-every-core` | 50.0% | yes |
 
 ## Interpretation and next boundary
 

@@ -27,9 +27,9 @@
           "concept:equivalence-exactness-preservation",
           "claim:ARCH-NODAL-001",
           "claim:FORMULATION-NODAL-002",
+          "concept:factor",
           "concept:graph-topology-adjacency",
           "claim:FORMULATION-Y-SPLIT-001",
-          "concept:factor",
           "claim:ARCH-SUPPORT-001",
           "concept:nodal-operator-alias",
           "claim:FORMULATION-ZERO-001",
@@ -386,15 +386,15 @@
         "recall_at_10": 0.25,
         "top_10": [
           "concept:equivalence-exactness-preservation",
+          "claim:GROUND-SCOPE-001",
+          "concept:factor",
           "claim:TR-KRON-NEUTRAL-002",
           "claim:TR-KRON-NEUTRAL-003",
-          "claim:GROUND-SCOPE-001",
           "claim:TR-KRON-NEUTRAL-004",
           "claim:TR-KRON-FIVE-001",
           "claim:TR-KRON-NEUTRAL-001",
           "claim:TR-KRON-NEUTRAL-005",
-          "claim:TR-KRON-NEUTRAL-006",
-          "claim:TR-KRON-NEUTRAL-008"
+          "claim:TR-KRON-NEUTRAL-006"
         ]
       },
       "hybrid": {
@@ -477,11 +477,11 @@
           "claim:TR-SER-002",
           "claim:IMPEDANCE-LADDER-001",
           "claim:TR-PAR-001",
-          "claim:FORMULATION-NODAL-003",
           "claim:ARCH-LOWER-002",
+          "claim:FORMULATION-NODAL-003",
           "claim:TOPOLOGY-001",
-          "claim:LIMIT-VUF-001",
-          "claim:TR-GRAPH-002"
+          "claim:TR-XFMR-CORE-001",
+          "claim:LIMIT-VUF-001"
         ]
       },
       "lexical": {
@@ -605,15 +605,15 @@
         "recall_at_10": null,
         "top_10": [
           "claim:TR-KRON-NEUTRAL-007",
+          "claim:TR-XFMR-CORE-002",
           "claim:NUMERICAL-001",
           "claim:AU-CARSON-001",
+          "claim:TR-XFMR-CORE-001",
           "claim:TR-KRON-FIVE-001",
           "claim:TR-KRON-NEUTRAL-001",
           "claim:TR-KRON-NEUTRAL-004",
           "claim:TR-KRON-NEUTRAL-003",
-          "claim:TR-KRON-NEUTRAL-002",
-          "concept:element-edge-relation",
-          "claim:TR-KRON-NEUTRAL-005"
+          "claim:TR-KRON-NEUTRAL-002"
         ]
       },
       "lexical": {
@@ -725,8 +725,8 @@
           "claim:FORMULATION-ZERO-001",
           "concept:element-edge-relation",
           "concept:graph-topology-adjacency",
-          "concept:parallel",
-          "concept:ground-neutral-reference"
+          "concept:ground-neutral-reference",
+          "concept:parallel"
         ]
       },
       "hybrid": {
@@ -789,12 +789,12 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:flow-current-power-message",
-          "concept:rating-limit-constraint",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:rating-limit-constraint",
           "concept:element-edge-relation",
           "claim:FORMULATION-ZERO-001",
-          "concept:parallel",
           "concept:factor",
+          "concept:parallel",
           "concept:object-node-interface",
           "claim:PRACTICE-SHORT-001"
         ]
@@ -826,8 +826,8 @@
           "claim:FORMULATION-PORT-001",
           "claim:ARCH-SURGERY-002",
           "claim:FORMULATION-NODAL-001",
-          "claim:LIMIT-NEUTRAL-001",
           "claim:TR-GRAPH-001",
+          "claim:LIMIT-NEUTRAL-001",
           "claim:LIMIT-CONVEXITY-001"
         ]
       },
@@ -877,8 +877,8 @@
           "claim:GROUND-SCOPE-001",
           "claim:FORMULATION-ZERO-001",
           "claim:TR-KRON-NEUTRAL-002",
-          "claim:TR-KRON-NEUTRAL-005",
           "claim:TR-KRON-NEUTRAL-003",
+          "claim:TR-KRON-NEUTRAL-005",
           "claim:TR-KRON-NEUTRAL-006",
           "claim:GROUND-SCOPE-002",
           "claim:LIMIT-NEUTRAL-001",
@@ -949,10 +949,10 @@
           "claim:TR-XFMR-006",
           "claim:NUMERICAL-004",
           "claim:TR-NEG-001",
-          "claim:LIMIT-CONVEXITY-001",
           "claim:LOAD-CONNECTION-002",
+          "claim:LIMIT-CONVEXITY-001",
           "claim:TR-OPTIKRON-ROBUST-001",
-          "claim:FORMULATION-PORT-001"
+          "claim:LIMIT-VUF-001"
         ]
       },
       "lexical": {
@@ -996,18 +996,18 @@
       "expected_status": "qualified",
       "graph": {
         "complete_at_10": false,
-        "recall_at_10": 0.75,
+        "recall_at_10": 0.25,
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "claim:TR-KRON-NEUTRAL-007",
+          "concept:factor",
           "claim:TR-KRON-NEUTRAL-004",
           "claim:TR-KRON-NEUTRAL-005",
           "claim:TR-KRON-002",
           "claim:TR-KRON-FIVE-002",
-          "concept:rating-limit-constraint",
           "claim:TR-KRON-NEUTRAL-003",
-          "claim:FORMULATION-ZERO-001",
-          "claim:PRACTICE-SHORT-001"
+          "claim:TR-KRON-NEUTRAL-001",
+          "claim:TR-KRON-NEUTRAL-002"
         ]
       },
       "hybrid": {
@@ -1090,8 +1090,8 @@
           "claim:KERNEL-OBSERVATION-001",
           "claim:TOPOLOGY-001",
           "claim:ARCH-PORT-002",
-          "claim:FORMULATION-NODAL-001",
           "claim:FORMULATION-PORT-001",
+          "claim:FORMULATION-NODAL-001",
           "claim:ARCH-DEGENERACY-001",
           "claim:GROUND-SCOPE-002",
           "claim:FORMULATION-ZERO-001"
@@ -1213,8 +1213,8 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
-          "claim:PRACTICE-SHORT-001",
           "concept:factor",
+          "claim:PRACTICE-SHORT-001",
           "claim:FORMULATION-ZERO-001",
           "claim:PRACTICE-REUSE-001",
           "claim:PRACTICE-UPDATE-001",
@@ -1283,14 +1283,14 @@
         "recall_at_10": 0.75,
         "top_10": [
           "concept:equivalence-exactness-preservation",
-          "concept:flow-current-power-message",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:flow-current-power-message",
           "concept:rating-limit-constraint",
           "concept:parallel",
           "concept:factor",
-          "concept:element-edge-relation",
           "concept:object-node-interface",
           "concept:direction-orientation-hierarchy",
+          "concept:element-edge-relation",
           "claim:FORMULATION-ZERO-001"
         ]
       },
@@ -1345,11 +1345,11 @@
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
           "concept:factor",
+          "concept:phase-conductor-sequence-coordinate",
           "claim:FORMULATION-ZERO-001",
           "claim:TR-XFMR-006",
           "claim:PRACTICE-SHORT-001",
           "concept:flow-current-power-message",
-          "concept:phase-conductor-sequence-coordinate",
           "claim:TR-XFMR-007",
           "claim:TR-XFMR-008"
         ]
@@ -1366,8 +1366,8 @@
           "claim:ARCH-RECOVERY-003",
           "claim:TR-XFMR-003",
           "claim:TR-XFMR-007",
-          "claim:KERNEL-OBSERVATION-001",
-          "claim:FORMULATION-PORT-001"
+          "claim:FORMULATION-PORT-001",
+          "claim:KERNEL-OBSERVATION-001"
         ]
       },
       "lexical": {
@@ -1383,7 +1383,7 @@
           "claim:TR-XFMR-007",
           "claim:KERNEL-OBSERVATION-001",
           "claim:LOAD-CONNECTION-002",
-          "claim:TR-XFMR-008"
+          "claim:TR-XFMR-CORE-002"
         ]
       },
       "mandatory_record_recall": null,
@@ -1403,31 +1403,31 @@
         "recall_at_10": null,
         "top_10": [
           "concept:equivalence-exactness-preservation",
-          "concept:rating-limit-constraint",
           "concept:factor",
+          "concept:rating-limit-constraint",
+          "concept:phase-conductor-sequence-coordinate",
           "concept:flow-current-power-message",
           "claim:LOAD-CONNECTION-002",
+          "claim:TR-XFMR-004",
           "claim:FORMULATION-ZERO-001",
-          "concept:phase-conductor-sequence-coordinate",
           "claim:LOAD-DECISION-001",
-          "claim:TR-XFMR-006",
-          "claim:PRACTICE-SHORT-001"
+          "claim:TR-XFMR-006"
         ]
       },
       "hybrid": {
         "complete_at_10": null,
         "recall_at_10": null,
         "top_10": [
-          "claim:LOAD-CONNECTION-002",
           "claim:TR-XFMR-001",
+          "claim:LOAD-CONNECTION-002",
           "claim:TR-XFMR-003",
-          "claim:ARCH-SURGERY-002",
           "claim:KERNEL-OBSERVATION-001",
           "claim:FORMULATION-PORT-001",
+          "claim:ARCH-SURGERY-002",
           "claim:TR-XFMR-004",
+          "claim:TR-XFMR-CORE-002",
           "claim:ARCH-LOWER-002",
-          "claim:TR-XFMR-006",
-          "claim:TR-XFMR-007"
+          "claim:TR-XFMR-CORE-001"
         ]
       },
       "lexical": {
@@ -1439,11 +1439,11 @@
           "claim:TR-XFMR-003",
           "claim:KERNEL-OBSERVATION-001",
           "claim:FORMULATION-PORT-001",
+          "claim:TR-XFMR-CORE-002",
           "claim:TR-XFMR-004",
+          "claim:TR-XFMR-CORE-001",
           "claim:ARCH-SURGERY-002",
-          "claim:TR-XFMR-007",
-          "claim:TR-XFMR-006",
-          "claim:ARCH-LOWER-002"
+          "claim:TR-XFMR-007"
         ]
       },
       "mandatory_record_recall": null,
@@ -1463,15 +1463,15 @@
         "recall_at_10": null,
         "top_10": [
           "concept:equivalence-exactness-preservation",
-          "concept:flow-current-power-message",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:flow-current-power-message",
+          "concept:factor",
           "concept:parallel",
           "concept:object-node-interface",
-          "concept:rating-limit-constraint",
           "concept:element-edge-relation",
-          "concept:factor",
+          "concept:rating-limit-constraint",
           "concept:direction-orientation-hierarchy",
-          "concept:ground-neutral-reference"
+          "claim:LOAD-CONNECTION-002"
         ]
       },
       "hybrid": {
@@ -1487,7 +1487,7 @@
           "claim:TRANSFORM-CATALOG-001",
           "claim:TR-XFMR-003",
           "claim:ARCH-PORT-001",
-          "claim:GROUND-SCOPE-004"
+          "claim:ARCH-PORT-002"
         ]
       },
       "lexical": {
@@ -1524,10 +1524,10 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
-          "claim:PRACTICE-SHORT-001",
-          "claim:ARCH-RECOVERY-004",
-          "claim:ARCH-RECOVERY-001",
           "concept:factor",
+          "claim:ARCH-RECOVERY-004",
+          "claim:PRACTICE-SHORT-001",
+          "claim:ARCH-RECOVERY-001",
           "claim:ARCH-RECOVERY-002",
           "claim:ARCH-RECOVERY-003",
           "claim:ARCH-NODAL-001",
@@ -1583,15 +1583,15 @@
         "recall_at_10": null,
         "top_10": [
           "concept:equivalence-exactness-preservation",
-          "concept:rating-limit-constraint",
           "concept:factor",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:rating-limit-constraint",
           "concept:flow-current-power-message",
-          "concept:graph-topology-adjacency",
-          "claim:PRACTICE-SHORT-001",
           "concept:parallel",
+          "concept:graph-topology-adjacency",
           "concept:element-edge-relation",
-          "concept:ground-neutral-reference"
+          "concept:ground-neutral-reference",
+          "claim:PRACTICE-SHORT-001"
         ]
       },
       "hybrid": {
@@ -1658,12 +1658,12 @@
           "concept:equivalence-exactness-preservation",
           "claim:TR-KRON-NEUTRAL-001",
           "claim:TR-KRON-NEUTRAL-002",
-          "claim:TR-KRON-NEUTRAL-004",
           "claim:FORMULATION-ZERO-001",
+          "claim:TR-KRON-NEUTRAL-004",
           "claim:TR-KRON-FIVE-001",
+          "concept:rating-limit-constraint",
           "claim:TR-KRON-NEUTRAL-003",
           "claim:TR-KRON-NEUTRAL-006",
-          "concept:rating-limit-constraint",
           "claim:TR-KRON-NEUTRAL-008"
         ]
       },
@@ -1675,8 +1675,8 @@
           "claim:KERNEL-OBSERVATION-001",
           "claim:LIMIT-CONVEXITY-001",
           "claim:FORMULATION-Y-SPLIT-001",
-          "claim:TR-KRON-NEUTRAL-001",
           "claim:TR-PAR-AC-JOINT-001",
+          "claim:TR-KRON-NEUTRAL-001",
           "claim:PRACTICE-DUAL-001",
           "claim:GROUND-SCOPE-002",
           "claim:LIMIT-MULTIPLICITY-001",
@@ -1695,8 +1695,8 @@
           "claim:TR-KRON-NEUTRAL-001",
           "claim:FORMULATION-Y-SPLIT-001",
           "claim:FORMULATION-NODAL-002",
-          "claim:TR-KRON-NEUTRAL-002",
-          "claim:TR-KRON-NEUTRAL-004"
+          "claim:TR-PAR-AC-JOINT-001",
+          "claim:TR-KRON-NEUTRAL-002"
         ]
       },
       "mandatory_record_recall": 1.0,
@@ -1864,8 +1864,8 @@
         "complete_at_10": null,
         "recall_at_10": null,
         "top_10": [
-          "claim:LOAD-BASE-001",
           "claim:CONTROL-PF-001",
+          "claim:LOAD-BASE-001",
           "claim:PRACTICE-IMPORT-001",
           "claim:LIMIT-MULTIPLICITY-001",
           "claim:ARCH-VIEW-001",
@@ -1884,8 +1884,8 @@
           "claim:CONTROL-PF-001",
           "claim:LIMIT-MULTIPLICITY-001",
           "claim:PRACTICE-IMPORT-001",
-          "claim:LIMIT-VUF-001",
           "claim:LIMIT-CONVEXITY-001",
+          "claim:LIMIT-VUF-001",
           "claim:GROUND-SCOPE-004",
           "claim:LIMIT-NEUTRAL-001",
           "claim:ARCH-VIEW-001",
@@ -2340,14 +2340,14 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
+          "concept:factor",
+          "concept:phase-conductor-sequence-coordinate",
           "concept:flow-current-power-message",
           "claim:FORMULATION-ZERO-001",
           "claim:LOAD-DECISION-001",
-          "concept:factor",
-          "concept:phase-conductor-sequence-coordinate",
           "claim:PRACTICE-SHORT-001",
           "claim:LOAD-CONNECTION-002",
-          "claim:LIMIT-MULTIPLICITY-001"
+          "claim:FORMULATION-Y-SPLIT-001"
         ]
       },
       "hybrid": {
@@ -2359,8 +2359,8 @@
           "claim:LOAD-CONTINUATION-001",
           "claim:TR-XFMR-001",
           "claim:PRACTICE-SHORT-001",
-          "claim:TR-XFMR-003",
           "claim:TR-PAR-002",
+          "claim:TR-XFMR-003",
           "claim:PRACTICE-UPDATE-001",
           "claim:LIMIT-MULTIPLICITY-001",
           "claim:TR-XFMR-004"
@@ -2379,7 +2379,7 @@
           "claim:LIMIT-CONVEXITY-001",
           "claim:TR-XFMR-003",
           "claim:PRACTICE-UPDATE-001",
-          "claim:ARCH-RECOVERY-003"
+          "claim:LIMIT-MULTIPLICITY-001"
         ]
       },
       "mandatory_record_recall": 1.0,
@@ -2460,9 +2460,9 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:factor",
           "concept:flow-current-power-message",
           "concept:parallel",
-          "concept:factor",
           "concept:object-node-interface",
           "claim:LOAD-CONNECTION-002",
           "concept:element-edge-relation",
@@ -2476,13 +2476,13 @@
         "top_10": [
           "claim:LOAD-CONNECTION-002",
           "concept:direction-orientation-hierarchy",
-          "claim:TR-XFMR-001",
           "concept:object-node-interface",
           "claim:TR-XFMR-003",
+          "claim:TR-XFMR-001",
           "claim:LOAD-BASE-001",
           "claim:ARCH-PORT-001",
-          "claim:ARCH-CONDUCTOR-002",
           "claim:ARCH-PORT-002",
+          "claim:ARCH-CONDUCTOR-002",
           "claim:LOAD-CONNECTION-001"
         ]
       },
@@ -2519,14 +2519,14 @@
         "recall_at_10": null,
         "top_10": [
           "concept:equivalence-exactness-preservation",
-          "concept:rating-limit-constraint",
-          "claim:LOAD-DECISION-001",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:factor",
+          "claim:LOAD-DECISION-001",
+          "concept:rating-limit-constraint",
           "claim:LOAD-CONNECTION-002",
           "claim:LOAD-CONNECTION-001",
           "claim:LOAD-BASE-001",
           "claim:LOAD-CONTINUATION-001",
-          "concept:factor",
           "claim:TR-KRON-NEUTRAL-005"
         ]
       },
@@ -2537,13 +2537,13 @@
           "claim:LOAD-CONNECTION-002",
           "claim:TR-XFMR-001",
           "claim:LOAD-CONNECTION-001",
+          "claim:TR-XFMR-CORE-002",
           "claim:TR-XFMR-003",
-          "claim:KERNEL-OBSERVATION-001",
           "claim:LOAD-BASE-001",
+          "claim:KERNEL-OBSERVATION-001",
+          "claim:TR-XFMR-CORE-001",
           "claim:LOAD-CONTINUATION-001",
-          "claim:TR-PAR-003",
-          "claim:TR-XFMR-007",
-          "claim:TR-PAR-002"
+          "claim:TR-PAR-003"
         ]
       },
       "lexical": {
@@ -2551,15 +2551,15 @@
         "recall_at_10": null,
         "top_10": [
           "claim:LOAD-CONNECTION-002",
+          "claim:TR-XFMR-CORE-002",
           "claim:TR-XFMR-001",
           "claim:KERNEL-OBSERVATION-001",
           "claim:TR-XFMR-003",
           "claim:LOAD-CONNECTION-001",
+          "claim:TR-XFMR-CORE-001",
           "claim:LOAD-BASE-001",
           "claim:LOAD-CONTINUATION-001",
-          "claim:TR-PAR-003",
-          "claim:TR-PAR-002",
-          "claim:TR-XFMR-007"
+          "claim:TR-PAR-002"
         ]
       },
       "mandatory_record_recall": null,
@@ -2579,14 +2579,14 @@
         "recall_at_10": null,
         "top_10": [
           "concept:equivalence-exactness-preservation",
-          "concept:rating-limit-constraint",
-          "claim:LOAD-DECISION-001",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:factor",
+          "claim:LOAD-DECISION-001",
+          "concept:rating-limit-constraint",
           "claim:LOAD-CONNECTION-002",
-          "claim:LOAD-BASE-001",
           "claim:TR-KRON-003",
+          "claim:LOAD-BASE-001",
           "claim:LOAD-CONNECTION-001",
-          "claim:LOAD-CONTINUATION-001",
           "claim:TR-KRON-NEUTRAL-001"
         ]
       },
@@ -2597,13 +2597,13 @@
           "claim:LOAD-CONNECTION-002",
           "claim:TR-XFMR-003",
           "claim:TR-XFMR-001",
+          "claim:TR-XFMR-CORE-002",
           "claim:LOAD-CONNECTION-001",
           "claim:LOAD-BASE-001",
+          "claim:TR-XFMR-CORE-001",
           "claim:KERNEL-OBSERVATION-001",
           "claim:LOAD-CONTINUATION-001",
-          "claim:TR-XFMR-007",
-          "claim:TR-PAR-003",
-          "claim:ARCH-LOWER-002"
+          "claim:TR-XFMR-007"
         ]
       },
       "lexical": {
@@ -2612,14 +2612,14 @@
         "top_10": [
           "claim:TR-XFMR-003",
           "claim:LOAD-CONNECTION-002",
+          "claim:TR-XFMR-CORE-002",
           "claim:TR-XFMR-001",
           "claim:KERNEL-OBSERVATION-001",
           "claim:LOAD-BASE-001",
+          "claim:TR-XFMR-CORE-001",
           "claim:LOAD-CONNECTION-001",
           "claim:LOAD-CONTINUATION-001",
-          "claim:TR-XFMR-007",
-          "claim:FORMULATION-Y-SPLIT-001",
-          "claim:TR-PAR-003"
+          "claim:TR-XFMR-007"
         ]
       },
       "mandatory_record_recall": null,
@@ -2640,13 +2640,13 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:factor",
           "concept:flow-current-power-message",
           "concept:parallel",
-          "concept:factor",
           "concept:object-node-interface",
           "concept:element-edge-relation",
-          "concept:rating-limit-constraint",
           "concept:direction-orientation-hierarchy",
+          "concept:rating-limit-constraint",
           "concept:ground-neutral-reference"
         ]
       },
@@ -2699,11 +2699,11 @@
         "recall_at_10": null,
         "top_10": [
           "concept:equivalence-exactness-preservation",
-          "concept:flow-current-power-message",
           "concept:phase-conductor-sequence-coordinate",
           "concept:factor",
-          "concept:rating-limit-constraint",
+          "concept:flow-current-power-message",
           "concept:parallel",
+          "concept:rating-limit-constraint",
           "concept:element-edge-relation",
           "claim:LOAD-CONNECTION-002",
           "concept:direction-orientation-hierarchy",
@@ -2715,15 +2715,15 @@
         "recall_at_10": null,
         "top_10": [
           "concept:direction-orientation-hierarchy",
-          "claim:LOAD-CONNECTION-002",
           "concept:flow-current-power-message",
+          "claim:LOAD-CONNECTION-002",
           "concept:object-node-interface",
           "claim:TRANSFORM-SEM-001",
           "claim:FORMULATION-ZERO-001",
           "claim:ARCH-PORT-001",
           "claim:ARCH-PORT-002",
           "claim:ARCH-CONDUCTOR-002",
-          "claim:LOAD-BASE-001"
+          "claim:ARCH-NODAL-001"
         ]
       },
       "lexical": {
@@ -2759,10 +2759,10 @@
         "recall_at_10": null,
         "top_10": [
           "concept:equivalence-exactness-preservation",
-          "claim:LOAD-DECISION-001",
-          "concept:rating-limit-constraint",
           "concept:factor",
           "concept:phase-conductor-sequence-coordinate",
+          "claim:LOAD-DECISION-001",
+          "concept:rating-limit-constraint",
           "claim:LOAD-BASE-001",
           "claim:LOAD-CONNECTION-001",
           "claim:LOAD-CONNECTION-002",
@@ -2777,13 +2777,13 @@
           "claim:LOAD-CONNECTION-002",
           "claim:TR-XFMR-001",
           "claim:LOAD-BASE-001",
+          "claim:TR-XFMR-CORE-002",
           "claim:LOAD-CONNECTION-001",
-          "claim:KERNEL-OBSERVATION-001",
           "claim:TR-XFMR-003",
+          "claim:KERNEL-OBSERVATION-001",
+          "claim:TR-XFMR-CORE-001",
           "claim:LOAD-CONTINUATION-001",
-          "claim:TR-XFMR-006",
-          "claim:TR-XFMR-004",
-          "claim:LOAD-DECISION-001"
+          "claim:TR-XFMR-006"
         ]
       },
       "lexical": {
@@ -2791,15 +2791,15 @@
         "recall_at_10": null,
         "top_10": [
           "claim:LOAD-CONNECTION-002",
+          "claim:TR-XFMR-CORE-002",
           "claim:LOAD-BASE-001",
           "claim:TR-XFMR-001",
           "claim:LOAD-CONNECTION-001",
           "claim:KERNEL-OBSERVATION-001",
           "claim:TR-XFMR-003",
+          "claim:TR-XFMR-CORE-001",
           "claim:LOAD-CONTINUATION-001",
-          "claim:TR-XFMR-006",
-          "claim:LOAD-DECISION-001",
-          "claim:PRACTICE-SHORT-001"
+          "claim:TR-XFMR-006"
         ]
       },
       "mandatory_record_recall": null,
@@ -2820,14 +2820,14 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:factor",
           "concept:flow-current-power-message",
           "concept:parallel",
-          "concept:factor",
           "concept:object-node-interface",
           "claim:LOAD-CONNECTION-002",
           "concept:transformation-family",
           "concept:element-edge-relation",
-          "concept:rating-limit-constraint"
+          "concept:direction-orientation-hierarchy"
         ]
       },
       "hybrid": {
@@ -2888,18 +2888,18 @@
       "expected_status": "qualified",
       "graph": {
         "complete_at_10": false,
-        "recall_at_10": 0.0,
+        "recall_at_10": 0.4,
         "top_10": [
           "concept:equivalence-exactness-preservation",
+          "concept:factor",
           "claim:TR-KRON-002",
+          "concept:phase-conductor-sequence-coordinate",
           "claim:TR-KRON-003",
           "claim:TR-KRON-NEUTRAL-008",
           "claim:TR-KRON-NEUTRAL-007",
           "claim:TR-OPTIKRON-ROBUST-001",
           "claim:TR-KRON-FIVE-001",
-          "claim:TR-KRON-NEUTRAL-001",
-          "claim:TR-KRON-NEUTRAL-003",
-          "claim:TR-KRON-NEUTRAL-002"
+          "claim:TR-KRON-NEUTRAL-001"
         ]
       },
       "hybrid": {
@@ -2909,13 +2909,13 @@
           "claim:LOAD-BASE-001",
           "claim:LOAD-CONNECTION-001",
           "claim:TR-KRON-002",
+          "claim:TR-XFMR-CORE-002",
           "claim:LOAD-DECISION-001",
           "claim:TR-XFMR-001",
           "claim:LOAD-CONNECTION-002",
           "claim:TR-KRON-003",
-          "claim:TR-XFMR-006",
           "claim:TR-COMP-001",
-          "claim:PRACTICE-SHORT-001"
+          "claim:TR-XFMR-006"
         ]
       },
       "lexical": {
@@ -2924,14 +2924,14 @@
         "top_10": [
           "claim:LOAD-BASE-001",
           "claim:LOAD-CONNECTION-001",
+          "claim:TR-XFMR-CORE-002",
           "claim:TR-KRON-002",
           "claim:TR-XFMR-006",
           "claim:TR-KRON-003",
           "claim:LOAD-CONNECTION-002",
           "claim:TR-XFMR-008",
           "claim:LOAD-DECISION-001",
-          "claim:PRACTICE-SHORT-001",
-          "claim:FORMULATION-Y-SPLIT-001"
+          "claim:PRACTICE-SHORT-001"
         ]
       },
       "mandatory_record_recall": 1.0,
@@ -2960,7 +2960,7 @@
       "expected_status": "qualified",
       "graph": {
         "complete_at_10": false,
-        "recall_at_10": 0.4,
+        "recall_at_10": 0.6,
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "claim:LOAD-DECISION-001",
@@ -2971,7 +2971,7 @@
           "claim:TR-KRON-003",
           "claim:TR-KRON-NEUTRAL-001",
           "claim:TR-OPTIKRON-ROBUST-001",
-          "claim:TR-KRON-FIVE-001"
+          "concept:factor"
         ]
       },
       "hybrid": {
@@ -2981,13 +2981,13 @@
           "claim:LOAD-BASE-001",
           "claim:LOAD-DECISION-001",
           "claim:LOAD-CONTINUATION-001",
-          "claim:LOAD-CONNECTION-001",
           "claim:LIMIT-MULTIPLICITY-001",
+          "claim:LOAD-CONNECTION-001",
           "claim:LOAD-CONNECTION-002",
+          "claim:TR-XFMR-CORE-002",
           "claim:TR-PAR-003",
           "claim:TR-XFMR-001",
-          "claim:TR-XFMR-006",
-          "claim:FORMULATION-Y-SPLIT-001"
+          "claim:TR-XFMR-006"
         ]
       },
       "lexical": {
@@ -2999,11 +2999,11 @@
           "claim:LOAD-CONTINUATION-001",
           "claim:LOAD-CONNECTION-001",
           "claim:LIMIT-MULTIPLICITY-001",
+          "claim:TR-XFMR-CORE-002",
           "claim:FORMULATION-Y-SPLIT-001",
           "claim:LOAD-CONNECTION-002",
           "claim:TR-XFMR-006",
-          "claim:TR-PAR-003",
-          "claim:TR-XFMR-009"
+          "claim:TR-PAR-003"
         ]
       },
       "mandatory_record_recall": 1.0,
@@ -3032,9 +3032,10 @@
       "expected_status": "qualified",
       "graph": {
         "complete_at_10": false,
-        "recall_at_10": 0.0,
+        "recall_at_10": 0.2,
         "top_10": [
           "concept:equivalence-exactness-preservation",
+          "concept:phase-conductor-sequence-coordinate",
           "claim:TR-KRON-NEUTRAL-005",
           "claim:TR-KRON-NEUTRAL-007",
           "claim:TR-KRON-002",
@@ -3042,8 +3043,7 @@
           "concept:rating-limit-constraint",
           "claim:TR-KRON-FIVE-002",
           "claim:TR-KRON-NEUTRAL-004",
-          "claim:TR-OPTIKRON-ROBUST-001",
-          "claim:TR-KRON-NEUTRAL-001"
+          "claim:TR-OPTIKRON-ROBUST-001"
         ]
       },
       "hybrid": {
@@ -3056,8 +3056,8 @@
           "claim:TR-XFMR-001",
           "claim:TR-XFMR-003",
           "claim:TR-XFMR-006",
-          "claim:TR-XFMR-004",
           "claim:LOAD-DECISION-001",
+          "claim:TR-XFMR-004",
           "claim:ARCH-LOWER-002",
           "claim:KERNEL-OBSERVATION-001"
         ]
@@ -3074,8 +3074,8 @@
           "claim:TR-XFMR-001",
           "claim:LOAD-DECISION-001",
           "claim:PRACTICE-SHORT-001",
-          "claim:TR-XFMR-004",
-          "claim:ARCH-RECOVERY-003"
+          "claim:TR-XFMR-CORE-002",
+          "claim:TR-XFMR-004"
         ]
       },
       "mandatory_record_recall": 1.0,
@@ -3107,11 +3107,11 @@
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
           "claim:PRACTICE-SHORT-001",
-          "claim:FORMULATION-ZERO-001",
           "concept:factor",
+          "claim:FORMULATION-ZERO-001",
+          "concept:phase-conductor-sequence-coordinate",
           "concept:flow-current-power-message",
           "claim:LIMIT-MULTIPLICITY-001",
-          "concept:phase-conductor-sequence-coordinate",
           "claim:PRACTICE-IMPORT-001",
           "claim:LIMIT-NEUTRAL-001"
         ]
@@ -3129,7 +3129,7 @@
           "claim:PRACTICE-DUAL-001",
           "claim:COLLAPSE-001",
           "claim:COLLAPSE-002",
-          "claim:NUMERICAL-003"
+          "claim:TR-XFMR-CORE-001"
         ]
       },
       "lexical": {
@@ -3383,8 +3383,8 @@
           "claim:FORMULATION-ZERO-001",
           "claim:LOAD-DECISION-001",
           "claim:PRACTICE-SHORT-001",
-          "concept:graph-topology-adjacency",
           "claim:TR-KRON-NEUTRAL-005",
+          "concept:graph-topology-adjacency",
           "claim:TR-KRON-NEUTRAL-006"
         ]
       },
@@ -3508,13 +3508,13 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
-          "claim:PRACTICE-SHORT-001",
           "concept:factor",
+          "claim:PRACTICE-SHORT-001",
+          "concept:phase-conductor-sequence-coordinate",
           "claim:ARCH-VIEW-001",
           "claim:FORMULATION-ZERO-001",
-          "concept:graph-topology-adjacency",
           "concept:flow-current-power-message",
-          "concept:phase-conductor-sequence-coordinate",
+          "concept:graph-topology-adjacency",
           "claim:ARCH-LOWER-001"
         ]
       },
@@ -3524,11 +3524,11 @@
         "top_10": [
           "claim:LIMIT-VUF-001",
           "claim:COLLAPSE-001",
-          "claim:IMPEDANCE-LADDER-001",
           "claim:COLLAPSE-002",
+          "claim:IMPEDANCE-LADDER-001",
           "claim:ARCH-LOWER-001",
-          "claim:ARCH-VIEW-001",
           "claim:CONTROL-PF-001",
+          "claim:ARCH-VIEW-001",
           "claim:LIMIT-NEUTRAL-001",
           "claim:TR-PAR-005",
           "claim:TR-PAR-007"
@@ -3546,8 +3546,8 @@
           "claim:CONTROL-PF-001",
           "claim:TR-PAR-005",
           "claim:PRACTICE-IMPORT-001",
-          "claim:LIT-PAR-001",
-          "claim:ARCH-LOWER-001"
+          "claim:TR-XFMR-CORE-001",
+          "claim:LIT-PAR-001"
         ]
       },
       "mandatory_record_recall": null,
@@ -3628,9 +3628,9 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
+          "concept:factor",
           "claim:PRACTICE-SHORT-001",
           "claim:FORMULATION-ZERO-001",
-          "concept:factor",
           "concept:flow-current-power-message",
           "claim:LIMIT-MULTIPLICITY-001",
           "claim:PRACTICE-REUSE-001",
@@ -3688,14 +3688,14 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
-          "claim:PRACTICE-SHORT-001",
           "concept:factor",
+          "claim:PRACTICE-SHORT-001",
           "concept:flow-current-power-message",
           "concept:graph-topology-adjacency",
           "claim:FORMULATION-ZERO-001",
+          "concept:phase-conductor-sequence-coordinate",
           "claim:TR-KRON-NEUTRAL-005",
-          "claim:TR-KRON-NEUTRAL-006",
-          "claim:TR-KRON-NEUTRAL-007"
+          "claim:TR-KRON-NEUTRAL-006"
         ]
       },
       "hybrid": {
@@ -3705,8 +3705,8 @@
           "claim:LIMIT-VUF-001",
           "claim:CONTROL-PF-001",
           "claim:LIMIT-NEUTRAL-001",
-          "claim:FORMULATION-ZERO-001",
           "claim:TR-PAR-007",
+          "claim:FORMULATION-ZERO-001",
           "claim:COLLAPSE-002",
           "claim:COLLAPSE-001",
           "claim:NUMERICAL-003",
@@ -3748,14 +3748,14 @@
         "top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:rating-limit-constraint",
-          "concept:flow-current-power-message",
           "concept:factor",
           "concept:phase-conductor-sequence-coordinate",
+          "concept:flow-current-power-message",
           "claim:TR-KRON-NEUTRAL-007",
           "claim:TR-KRON-FIVE-001",
           "claim:TR-KRON-NEUTRAL-001",
           "claim:TR-KRON-NEUTRAL-005",
-          "claim:FORMULATION-ZERO-001"
+          "claim:TR-KRON-NEUTRAL-006"
         ]
       },
       "hybrid": {
@@ -3828,8 +3828,8 @@
           "claim:TR-GRAPH-002",
           "claim:FORMULATION-Y-SPLIT-001",
           "concept:direction-orientation-hierarchy",
-          "claim:NUMERICAL-002",
           "claim:TR-PAR-003",
+          "claim:NUMERICAL-002",
           "claim:TR-PAR-006",
           "claim:FIXTURE-001"
         ]
@@ -3959,8 +3959,8 @@
           "claim:TR-PAR-006",
           "claim:TR-PAR-007",
           "claim:TR-PAR-004",
-          "claim:LIMIT-CONVEXITY-001",
           "claim:GROUND-SCOPE-004",
+          "claim:LIMIT-CONVEXITY-001",
           "claim:PRESERVE-001"
         ]
       },
@@ -3988,7 +3988,7 @@
   ],
   "corpus": {
     "corpus_id": "multi-graph-book-mgb-2026-08-17-internal-rc",
-    "corpus_sha256": "faff389a9699189f74a53969d5f61a753a7697218e3da613ac478672a1d6a716"
+    "corpus_sha256": "9d669d0ca1eb17e5c6ae35c4308c7699e0f3fa98d9da40f03d93c4c33da694eb"
   },
   "inputs": {
     "adversarial_cases": {
@@ -4007,7 +4007,7 @@
     "cases": 60,
     "false_qualification_count": 0,
     "false_qualification_rate": 0.0,
-    "graph_recall_at_10": 0.595238,
+    "graph_recall_at_10": 0.60381,
     "hybrid_recall_at_10": 0.397143,
     "qualified_contract_complete": 1.0,
     "retrieval_cases": 35,

@@ -142,6 +142,52 @@ BMOPFTools/OpenDSS convention of placing the branch across winding 2's coils,
 but the book-level compiler does not infer that placement from an array
 position.
 
+### Core form and zero sequence
+
+A diagonal ``\mathbf Y_x^0`` puts an identical, uncoupled shunt on every
+limb. That choice fixes the core's sequence behavior. For a three-phase core
+that is invariant under a cyclic permutation of its limbs,
+
+```math
+\mathbf Y_x^0=y_s\mathbf I+y_m(\mathbf J-\mathbf I),
+\qquad
+y_1=y_2=y_s-y_m,
+\qquad
+y_0=y_s+2y_m,
+```
+
+with ``\mathbf J`` the all-ones matrix and ``y_0, y_1, y_2`` the zero-,
+positive- and negative-sequence magnetizing admittances. The diagonal case
+``y_m=0`` forces ``y_0=y_1``. A core whose zero-sequence magnetizing
+admittance differs needs the inter-limb coupling
+``y_m=(y_0-y_1)/3``, and the matrix is passive exactly when ``y_0`` and
+``y_1`` have non-negative real parts (`TR-XFMR-CORE-001`). A balanced no-load
+test excites only the positive sequence, so it measures ``y_1`` and cannot
+distinguish the two forms.
+
+The usual reason to expect ``y_0\ne y_1`` is a three-limb core-type unit.
+There, the three zero-sequence limb fluxes are in phase, so they have no iron
+return path and must close through the surrounding oil, air and tank. This
+physical premise is not yet backed by a verified citation in this book.
+
+!!! note "Decision-model consequence"
+    ``y_0`` matters when zero-sequence current has no path other than the
+    magnetizing branch. For a star–star unit without a delta winding, fed at
+    an unearthed primary star, summing the primary coil currents gives the
+    star voltage ``V_N=I_a/(3y_0)``. A phase-to-neutral load therefore sees
+    ``z+1/(3y_0)`` in series. When the primary star is earthed to a stiff
+    source, ``V_N=0`` and ``y_0`` drops out.
+
+The witness `core-zero-sequence-witness.json` (`TR-XFMR-CORE-002`) evaluates
+this circuit twice, in closed form and by a direct linear solve, for declared
+illustrative values: leakage ``0.01+0.04\mathrm j``, ``y_1=0.002-0.01\mathrm j``,
+a coupled core with ``y_0=1/(0.1+\mathrm j)``, and a 1 pu load, all in per
+unit. With the primary star unearthed, the loaded-phase voltage is 0.030 pu
+with the per-limb core and 0.902 pu with the coupled core. With it earthed,
+both give 0.989 pu. The values illustrate the mechanism; they are not typical
+data for any unit, and the witness does not cover delta windings, impedance
+earthing, weak sources or saturation.
+
 ## Transformer-internal grounding
 
 For each declared transformer-internal grounding branch ``g``, let ``y_g`` be

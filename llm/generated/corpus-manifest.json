@@ -1,6 +1,6 @@
 {
   "corpus_id": "multi-graph-book-mgb-2026-08-17-internal-rc",
-  "corpus_sha256": "faff389a9699189f74a53969d5f61a753a7697218e3da613ac478672a1d6a716",
+  "corpus_sha256": "9d669d0ca1eb17e5c6ae35c4308c7699e0f3fa98d9da40f03d93c4c33da694eb",
   "document_selection": {
     "excluded_doc_count": 4,
     "excluded_docs": [
@@ -12,15 +12,15 @@
     "excluded_reason": "Generated navigation pages duplicate source ledgers and are excluded from retrieval; their upstream canonical sources remain included.",
     "included_doc_count": 80
   },
-  "evaluation_case_count": 120,
+  "evaluation_case_count": 123,
   "heldout_case_count": 33,
-  "misconception_count": 38,
-  "record_count": 1040,
+  "misconception_count": 39,
+  "record_count": 1044,
   "record_counts": {
-    "claim_bundle": 124,
+    "claim_bundle": 126,
     "concept_bundle": 18,
-    "scientific_knowledge": 19,
-    "section": 879
+    "scientific_knowledge": 20,
+    "section": 880
   },
   "release": {
     "external_reviewed_claims": 0,
@@ -33,7 +33,7 @@
   "source_files": [
     {
       "path": "claims/claims.toml",
-      "sha256": "505e916e16cb14b101a7aa328cfb4e439ec0b888c26c0e15e995da9467854fdb"
+      "sha256": "19be554c8b5107c35bae9b450bb5ee7fa8ddf85c12dd945aa6d49bcef4b6a1cd"
     },
     {
       "path": "docs/src/cases/australian-carson-reproduction.md",
@@ -325,7 +325,7 @@
     },
     {
       "path": "docs/src/transformations/fixed-linear-transformer-factor-completion.md",
-      "sha256": "b30e6c5efec1878d4d9ac71e79feffdcabf7fbc5862f4656e9fdf9e17d3d5fb5"
+      "sha256": "8108a7ec72d213389e4050ef9006a2fded3ade4017b3652ceb8e595aaf8b8e96"
     },
     {
       "path": "docs/src/transformations/guarded-normalization.md",
@@ -357,15 +357,15 @@
     },
     {
       "path": "generated/scientific-knowledge-manifest.json",
-      "sha256": "d27948f30e4eab606f959c5aeb8b3c293e2281c9287de515bc334f698ad9c674"
+      "sha256": "1373d5708b864a8ecad388c17d8650d10a04e3c3439636070d2e334e915e4448"
     },
     {
       "path": "generated/scientific_knowledge.jsonl",
-      "sha256": "6e70f6d8b87239d71b6db0ca11f1463a4c627a16a55d96fa4ab0cdcebae443fd"
+      "sha256": "19bbd6299021b71acb45c9cc10d90ba9fc113df79872d184f254a500da9549fb"
     },
     {
       "path": "llm/evaluation-cases.toml",
-      "sha256": "430ab5689ef8ab3f4e6ce0076adbfb711199bc3077129fcbcbd3f4ce9a04825e"
+      "sha256": "92d263a9c9f6909560d6ae6af7a5c6c79c3553e2768c6913d4775e0c9e1873b2"
     },
     {
       "path": "llm/heldout-paraphrases.toml",
@@ -373,7 +373,7 @@
     },
     {
       "path": "llm/misconceptions.toml",
-      "sha256": "8d484a32a356c99fda0a64b99b300a7851261676743a081757f91ad104e0082b"
+      "sha256": "129bfc3ca01e4e6cfa32de72f9fc4d6596d4b2ba8c7b02bfe067419e6405e669"
     },
     {
       "path": "vocabulary/vocabulary.toml",

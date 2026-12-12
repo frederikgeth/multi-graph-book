@@ -1202,3 +1202,33 @@ required_claim_ids = ["CONTROL-PF-001"]
 required_concept_ids = ["rating-limit-constraint", "factor"]
 required_answer_elements = ["retain simultaneous control and capability obligations", "show that clipping can repair a cap while violating the equality"]
 forbidden_simplifications = ["a Q bound silently replaces the constant-PF equality"]
+
+[[case]]
+case_id = "EVAL-CORE-Z0-STUDENT"
+audience = "student"
+question = "For an unbalanced study, can I model the core of a three-limb transformer by putting the magnetizing admittance from the no-load test on each limb?"
+misconception_id = "per-limb-core-shunt-covers-every-core"
+required_claim_ids = ["TR-XFMR-CORE-001", "TR-XFMR-CORE-002"]
+required_concept_ids = ["phase-conductor-sequence-coordinate", "factor"]
+required_answer_elements = ["show that uncoupled identical limb shunts give equal zero- and positive-sequence admittance", "explain that a balanced no-load test measures only the positive-sequence value"]
+forbidden_simplifications = ["the no-load test's admittance per limb is the core model of any three-phase unit"]
+
+[[case]]
+case_id = "EVAL-CORE-Z0-SOFTWARE"
+audience = "software_engineer"
+question = "Is a diagonal per-coil magnetizing shunt enough for an unbalanced three-phase power-flow engine?"
+misconception_id = "per-limb-core-shunt-covers-every-core"
+required_claim_ids = ["TR-XFMR-CORE-001", "TR-XFMR-CORE-002"]
+required_concept_ids = ["phase-conductor-sequence-coordinate", "factor"]
+required_answer_elements = ["accept a full coupled core matrix or separate zero- and positive-sequence magnetizing data", "name the connections where the zero-sequence magnetizing admittance decides the solution"]
+forbidden_simplifications = ["a diagonal per-coil core shunt is exact for every core form"]
+
+[[case]]
+case_id = "EVAL-CORE-Z0-POWER"
+audience = "power_engineer"
+question = "A Yyn unit with an unearthed primary star supplies an unbalanced four-wire load; does the core type change the neutral shift the model predicts?"
+misconception_id = "per-limb-core-shunt-covers-every-core"
+required_claim_ids = ["TR-XFMR-CORE-001", "TR-XFMR-CORE-002"]
+required_concept_ids = ["phase-conductor-sequence-coordinate", "factor"]
+required_answer_elements = ["state that the load sees the zero-sequence magnetizing impedance in series when the primary star is unearthed and there is no delta winding", "note that an earthed primary star or a delta winding provides another zero-sequence path"]
+forbidden_simplifications = ["the core type only affects no-load losses"]

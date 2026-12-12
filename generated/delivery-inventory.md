@@ -6,13 +6,13 @@ These are registry counts and audit queues, not newly measured scientific result
 
 | Inventory | Count |
 |---|---:|
-| Claims | 124 |
+| Claims | 126 |
 | Claim verification: `externally-reviewed` | 0 |
 | Claim verification: `independently-implemented` | 6 |
-| Claim verification: `self-checked` | 118 |
-| PSK records | 19 |
-| Stable misconception IDs | 38 |
-| Misconception IDs with a PSK link | 19 |
+| Claim verification: `self-checked` | 120 |
+| PSK records | 20 |
+| Stable misconception IDs | 39 |
+| Misconception IDs with a PSK link | 20 |
 | Misconception IDs without a PSK link | 19 |
 | Full pinned package Finding registry | 383 |
 | Finding records in the curated executable export | 57 |
@@ -45,7 +45,7 @@ Self-checks and independent implementations retain their distinct ledger states.
 
 ## Established-result entries without citation keys
 
-There are 35 entries in this audit queue. Missing citation keys do not show that
+There are 37 entries in this audit queue. Missing citation keys do not show that
 a statement is false or necessarily requires an external citation. Review each entry's
 basis: cited result, explicit book derivation, or bounded numerical evidence. Do not
 promote a finite numerical test into a general theorem through a status label.
@@ -85,10 +85,12 @@ promote a finite numerical test into a general theorem through a status label.
 - `TR-XFMR-004`
 - `TR-XFMR-005`
 - `TR-XFMR-006`
+- `TR-XFMR-CORE-001`
+- `TR-XFMR-CORE-002`
 
 ## Pinned source identity
 
 - BMOPFTools revision: `dfb8937e0c343e3fa5e6c2b8901401d29c4cbefe`
 - Finding registry SHA-256: `e8d4a76ee90d8210df3c871fb48732086a5c4182a98cd6c0218cf19c579f48ee`
-- Federated pair SHA-256: `e4841896a7a1f8f6d3d81899cd0a62b0e9f36427b37c2f73c22072d5d7509753`
+- Federated pair SHA-256: `e5e6a2582d32fe79b640fb480c1c8ead740fcc1deb193f487a2e05b4c1ab0e9a`
 - [Machine-readable inventory and source hashes](delivery-inventory.json)
