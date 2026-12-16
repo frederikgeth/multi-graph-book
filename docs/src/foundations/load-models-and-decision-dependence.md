@@ -395,9 +395,10 @@ and zero only at the nose, where the two roots meet at
 ``|V|^2 = \lambda |z||s|``. Away from the nose both roots are regular points.
 A nonsingular Jacobian at a solved point therefore says that the point is
 locally isolated, not that it is the high-voltage one. In this scalar case the
-determinant sign separates the two roots; in a multiconductor network the sign
-of a real Jacobian depends on how the coordinates are ordered and oriented,
-and it does not separate branches. The smallest singular value, often used as
+determinant sign separates the two roots. In a multiconductor network the
+sign changes when the row and column coordinates are ordered or oriented
+differently, and the fixture establishes nothing about whether it separates
+branches there, so the sign alone is not used as branch evidence. The smallest singular value, often used as
 a voltage-stability index [Lof1992](@cite), also depends on the base: the SI
 Jacobian is the per-unit one divided by the base impedance, so a fixed
 threshold on it is a statement about coordinates. The rank and the determinant

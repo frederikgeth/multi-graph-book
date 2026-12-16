@@ -64,7 +64,7 @@
     },
     {
       "path": "docs/src/foundations/load-models-and-decision-dependence.md",
-      "sha256": "04b80c326fb4204dcb00d782a40aa8d79cefacf101912e4b16afbb0128f40186"
+      "sha256": "4e174d5943c033981d997e3592db60d00d8e2232f2a874a74a1399a6be0d3613"
     },
     {
       "path": "docs/src/foundations/numerical-consequences.md",
@@ -236,7 +236,7 @@
     },
     {
       "path": "llm/misconceptions.toml",
-      "sha256": "83a4f47cba8a9e2506f62fe0c0004320633777d7317ab985f312fa65292b8ce0"
+      "sha256": "4e24a926647f5691d3633cafef1716f9684f0e2e330314efb6ef3a8cbf454373"
     },
     {
       "path": "schemas/power-system-knowledge.schema.json",

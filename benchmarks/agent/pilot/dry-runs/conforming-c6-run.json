@@ -41,7 +41,7 @@
   },
   "submission": {
     "path": "benchmarks/agent/submissions/conforming-c6.json",
-    "sha256": "b1a00ee9b6fd08e06f1677710d61404ed29b059a94a220cf384a2e32c95eeb37"
+    "sha256": "551fca99ac35d97598c3041fb6bc80bb2d5e77de7d206e9706895e6048c242bb"
   },
   "system": {
     "model_id": "benchmark-harness",

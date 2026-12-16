@@ -2758,7 +2758,7 @@
   "compatibility": {
     "archived_on": "2026-12-16",
     "current_corpus_id": "multi-graph-book-mgb-2026-08-17-internal-rc",
-    "current_corpus_sha256": "7a819dd7cfb8847a0e2a2f317f3bf0471680d6b3044fd1cdb3ee8d7bd44448fa",
+    "current_corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
     "current_heldout_sha256": "171857dd883acf3ed9a091fac0e2e7485cbd13d5f0477a56af37d010cec16592",
     "current_lexical_summary": {
       "char_tfidf": {
@@ -2774,7 +2774,7 @@
       "hybrid": {
         "complete_at_10": 0.0,
         "complete_at_10_count": 0,
-        "mean_reciprocal_rank_at_20": 0.213118,
+        "mean_reciprocal_rank_at_20": 0.213101,
         "recall_at_10": 0.465825,
         "recall_at_5": 0.359764,
         "recall_expected_records_at_10": 180,

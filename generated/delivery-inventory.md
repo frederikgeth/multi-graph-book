@@ -90,5 +90,5 @@ promote a finite numerical test into a general theorem through a status label.
 
 - BMOPFTools revision: `dfb8937e0c343e3fa5e6c2b8901401d29c4cbefe`
 - Finding registry SHA-256: `e8d4a76ee90d8210df3c871fb48732086a5c4182a98cd6c0218cf19c579f48ee`
-- Federated pair SHA-256: `405d3601ce29de09b5ebf0feb00a65842db0862468a57fdd3a6a6a65f0c6e62b`
+- Federated pair SHA-256: `31c778f67b06570b8ea735c9d3c420b7bac8d480ee2ca0472aee1bad6a388207`
 - [Machine-readable inventory and source hashes](delivery-inventory.json)

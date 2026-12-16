@@ -1,6 +1,6 @@
 {
   "corpus_id": "multi-graph-book-mgb-2026-08-17-internal-rc",
-  "corpus_sha256": "7a819dd7cfb8847a0e2a2f317f3bf0471680d6b3044fd1cdb3ee8d7bd44448fa",
+  "corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
   "document_selection": {
     "excluded_doc_count": 4,
     "excluded_docs": [
@@ -133,7 +133,7 @@
     },
     {
       "path": "docs/src/foundations/load-models-and-decision-dependence.md",
-      "sha256": "04b80c326fb4204dcb00d782a40aa8d79cefacf101912e4b16afbb0128f40186"
+      "sha256": "4e174d5943c033981d997e3592db60d00d8e2232f2a874a74a1399a6be0d3613"
     },
     {
       "path": "docs/src/foundations/multigraphs-for-modelers.md",
@@ -357,7 +357,7 @@
     },
     {
       "path": "generated/scientific-knowledge-manifest.json",
-      "sha256": "75eefc6861cabd60cf26521715bb1b09a0e1ff9b4ce7dca855978fabbc1c2221"
+      "sha256": "c50523114cc3be7448cdffe24d0607cc1dd87d1b5cb55882c3730f772c23c877"
     },
     {
       "path": "generated/scientific_knowledge.jsonl",
@@ -373,7 +373,7 @@
     },
     {
       "path": "llm/misconceptions.toml",
-      "sha256": "83a4f47cba8a9e2506f62fe0c0004320633777d7317ab985f312fa65292b8ce0"
+      "sha256": "4e24a926647f5691d3633cafef1716f9684f0e2e330314efb6ef3a8cbf454373"
     },
     {
       "path": "vocabulary/vocabulary.toml",

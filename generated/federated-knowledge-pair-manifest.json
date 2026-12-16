@@ -141,7 +141,7 @@
       "PSK-000020",
       "PSK-000021"
     ],
-    "manifest_sha256": "75eefc6861cabd60cf26521715bb1b09a0e1ff9b4ce7dca855978fabbc1c2221",
+    "manifest_sha256": "c50523114cc3be7448cdffe24d0607cc1dd87d1b5cb55882c3730f772c23c877",
     "release": {
       "external_reviewed_claims": 0,
       "independent_human_double_coding": false,
@@ -589,6 +589,6 @@
     }
   },
   "pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-  "pair_sha256": "405d3601ce29de09b5ebf0feb00a65842db0862468a57fdd3a6a6a65f0c6e62b",
+  "pair_sha256": "31c778f67b06570b8ea735c9d3c420b7bac8d480ee2ca0472aee1bad6a388207",
   "schema_version": "0.2.0"
 }
