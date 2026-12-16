@@ -1,5 +1,5 @@
 {
-  "corpus_sha256": "6e70f6d8b87239d71b6db0ca11f1463a4c627a16a55d96fa4ab0cdcebae443fd",
+  "corpus_sha256": "227f43d51e84e2a54f731a56c27df9b85d42d08fc9fff65ccb3ff4efa98d3cac",
   "knowledge_ids": [
     "PSK-000001",
     "PSK-000002",
@@ -19,10 +19,12 @@
     "PSK-000016",
     "PSK-000017",
     "PSK-000018",
-    "PSK-000019"
+    "PSK-000019",
+    "PSK-000020",
+    "PSK-000021"
   ],
   "manifest_id": "multi-graph-book-scientific-knowledge-0.1.0",
-  "record_count": 19,
+  "record_count": 21,
   "release": {
     "external_reviewed_claims": 0,
     "independent_human_double_coding": false,
@@ -34,7 +36,7 @@
   "source_files": [
     {
       "path": "claims/claims.toml",
-      "sha256": "505e916e16cb14b101a7aa328cfb4e439ec0b888c26c0e15e995da9467854fdb"
+      "sha256": "28d99a8c55365d5d799c0b8ced6811bff8c14d68df45a2830891bdcf23b28039"
     },
     {
       "path": "docs/src/cases/australian-carson-reproduction.md",
@@ -62,7 +64,7 @@
     },
     {
       "path": "docs/src/foundations/load-models-and-decision-dependence.md",
-      "sha256": "8adb9e593a16e7d7197f07ac6050089f97b5a15f475c01f64e328766012813fa"
+      "sha256": "04b80c326fb4204dcb00d782a40aa8d79cefacf101912e4b16afbb0128f40186"
     },
     {
       "path": "docs/src/foundations/numerical-consequences.md",
@@ -141,6 +143,10 @@
       "sha256": "3f53f79e83b37b280b91ef0d68f62235134b7918ffd09d92a78e6f330eddf41b"
     },
     {
+      "path": "experiments/generated/operability-regularity-witness.json",
+      "sha256": "72d27ae6bc195fe7d47d073e366062a4ff43cf24416a3cf4ddf95eb97dd077f5"
+    },
+    {
       "path": "experiments/generated/parallel-branch-certificate.json",
       "sha256": "f90cda3dd5d4556777f842617d46a98ea37bd60c0e48a52b900382bd7e05a242"
     },
@@ -189,6 +195,10 @@
       "sha256": "797da9e074f4a3ae2ec69f2dfc792d11850e403e2d753b5acc1b03d2c66443b3"
     },
     {
+      "path": "experiments/test/operability_regularity_witness.jl",
+      "sha256": "88221032d9dccb85732116578e0f64d66627ccb579159ded84ccf38f6d42eeef"
+    },
+    {
       "path": "experiments/test/robust_opti_kron_witness.jl",
       "sha256": "e535a64f04479eafa2469497dbc151587eca870140baa750a40807c51c8abf7f"
     },
@@ -205,12 +215,16 @@
       "sha256": "f8a9ae87fb916816979b50b4edd1ecbdf6698a98ed776e73785bb898c5c41482"
     },
     {
+      "path": "experiments/transformations/OperabilityRegularityWitness.jl",
+      "sha256": "8153fa1e071715b6e8130d85d57c7f543df207ad4d2c395f515a00b22b2fc0be"
+    },
+    {
       "path": "experiments/transformations/RobustOptiKronWitness.jl",
       "sha256": "2580beccc262f4fecb74ed96705b04558fde058b0ef717fc614050f283709b3b"
     },
     {
       "path": "knowledge/psk.toml",
-      "sha256": "73e48d683f0eaf2c476fb8f9464a2920a19172a39b090639b4766d2f1c162398"
+      "sha256": "79588c923aa9d543736334e65cc398bb678b17bbe92859a397edf0cc1b8f915d"
     },
     {
       "path": "llm/README.md",
@@ -222,7 +236,7 @@
     },
     {
       "path": "llm/misconceptions.toml",
-      "sha256": "8d484a32a356c99fda0a64b99b300a7851261676743a081757f91ad104e0082b"
+      "sha256": "83a4f47cba8a9e2506f62fe0c0004320633777d7317ab985f312fa65292b8ce0"
     },
     {
       "path": "schemas/power-system-knowledge.schema.json",

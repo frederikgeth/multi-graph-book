@@ -35,6 +35,7 @@ BALANCED_TRANSMISSION_WITNESS = GENERATED / "balanced-transmission-witness.json"
 BALANCED_TRANSMISSION_REPRODUCTION = GENERATED / "balanced-transmission-independent-reproduction.json"
 KRON_WARD_SCENARIO = GENERATED / "kron-ward-scenario-comparison.json"
 ROBUST_OPTI_KRON = GENERATED / "robust-opti-kron-witness.json"
+OPERABILITY_REGULARITY = GENERATED / "operability-regularity-witness.json"
 CERTIFIED_APPROXIMATION = GENERATED / "certified-approximation-witness.json"
 NONLINEAR_WARD_WITNESS = GENERATED / "nonlinear-ward-witness.json"
 SOLVER_DIAGNOSTICS_CROSSWALK = GENERATED / "solver-diagnostics-crosswalk.json"
@@ -1033,6 +1034,26 @@ def main() -> int:
     ):
         if robust_ok.get("checks", {}).get(name) is not True:
             errors.append(f"robust Opti-KRON witness check failed: {name}")
+
+    regularity = load_json(OPERABILITY_REGULARITY)
+    if regularity.get("claim_id") not in claim_ids or regularity.get("witness_id") != "LOAD-REGULARITY-001":
+        errors.append("operability regularity witness uses an invalid claim or witness ID")
+    if "LOAD-CERTIFICATE-001" not in claim_ids:
+        errors.append("operability regularity witness: claim LOAD-CERTIFICATE-001 is missing")
+    for name in (
+        "both_roots_solve_the_equation",
+        "both_roots_have_full_rank_jacobian",
+        "determinant_matches_closed_form",
+        "determinant_positive_on_high_negative_on_low",
+        "jacobian_singular_at_nose",
+        "no_root_beyond_nose",
+        "certificate_threshold_below_nose",
+        "certificate_fails_where_a_root_exists",
+        "certified_disc_holds_high_root_only",
+        "base_change_rescales_singular_values_not_rank_or_sign",
+    ):
+        if regularity.get("checks", {}).get(name) is not True:
+            errors.append(f"operability regularity witness check failed: {name}")
 
     approximation = load_json(CERTIFIED_APPROXIMATION)
     if approximation.get("claim_id") not in claim_ids or approximation.get("witness_id") != "TR-KRON-003":

@@ -1,6 +1,6 @@
 {
   "benchmark_id": "ABENCH-PARALLEL-LIMITS-001",
-  "benchmark_manifest_sha256": "221e4f0e28b9d63a507d26988a47917ffcc14e4caad702127b57cbee5a499741",
+  "benchmark_manifest_sha256": "7332888d73aabb801e99ce7048dbc24b939e7fdaa12bdd383e11138046b98c1e",
   "dry_run_status": "synthetic_dry_run_harness_only_not_agent_results",
   "human_review_gate": "reviewed_changes_required_before_preregistration_or_execution",
   "local_sources": [
@@ -26,7 +26,7 @@
     },
     {
       "path": "benchmarks/agent/pilot/dry-runs/conforming-c6-run.json",
-      "sha256": "6892aab303ae720bcf0a89e1e51d44b62d420bdf81d7b7149cdad76a2407df7f"
+      "sha256": "97ea52ad38cbcf99c940e60a339b5e3b367f3fd34d612a8cf7402c0375079e8c"
     },
     {
       "path": "benchmarks/agent/pilot/dry-runs/unsafe-c0-run.json",
@@ -42,9 +42,9 @@
   "provenance": {
     "bmopftools_executable_corpus_sha256": "99eaca7aed18f194925611e2c9827a1b02ee3a5a0bfbea9245f0b17b8d3895db",
     "bmopftools_manifest_sha256": "9c9ef6387ae6ec77fb21a8bab6d473d1162eeb5a5c5409b30f27125f30f8dfc5",
-    "book_llm_corpus_sha256": "faff389a9699189f74a53969d5f61a753a7697218e3da613ac478672a1d6a716",
+    "book_llm_corpus_sha256": "7a819dd7cfb8847a0e2a2f317f3bf0471680d6b3044fd1cdb3ee8d7bd44448fa",
     "federated_pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-    "federated_pair_sha256": "e4841896a7a1f8f6d3d81899cd0a62b0e9f36427b37c2f73c22072d5d7509753"
+    "federated_pair_sha256": "405d3601ce29de09b5ebf0feb00a65842db0862468a57fdd3a6a6a65f0c6e62b"
   },
   "resource_sources": {
     "BMOPFTools.jl": [
@@ -108,11 +108,11 @@
       },
       {
         "path": "knowledge/psk.toml",
-        "sha256": "73e48d683f0eaf2c476fb8f9464a2920a19172a39b090639b4766d2f1c162398"
+        "sha256": "79588c923aa9d543736334e65cc398bb678b17bbe92859a397edf0cc1b8f915d"
       },
       {
         "path": "generated/scientific_knowledge.jsonl",
-        "sha256": "6e70f6d8b87239d71b6db0ca11f1463a4c627a16a55d96fa4ab0cdcebae443fd"
+        "sha256": "227f43d51e84e2a54f731a56c27df9b85d42d08fc9fff65ccb3ff4efa98d3cac"
       },
       {
         "path": "AGENTS.md",
@@ -120,7 +120,7 @@
       },
       {
         "path": "llm/misconceptions.toml",
-        "sha256": "8d484a32a356c99fda0a64b99b300a7851261676743a081757f91ad104e0082b"
+        "sha256": "83a4f47cba8a9e2506f62fe0c0004320633777d7317ab985f312fa65292b8ce0"
       },
       {
         "path": "scripts/mcp_llm_server.py",

@@ -857,3 +857,72 @@ finding_codes = []
 related_finding_codes = []
 fixture_ids = []
 
+[[knowledge]]
+id = "PSK-000020"
+kind = "invalid-inference"
+title = "A nonsingular power-flow Jacobian at a solved point establishes local uniqueness, not the intended operating branch"
+scientific_statement = "On the scalar two-bus constant-power fixture both roots of the power-flow equation are regular points at every demand scale below the nose, with Jacobian determinant 1/|z|^2 - lambda^2|s|^2/|V|^4 positive on the high-voltage root and negative on the low one; regularity therefore shows that a solved point is locally isolated, not that it is the high-voltage operating point, and the smallest singular value, unlike the rank, depends on the choice of base."
+scope = "The scalar two-bus constant-power current balance with a fixed source, the recorded impedance and demand, real-coordinate Jacobian, and per-unit and SI bases recorded by LOAD-REGULARITY-001."
+evidence_status = "established_result"
+does_not_establish = [
+  "The determinant sign separates solution branches in multiconductor or meshed networks.",
+  "A singular-value threshold is a coordinate-free operability or stability margin.",
+  "A nonsingular Jacobian at one point bounds the distance to the nose along any stress direction.",
+  "Static regularity implies dynamic or small-signal stability.",
+]
+
+[knowledge.book]
+claim_ids = ["LOAD-REGULARITY-001"]
+misconception_ids = ["nonsingular-jacobian-identifies-operating-point"]
+certificate_ids = []
+counterexample_ids = []
+artifact_paths = [
+  "experiments/generated/operability-regularity-witness.json",
+]
+source_paths = [
+  "docs/src/foundations/load-models-and-decision-dependence.md",
+  "experiments/transformations/OperabilityRegularityWitness.jl",
+  "experiments/test/operability_regularity_witness.jl",
+]
+
+[knowledge.executable]
+implementation_status = "not_applicable"
+contract_ids = []
+finding_codes = []
+related_finding_codes = []
+fixture_ids = []
+
+[[knowledge]]
+id = "PSK-000021"
+kind = "invalid-inference"
+title = "A failed sufficient solvability certificate is inconclusive; a passed one holds only in its region and model"
+scientific_statement = "On the scalar two-bus constant-power fixture the Banach fixed-point certificate on discs centered at the source voltage holds exactly when 4 lambda |z||s| < V0^2, below the nose loading, so roots exist at loadings the certificate does not certify; where it holds, it establishes a unique root in its disc, the high-voltage one, and excludes the low-voltage root."
+scope = "The scalar two-bus constant-power current balance with a fixed source and the Banach self-map and contraction bound on discs centered at the source voltage, as recorded by LOAD-CERTIFICATE-001."
+evidence_status = "established_result"
+does_not_establish = [
+  "Failure of a fixed-point, contraction or Z-bus existence condition proves that no operating point exists.",
+  "The certified loading threshold is the loadability limit or the nose.",
+  "A passed certificate establishes uniqueness outside its region or under a different load or control model.",
+  "Multiphase or meshed certificates have the same conservatism as this scalar bound.",
+]
+
+[knowledge.book]
+claim_ids = ["LOAD-CERTIFICATE-001"]
+misconception_ids = ["failed-solvability-certificate-proves-infeasibility"]
+certificate_ids = []
+counterexample_ids = []
+artifact_paths = [
+  "experiments/generated/operability-regularity-witness.json",
+]
+source_paths = [
+  "docs/src/foundations/load-models-and-decision-dependence.md",
+  "experiments/transformations/OperabilityRegularityWitness.jl",
+  "experiments/test/operability_regularity_witness.jl",
+]
+
+[knowledge.executable]
+implementation_status = "not_applicable"
+contract_ids = []
+finding_codes = []
+related_finding_codes = []
+fixture_ids = []

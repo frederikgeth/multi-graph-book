@@ -1,48 +1,48 @@
 {
   "by_audience": {
     "power_engineer": {
-      "cases": 40,
+      "cases": 42,
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.279239,
-      "evidence_only_recall_at_10": 0.426567,
-      "evidence_only_recall_at_5": 0.381468,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.269172,
+      "evidence_only_recall_at_10": 0.414191,
+      "evidence_only_recall_at_5": 0.365287,
       "open_corpus_complete_at_10": 0.0,
-      "open_corpus_recall_at_10": 0.35748,
-      "open_corpus_recall_at_5": 0.300813,
+      "open_corpus_recall_at_10": 0.348394,
+      "open_corpus_recall_at_5": 0.294426,
       "packet_shape_valid_rate": 1.0,
       "qualification_complete_rate": 1.0,
       "release_match_rate": 1.0,
       "route_top1_accuracy": 1.0
     },
     "software_engineer": {
-      "cases": 40,
+      "cases": 42,
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
-      "evidence_only_complete_at_10": 0.025,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.248752,
-      "evidence_only_recall_at_10": 0.39494,
-      "evidence_only_recall_at_5": 0.337163,
+      "evidence_only_complete_at_10": 0.02381,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.248796,
+      "evidence_only_recall_at_10": 0.392007,
+      "evidence_only_recall_at_5": 0.33698,
       "open_corpus_complete_at_10": 0.0,
-      "open_corpus_recall_at_10": 0.327302,
-      "open_corpus_recall_at_5": 0.276647,
+      "open_corpus_recall_at_10": 0.327589,
+      "open_corpus_recall_at_5": 0.27141,
       "packet_shape_valid_rate": 1.0,
       "qualification_complete_rate": 1.0,
       "release_match_rate": 1.0,
       "route_top1_accuracy": 1.0
     },
     "student": {
-      "cases": 40,
+      "cases": 42,
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
-      "evidence_only_complete_at_10": 0.025,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.263298,
-      "evidence_only_recall_at_10": 0.427163,
-      "evidence_only_recall_at_5": 0.363075,
-      "open_corpus_complete_at_10": 0.025,
-      "open_corpus_recall_at_10": 0.340754,
-      "open_corpus_recall_at_5": 0.272321,
+      "evidence_only_complete_at_10": 0.02381,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.261143,
+      "evidence_only_recall_at_10": 0.416742,
+      "evidence_only_recall_at_5": 0.361659,
+      "open_corpus_complete_at_10": 0.02381,
+      "open_corpus_recall_at_10": 0.340401,
+      "open_corpus_recall_at_5": 0.26729,
       "packet_shape_valid_rate": 1.0,
       "qualification_complete_rate": 1.0,
       "release_match_rate": 1.0,
@@ -55,7 +55,7 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.204554,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.203846,
       "evidence_only_recall_at_10": 0.380952,
       "evidence_only_recall_at_5": 0.309524,
       "open_corpus_complete_at_10": 0.0,
@@ -71,8 +71,8 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.085718,
-      "evidence_only_recall_at_10": 0.166667,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.086995,
+      "evidence_only_recall_at_10": 0.222222,
       "evidence_only_recall_at_5": 0.111111,
       "open_corpus_complete_at_10": 0.0,
       "open_corpus_recall_at_10": 0.055556,
@@ -87,7 +87,7 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.163542,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.163194,
       "evidence_only_recall_at_10": 0.25,
       "evidence_only_recall_at_5": 0.25,
       "open_corpus_complete_at_10": 0.0,
@@ -119,7 +119,7 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.24212,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.253231,
       "evidence_only_recall_at_10": 0.333333,
       "evidence_only_recall_at_5": 0.266667,
       "open_corpus_complete_at_10": 0.0,
@@ -141,6 +141,22 @@
       "open_corpus_complete_at_10": 0.0,
       "open_corpus_recall_at_10": 0.75,
       "open_corpus_recall_at_5": 0.666667,
+      "packet_shape_valid_rate": 1.0,
+      "qualification_complete_rate": 1.0,
+      "release_match_rate": 1.0,
+      "route_top1_accuracy": 1.0
+    },
+    "failed-solvability-certificate-proves-infeasibility": {
+      "cases": 3,
+      "contract_complete_rate": 1.0,
+      "contract_record_recall": 1.0,
+      "evidence_only_complete_at_10": 0.0,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.074074,
+      "evidence_only_recall_at_10": 0.222222,
+      "evidence_only_recall_at_5": 0.222222,
+      "open_corpus_complete_at_10": 0.0,
+      "open_corpus_recall_at_10": 0.222222,
+      "open_corpus_recall_at_5": 0.0,
       "packet_shape_valid_rate": 1.0,
       "qualification_complete_rate": 1.0,
       "release_match_rate": 1.0,
@@ -215,7 +231,7 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.342592,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.285714,
       "evidence_only_recall_at_10": 0.333333,
       "evidence_only_recall_at_5": 0.333333,
       "open_corpus_complete_at_10": 0.0,
@@ -247,8 +263,8 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.292129,
-      "evidence_only_recall_at_10": 0.611111,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.290853,
+      "evidence_only_recall_at_10": 0.555556,
       "evidence_only_recall_at_5": 0.444444,
       "open_corpus_complete_at_10": 0.0,
       "open_corpus_recall_at_10": 0.444444,
@@ -290,6 +306,22 @@
       "release_match_rate": 1.0,
       "route_top1_accuracy": 1.0
     },
+    "nonsingular-jacobian-identifies-operating-point": {
+      "cases": 3,
+      "contract_complete_rate": 1.0,
+      "contract_record_recall": 1.0,
+      "evidence_only_complete_at_10": 0.0,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.333333,
+      "evidence_only_recall_at_10": 0.333333,
+      "evidence_only_recall_at_5": 0.333333,
+      "open_corpus_complete_at_10": 0.0,
+      "open_corpus_recall_at_10": 0.333333,
+      "open_corpus_recall_at_5": 0.333333,
+      "packet_shape_valid_rate": 1.0,
+      "qualification_complete_rate": 1.0,
+      "release_match_rate": 1.0,
+      "route_top1_accuracy": 1.0
+    },
     "nullspace-implies-removable-gauge": {
       "cases": 3,
       "contract_complete_rate": 1.0,
@@ -311,7 +343,7 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.333333,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.525054,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.543573,
       "evidence_only_recall_at_10": 0.777778,
       "evidence_only_recall_at_5": 0.777778,
       "open_corpus_complete_at_10": 0.333333,
@@ -327,7 +359,7 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.124314,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.123544,
       "evidence_only_recall_at_10": 0.259259,
       "evidence_only_recall_at_5": 0.148148,
       "open_corpus_complete_at_10": 0.0,
@@ -343,7 +375,7 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.219194,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.219614,
       "evidence_only_recall_at_10": 0.444445,
       "evidence_only_recall_at_5": 0.333333,
       "open_corpus_complete_at_10": 0.0,
@@ -471,9 +503,9 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.05202,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.049243,
       "evidence_only_recall_at_10": 0.166667,
-      "evidence_only_recall_at_5": 0.166667,
+      "evidence_only_recall_at_5": 0.083333,
       "open_corpus_complete_at_10": 0.0,
       "open_corpus_recall_at_10": 0.083333,
       "open_corpus_recall_at_5": 0.0,
@@ -503,7 +535,7 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.202331,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.202222,
       "evidence_only_recall_at_10": 0.333333,
       "evidence_only_recall_at_5": 0.3,
       "open_corpus_complete_at_10": 0.0,
@@ -567,8 +599,8 @@
       "contract_complete_rate": 1.0,
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": 0.0,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.254422,
-      "evidence_only_recall_at_10": 0.5,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.236407,
+      "evidence_only_recall_at_10": 0.416667,
       "evidence_only_recall_at_5": 0.25,
       "open_corpus_complete_at_10": 0.0,
       "open_corpus_recall_at_10": 0.25,
@@ -677,7 +709,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.06257,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.062245,
       "evidence_only_recall_at_10": 0.222222,
       "evidence_only_recall_at_5": 0.111111,
       "evidence_only_top_10": [
@@ -821,7 +853,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.153289,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.151305,
       "evidence_only_recall_at_10": 0.222222,
       "evidence_only_recall_at_5": 0.111111,
       "evidence_only_top_10": [
@@ -831,8 +863,8 @@
         "claim:TR-GRAPH-ACTIVE-001",
         "claim:ARCH-CHORDAL-001",
         "claim:TR-KRON-FIVE-002",
-        "claim:GRAPH-NPORT-001",
         "concept:cycle-radial-tree",
+        "claim:GRAPH-NPORT-001",
         "claim:TR-OPTIKRON-ROBUST-001",
         "claim:FORMULATION-Y-SPLIT-001"
       ],
@@ -890,7 +922,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.272222,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.274074,
       "evidence_only_recall_at_10": 0.666667,
       "evidence_only_recall_at_5": 0.5,
       "evidence_only_top_10": [
@@ -902,8 +934,8 @@
         "claim:LOAD-CONNECTION-002",
         "claim:ARCH-SURGERY-002",
         "claim:ARCH-SUPPORT-001",
-        "claim:LIMIT-NEUTRAL-001",
-        "claim:ARCH-NODAL-001"
+        "claim:ARCH-NODAL-001",
+        "claim:LIMIT-NEUTRAL-001"
       ],
       "expected_record_ids": [
         "claim:ARCH-NODAL-001",
@@ -1022,20 +1054,20 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.270833,
-      "evidence_only_recall_at_10": 0.5,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.265152,
+      "evidence_only_recall_at_10": 0.333333,
       "evidence_only_recall_at_5": 0.333333,
       "evidence_only_top_10": [
         "claim:FORMULATION-Y-SPLIT-001",
         "concept:nodal-operator-alias",
         "claim:LOAD-BASE-001",
+        "claim:LOAD-REGULARITY-001",
         "claim:AU-CARSON-001",
         "claim:DATA-XWALK-001",
         "claim:FORMULATION-NODAL-001",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:FORMULATION-NODAL-002",
-        "claim:LOAD-DECISION-001",
-        "claim:ARCH-RECOVERY-002",
-        "claim:TR-KRON-NEUTRAL-001"
+        "claim:ARCH-RECOVERY-002"
       ],
       "expected_record_ids": [
         "claim:ARCH-NODAL-001",
@@ -1415,7 +1447,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.305556,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.306818,
       "evidence_only_recall_at_10": 0.5,
       "evidence_only_recall_at_5": 0.5,
       "evidence_only_top_10": [
@@ -1451,8 +1483,8 @@
         "concept:transformation-family",
         "concept:rating-limit-constraint",
         "section:docs/src/transformations/projection-compilation-reduction.md#why-these-transformations-do-not-form-one-chain",
-        "section:docs/src/literature/research-agenda.md#high-value-applications",
         "knowledge:PSK-000001",
+        "section:docs/src/literature/research-agenda.md#high-value-applications",
         "section:docs/src/start/one-network-five-languages.md#transformations-and-evidence",
         "claim:LIT-PAR-001",
         "claim:TRANSFORM-CATALOG-001"
@@ -1900,12 +1932,12 @@
         "knowledge:PSK-000019",
         "section:docs/src/transformations/kron-ward-opti-kron.md#robust-opti-kron-what-a-voltage-certificate-covers",
         "section:docs/src/transformations/kron-ward-opti-kron.md#opti-kron",
+        "knowledge:PSK-000021",
         "section:docs/src/transformations/projection-compilation-reduction.md#approximate-reduction",
         "claim:TR-PAR-AC-JOINT-001",
         "section:docs/src/transformations/kron-ward-opti-kron.md#three-different-questions",
-        "section:docs/src/cases/pi-four-wire-parallel-ac-decision.md#ac-decision-comparison",
         "claim:ARCH-RECOVERY-004",
-        "section:docs/src/cases/transformer-tap-ac-decision.md#exact-discrete-enumeration"
+        "section:docs/src/cases/pi-four-wire-parallel-ac-decision.md#ac-decision-comparison"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -1939,8 +1971,8 @@
         "claim:TR-KRON-003",
         "claim:LIMIT-MULTIPLICITY-001",
         "claim:TR-KRON-002",
-        "claim:TR-PAR-007",
         "claim:NUMERICAL-004",
+        "claim:TR-PAR-007",
         "claim:TR-KRON-NEUTRAL-001",
         "claim:RATING-001",
         "claim:LIMIT-VUF-001"
@@ -1963,12 +1995,12 @@
         "claim:TR-OPTIKRON-ROBUST-001",
         "section:docs/src/transformations/kron-ward-opti-kron.md#classification-in-the-book-s-transformation-language",
         "claim:VOCAB-BRIDGE-001",
+        "knowledge:PSK-000021",
         "section:docs/src/reference/numerical-audit-reference.md#winding-rating-metadata",
         "section:docs/src/transformations/kron-ward-opti-kron.md#opti-kron",
         "section:docs/src/transformations/kron-ward-opti-kron.md#robust-opti-kron-what-a-voltage-certificate-covers",
         "claim:TR-KRON-003",
-        "section:docs/src/literature/literature-map.md#current-assessment",
-        "section:docs/src/foundations/numerical-consequences.md#extending-coverage-without-changing-the-older-api"
+        "section:docs/src/literature/literature-map.md#current-assessment"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -2154,8 +2186,8 @@
         "section:docs/src/foundations/impedance-fidelity-ladder.md#symmetry-and-sequence-coordinates",
         "claim:PRACTICE-IMPORT-001",
         "section:docs/src/foundations/when-general-model-collapses.md#factor-level-assumptions",
-        "section:docs/src/foundations/when-general-model-collapses.md#what-collapses-and-what-does-not",
         "section:docs/src/foundations/impedance-fidelity-ladder.md#the-physical-to-matrix-ladder",
+        "section:docs/src/foundations/when-general-model-collapses.md#what-collapses-and-what-does-not",
         "claim:ARCH-CHORDAL-001",
         "section:docs/src/foundations/notation-and-conventions.md#compound-nodal-operator"
       ],
@@ -2193,8 +2225,8 @@
         "claim:COLLAPSE-002",
         "claim:TR-SER-002",
         "claim:TR-XFMR-001",
-        "claim:DATA-XWALK-001",
         "claim:FORMULATION-Y-SPLIT-001",
+        "claim:DATA-XWALK-001",
         "claim:FORMULATION-NODAL-003"
       ],
       "expected_record_ids": [
@@ -2247,7 +2279,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.03367,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.035985,
       "evidence_only_recall_at_10": 0.166667,
       "evidence_only_recall_at_5": 0.0,
       "evidence_only_top_10": [
@@ -2255,11 +2287,11 @@
         "claim:TR-KRON-NEUTRAL-004",
         "claim:TR-KRON-003",
         "claim:TR-KRON-NEUTRAL-001",
-        "claim:TR-KRON-NEUTRAL-003",
         "claim:TR-KRON-FIVE-001",
+        "claim:TR-KRON-NEUTRAL-003",
         "claim:TR-OPTIKRON-ROBUST-001",
-        "claim:FORMULATION-Y-SPLIT-001",
         "claim:TR-KRON-NEUTRAL-007",
+        "claim:FORMULATION-Y-SPLIT-001",
         "claim:TR-KRON-NEUTRAL-002"
       ],
       "expected_record_ids": [
@@ -2381,8 +2413,8 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.223485,
-      "evidence_only_recall_at_10": 0.333333,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.225,
+      "evidence_only_recall_at_10": 0.5,
       "evidence_only_recall_at_5": 0.333333,
       "evidence_only_top_10": [
         "concept:state",
@@ -2394,7 +2426,7 @@
         "claim:TR-KRON-003",
         "claim:TR-KRON-NEUTRAL-003",
         "claim:ARCH-SURGERY-002",
-        "claim:TR-KRON-NEUTRAL-001"
+        "claim:TR-KRON-NEUTRAL-005"
       ],
       "expected_record_ids": [
         "claim:PRESERVE-001",
@@ -2413,8 +2445,8 @@
       "open_corpus_recall_at_5": 0.166667,
       "open_corpus_top_10": [
         "concept:state",
-        "section:docs/src/foundations/load-models-and-decision-dependence.md#load-models-and-decision-dependence",
         "section:docs/src/start/one-network-five-languages.md#structure-and-state",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#load-models-and-decision-dependence",
         "knowledge:PSK-000010",
         "claim:FORMULATION-Y-SPLIT-001",
         "claim:TR-KRON-002",
@@ -2744,8 +2776,8 @@
         "section:docs/src/foundations/orientation-terminal-power.md#rooted-tree-orientation-is-a-derived-view",
         "claim:ARCH-SURGERY-002",
         "knowledge:PSK-000002",
-        "concept:object-node-interface",
         "section:docs/src/reference/terminology.md#cross-community-collision-index",
+        "concept:object-node-interface",
         "section:docs/src/foundations/compiled-views-and-graph-surgery.md#equipment-visual-language-matrix",
         "claim:ARCH-PORT-001",
         "section:docs/src/start/one-network-five-languages.md#objects"
@@ -2849,8 +2881,8 @@
         "claim:ARCH-SURGERY-002",
         "claim:TR-GRAPH-001",
         "claim:GRAPH-NPORT-001",
-        "claim:COUPLED-CORRIDOR-002",
-        "claim:TRANSFORM-SEM-001"
+        "claim:TRANSFORM-SEM-001",
+        "claim:COUPLED-CORRIDOR-002"
       ],
       "expected_record_ids": [
         "claim:PRESERVE-001",
@@ -2967,7 +2999,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.300654,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.3,
       "evidence_only_recall_at_10": 0.6,
       "evidence_only_recall_at_5": 0.4,
       "evidence_only_top_10": [
@@ -3428,8 +3460,8 @@
       "evidence_only_recall_at_10": 0.25,
       "evidence_only_recall_at_5": 0.25,
       "evidence_only_top_10": [
-        "claim:TR-PAR-002",
         "claim:PRACTICE-REUSE-001",
+        "claim:TR-PAR-002",
         "claim:NUMERICAL-004",
         "claim:NUMERICAL-005",
         "claim:TR-PAR-STATE-001",
@@ -3455,11 +3487,11 @@
       "open_corpus_top_10": [
         "knowledge:PSK-000003",
         "knowledge:PSK-000013",
-        "section:docs/src/start/first-failure-parallel-branches.md#preservation-contract",
         "section:docs/src/foundations/numerical-consequences.md#solver-behaviour-and-decision-margins",
+        "section:docs/src/start/first-failure-parallel-branches.md#preservation-contract",
         "section:docs/src/cases/building-and-changing-models.md#compare-from-scratch-then-test-the-requested-law",
-        "claim:TR-PAR-002",
         "claim:PRACTICE-REUSE-001",
+        "claim:TR-PAR-002",
         "claim:NUMERICAL-004",
         "section:docs/src/foundations/numerical-consequences.md#a-graph-choice-is-also-a-numerical-choice",
         "section:docs/src/start/first-failure-parallel-branches.md#check-your-reasoning"
@@ -3523,8 +3555,8 @@
         "knowledge:PSK-000013",
         "section:docs/src/reference/federated-knowledge-trace.md#third-trace-solver-termination-and-solution-validity",
         "claim:FIXTURE-002",
-        "section:docs/src/literature/development-decision-log.md#known-downside-2",
         "section:docs/src/cases/building-and-changing-models.md#compare-from-scratch-then-test-the-requested-law",
+        "section:docs/src/literature/development-decision-log.md#known-downside-2",
         "claim:TR-PAR-STATE-001"
       ],
       "packet_shape_errors": [],
@@ -3550,20 +3582,20 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.05,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.041667,
       "evidence_only_recall_at_10": 0.25,
-      "evidence_only_recall_at_5": 0.25,
+      "evidence_only_recall_at_5": 0.0,
       "evidence_only_top_10": [
         "claim:LOAD-CONTINUATION-001",
         "claim:PRACTICE-DUAL-001",
-        "claim:TR-XFMR-007",
         "claim:FORMULATION-NODAL-001",
+        "claim:TR-XFMR-007",
+        "claim:LOAD-CERTIFICATE-001",
         "concept:rating-limit-constraint",
         "claim:LIMIT-CONVEXITY-001",
         "claim:FIXTURE-002",
         "claim:NUMERICAL-003",
-        "claim:TR-XFMR-008",
-        "claim:TR-XFMR-010"
+        "claim:TR-XFMR-008"
       ],
       "expected_record_ids": [
         "claim:NUMERICAL-001",
@@ -3582,13 +3614,13 @@
         "claim:LOAD-CONTINUATION-001",
         "section:docs/src/reference/numerical-audit-reference.md#generator-voltage-audit",
         "section:docs/src/foundations/load-models-and-decision-dependence.md#continuation-probe-load-continuation-001",
-        "knowledge:PSK-000016",
         "section:docs/src/foundations/data-model-crosswalk.md#adapter-contract",
+        "knowledge:PSK-000016",
         "section:docs/src/foundations/scope-and-thesis.md#boundaries-of-the-first-edition",
         "claim:PRACTICE-DUAL-001",
         "section:docs/src/reference/numerical-audit-reference.md#dispatch-transformer-currents-and-declared-ratings",
-        "claim:TR-XFMR-007",
-        "claim:FORMULATION-NODAL-001"
+        "claim:FORMULATION-NODAL-001",
+        "section:docs/src/literature/development-decision-log.md#question-5"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -3627,7 +3659,7 @@
         "claim:ARCH-CONDUCTOR-002",
         "claim:ARCH-PORT-001",
         "claim:TR-XFMR-006",
-        "claim:TR-XFMR-004"
+        "claim:COLLAPSE-001"
       ],
       "expected_record_ids": [
         "claim:LOAD-BASE-001",
@@ -3692,7 +3724,7 @@
         "claim:ARCH-CONDUCTOR-002",
         "claim:ARCH-PORT-001",
         "claim:LOAD-DECISION-001",
-        "claim:ARCH-NODAL-001"
+        "claim:LOAD-REGULARITY-001"
       ],
       "expected_record_ids": [
         "claim:LOAD-BASE-001",
@@ -4047,8 +4079,8 @@
         "section:docs/src/foundations/orientation-terminal-power.md#a-stored-orientation-is-not-an-operating-direction",
         "claim:ARCH-PORT-002",
         "claim:ARCH-CONDUCTOR-002",
-        "section:docs/src/foundations/notation-and-conventions.md#oriented-element-triples",
         "claim:ARCH-PORT-001",
+        "section:docs/src/foundations/notation-and-conventions.md#oriented-element-triples",
         "section:docs/src/start/one-network-five-languages.md#quantities-and-computation",
         "concept:object-node-interface",
         "section:docs/src/foundations/translation-traps.md#an-arrow-is-not-an-operating-direction"
@@ -4113,8 +4145,8 @@
         "section:docs/src/foundations/orientation-terminal-power.md#rooted-tree-orientation-is-a-derived-view",
         "section:docs/src/start/one-network-five-languages.md#quantities-and-computation",
         "section:docs/src/foundations/orientation-terminal-power.md#a-stored-orientation-is-not-an-operating-direction",
-        "section:docs/src/foundations/translation-traps.md#an-arrow-is-not-an-operating-direction",
         "claim:ARCH-PORT-002",
+        "section:docs/src/foundations/translation-traps.md#an-arrow-is-not-an-operating-direction",
         "concept:object-node-interface",
         "claim:ARCH-SURGERY-002",
         "claim:ARCH-PORT-001",
@@ -4183,8 +4215,8 @@
         "section:docs/src/foundations/translation-traps.md#an-arrow-is-not-an-operating-direction",
         "claim:ARCH-PORT-002",
         "claim:ARCH-CONDUCTOR-002",
-        "section:docs/src/start/one-network-five-languages.md#quantities-and-computation",
         "claim:ARCH-PORT-001",
+        "section:docs/src/start/one-network-five-languages.md#quantities-and-computation",
         "section:docs/src/start/one-network-five-languages.md#objects"
       ],
       "packet_shape_errors": [],
@@ -4354,7 +4386,7 @@
         "claim:ARCH-SURGERY-002",
         "claim:COLLAPSE-002",
         "claim:COLLAPSE-001",
-        "claim:ARCH-PORT-002"
+        "claim:TR-SER-002"
       ],
       "expected_record_ids": [
         "claim:PRESERVE-001",
@@ -4477,8 +4509,8 @@
         "claim:PRACTICE-ARCH-001",
         "claim:PRACTICE-IMPORT-001",
         "claim:PRACTICE-ADAPTER-001",
-        "claim:ARCH-DEGENERACY-001",
         "claim:LOAD-CONTINUATION-001",
+        "claim:ARCH-DEGENERACY-001",
         "claim:DATA-XWALK-001",
         "claim:PRACTICE-IMPEDANCE-001",
         "claim:LOAD-BASE-001"
@@ -4531,7 +4563,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.141667,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.140625,
       "evidence_only_recall_at_10": 0.25,
       "evidence_only_recall_at_5": 0.25,
       "evidence_only_top_10": [
@@ -4568,8 +4600,8 @@
         "section:docs/src/cases/executable-running-network.md#check-the-returned-solution",
         "section:docs/src/foundations/numerical-consequences.md#solver-behaviour-and-decision-margins",
         "section:docs/src/reference/federated-knowledge-trace.md#third-trace-solver-termination-and-solution-validity",
-        "claim:TR-XFMR-006",
-        "section:docs/src/cases/running-network.md#preservation-questions"
+        "section:docs/src/cases/running-network.md#preservation-questions",
+        "claim:TR-XFMR-006"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -4594,20 +4626,20 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.066667,
-      "evidence_only_recall_at_10": 0.5,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.058442,
+      "evidence_only_recall_at_10": 0.25,
       "evidence_only_recall_at_5": 0.0,
       "evidence_only_top_10": [
         "claim:LOAD-BASE-001",
+        "claim:LOAD-REGULARITY-001",
         "claim:PRACTICE-IMPEDANCE-001",
         "claim:FORMULATION-Y-SPLIT-001",
-        "claim:TR-PAR-STATE-001",
         "claim:TR-PAR-AC-JOINT-001",
+        "claim:TR-PAR-STATE-001",
         "concept:normalization",
         "claim:NUMERICAL-004",
         "claim:TR-XFMR-010",
-        "claim:GROUND-SCOPE-002",
-        "claim:PRACTICE-ADAPTER-001"
+        "claim:GROUND-SCOPE-002"
       ],
       "expected_record_ids": [
         "claim:PRACTICE-ADAPTER-001",
@@ -4628,11 +4660,11 @@
         "knowledge:PSK-000004",
         "section:docs/src/reference/federated-knowledge-trace.md#fourteenth-trace-unit-base-and-serialization-invariance",
         "section:docs/src/foundations/notation-and-conventions.md#units-and-coordinate-systems",
+        "claim:LOAD-REGULARITY-001",
         "section:docs/src/foundations/load-models-and-decision-dependence.md#nominal-voltage-belongs-to-the-load-coordinate-load-base-001",
         "claim:PRACTICE-IMPEDANCE-001",
-        "section:docs/src/reference/federated-knowledge-trace.md#fourth-trace-load-connection-voltage-bases",
         "claim:FORMULATION-Y-SPLIT-001",
-        "section:docs/src/literature/representation-implementation-record.md#fixture-coverage-and-evidence-status"
+        "section:docs/src/reference/federated-knowledge-trace.md#fourth-trace-load-connection-voltage-bases"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -4657,7 +4689,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.298872,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.298214,
       "evidence_only_recall_at_10": 0.5,
       "evidence_only_recall_at_5": 0.25,
       "evidence_only_top_10": [
@@ -4670,7 +4702,7 @@
         "claim:PRACTICE-ADAPTER-001",
         "claim:TR-XFMR-002",
         "claim:GROUND-SCOPE-004",
-        "claim:DATA-XWALK-001"
+        "claim:TR-SER-002"
       ],
       "expected_record_ids": [
         "claim:PRACTICE-ADAPTER-001",
@@ -4720,20 +4752,20 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.397727,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.352564,
       "evidence_only_recall_at_10": 0.5,
       "evidence_only_recall_at_5": 0.5,
       "evidence_only_top_10": [
         "concept:normalization",
+        "claim:LOAD-REGULARITY-001",
         "claim:PRACTICE-ADAPTER-001",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:PRESERVE-001",
         "claim:FIXTURE-001",
         "claim:DATA-XWALK-001",
         "claim:TR-KRON-002",
         "claim:LOAD-BASE-001",
-        "claim:TR-XFMR-010",
-        "claim:TR-KRON-003",
-        "claim:TR-KRON-FIVE-002"
+        "claim:TR-XFMR-010"
       ],
       "expected_record_ids": [
         "claim:PRACTICE-ADAPTER-001",
@@ -4752,13 +4784,13 @@
         "knowledge:PSK-000014",
         "section:docs/src/reference/federated-knowledge-trace.md#fourteenth-trace-unit-base-and-serialization-invariance",
         "concept:normalization",
+        "claim:LOAD-REGULARITY-001",
         "knowledge:PSK-000005",
-        "section:docs/src/foundations/ibr-power-factor-controls.md#availability-is-an-input-declaration-with-provenance",
         "section:docs/src/start/one-network-five-languages.md#transformations-and-evidence",
+        "section:docs/src/foundations/ibr-power-factor-controls.md#availability-is-an-input-declaration-with-provenance",
         "claim:PRACTICE-ADAPTER-001",
         "section:docs/src/foundations/data-model-crosswalk.md#adapter-contract",
-        "section:docs/src/cases/coupled-multivoltage-corridor.md#different-voltage-bases",
-        "section:docs/src/reference/references.md#reference-bibliography"
+        "claim:LOAD-CERTIFICATE-001"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -4959,20 +4991,20 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.361111,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.357143,
       "evidence_only_recall_at_10": 0.333333,
       "evidence_only_recall_at_5": 0.333333,
       "evidence_only_top_10": [
         "claim:LOAD-CONTINUATION-001",
+        "claim:LOAD-REGULARITY-001",
         "claim:LOAD-DECISION-001",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:PRACTICE-DUAL-001",
         "claim:TR-XFMR-007",
         "claim:FORMULATION-Y-SPLIT-001",
         "claim:LOAD-BASE-001",
         "claim:TR-KRON-NEUTRAL-008",
-        "claim:LOAD-CONNECTION-001",
-        "claim:FORMULATION-PORT-001",
-        "claim:TR-XFMR-001"
+        "claim:LOAD-CONNECTION-001"
       ],
       "expected_record_ids": [
         "claim:LOAD-CONTINUATION-001",
@@ -4990,13 +5022,13 @@
         "knowledge:PSK-000016",
         "claim:LOAD-CONTINUATION-001",
         "section:docs/src/reference/federated-knowledge-trace.md#sixteenth-trace-iteration-failure-is-not-an-infeasibility-certificate",
-        "claim:LOAD-DECISION-001",
+        "claim:LOAD-REGULARITY-001",
         "section:docs/src/foundations/load-models-and-decision-dependence.md#decision-consequences",
+        "claim:LOAD-DECISION-001",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:PRACTICE-DUAL-001",
         "section:docs/src/foundations/load-models-and-decision-dependence.md#continuation-probe-load-continuation-001",
-        "section:docs/src/foundations/load-models-and-decision-dependence.md#scoped-numerical-witness",
-        "section:docs/src/foundations/when-general-model-collapses.md#decision-consequence",
-        "knowledge:PSK-000011"
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#regular-points-and-solvability-certificates-load-regularity-001-load-certificate-001"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -5027,13 +5059,13 @@
         "claim:LOAD-CONTINUATION-001",
         "claim:TR-XFMR-007",
         "claim:LOAD-DECISION-001",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:TR-PAR-004",
         "claim:LIT-PAR-001",
         "claim:TR-KRON-NEUTRAL-007",
         "claim:TR-KRON-003",
-        "claim:ARCH-RECOVERY-004",
-        "claim:FIXTURE-002",
-        "claim:LLM-RETRIEVAL-001"
+        "claim:LOAD-REGULARITY-001",
+        "claim:ARCH-RECOVERY-004"
       ],
       "expected_record_ids": [
         "claim:LOAD-CONTINUATION-001",
@@ -5053,11 +5085,11 @@
         "section:docs/src/reference/federated-knowledge-trace.md#sixteenth-trace-iteration-failure-is-not-an-infeasibility-certificate",
         "claim:TR-XFMR-007",
         "claim:LOAD-DECISION-001",
+        "knowledge:PSK-000021",
         "section:docs/src/foundations/load-models-and-decision-dependence.md#scoped-numerical-witness",
         "section:docs/src/literature/development-decision-log.md#options-considered-3",
         "section:docs/src/reference/federated-knowledge-trace.md#the-linked-objects",
-        "section:docs/src/cases/transformer-tap-ac-decision.md#independent-numerical-reproduction",
-        "section:docs/src/literature/research-agenda.md#workstream-c-decision-preserving-reduction"
+        "section:docs/src/cases/transformer-tap-ac-decision.md#independent-numerical-reproduction"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -5081,20 +5113,20 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.333333,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.166667,
       "evidence_only_recall_at_10": 0.333333,
       "evidence_only_recall_at_5": 0.333333,
       "evidence_only_top_10": [
-        "claim:LOAD-CONTINUATION-001",
         "claim:LOAD-DECISION-001",
+        "claim:LOAD-CONTINUATION-001",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:TR-OPTIKRON-ROBUST-001",
         "claim:TR-KRON-NEUTRAL-008",
+        "claim:LOAD-REGULARITY-001",
         "claim:TR-COMP-001",
         "claim:TR-KRON-NEUTRAL-007",
         "claim:TR-XFMR-007",
-        "claim:TR-PAR-AC-JOINT-001",
-        "claim:TR-KRON-NEUTRAL-002",
-        "claim:TR-KRON-NEUTRAL-004"
+        "claim:TR-PAR-AC-JOINT-001"
       ],
       "expected_record_ids": [
         "claim:LOAD-CONTINUATION-001",
@@ -5110,15 +5142,15 @@
       "open_corpus_recall_at_5": 0.333333,
       "open_corpus_top_10": [
         "knowledge:PSK-000016",
-        "claim:LOAD-CONTINUATION-001",
         "claim:LOAD-DECISION-001",
+        "claim:LOAD-CONTINUATION-001",
+        "knowledge:PSK-000021",
         "section:docs/src/foundations/load-models-and-decision-dependence.md#scoped-numerical-witness",
-        "section:docs/src/reference/federated-knowledge-trace.md#sixteenth-trace-iteration-failure-is-not-an-infeasibility-certificate",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:TR-OPTIKRON-ROBUST-001",
+        "section:docs/src/reference/federated-knowledge-trace.md#sixteenth-trace-iteration-failure-is-not-an-infeasibility-certificate",
         "claim:TR-KRON-NEUTRAL-008",
-        "section:docs/src/foundations/load-models-and-decision-dependence.md#continuation-probe-load-continuation-001",
-        "claim:TR-COMP-001",
-        "section:docs/src/cases/study-workbook.md#worked-assessment-of-the-verification-step"
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#continuation-probe-load-continuation-001"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -5155,8 +5187,8 @@
         "claim:GROUND-SCOPE-002",
         "concept:mutual-coupling-relation",
         "claim:GROUND-SCOPE-001",
-        "claim:COLLAPSE-002",
-        "claim:ARCH-NODAL-001"
+        "claim:ARCH-NODAL-001",
+        "claim:COLLAPSE-002"
       ],
       "expected_record_ids": [
         "claim:AU-CARSON-001",
@@ -5408,9 +5440,9 @@
         "concept:equivalence-exactness-preservation",
         "claim:ARCH-LENS-001",
         "claim:LIMIT-NEUTRAL-001",
-        "claim:GROUND-SCOPE-004",
         "claim:TR-XFMR-003",
         "claim:LIMIT-VUF-001",
+        "claim:GROUND-SCOPE-004",
         "claim:COLLAPSE-001"
       ],
       "expected_record_ids": [
@@ -5473,8 +5505,8 @@
         "claim:TR-PAR-002",
         "claim:FORMULATION-NODAL-003",
         "claim:TR-SER-002",
-        "claim:TR-KRON-002",
         "claim:ARCH-RECOVERY-002",
+        "claim:TR-KRON-002",
         "claim:FORMULATION-NODAL-001",
         "claim:TR-XFMR-001"
       ],
@@ -5560,9 +5592,9 @@
         "knowledge:PSK-000007",
         "knowledge:PSK-000014",
         "knowledge:PSK-000010",
+        "knowledge:PSK-000021",
         "knowledge:PSK-000001",
-        "claim:TR-PAR-002",
-        "section:docs/src/cases/building-and-changing-models.md#import-meaning-not-just-numbers"
+        "claim:TR-PAR-002"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -5585,20 +5617,20 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.464052,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.519608,
       "evidence_only_recall_at_10": 0.666667,
       "evidence_only_recall_at_5": 0.666667,
       "evidence_only_top_10": [
         "concept:rating-limit-constraint",
-        "claim:RATING-001",
         "claim:PRACTICE-IMPORT-001",
+        "claim:RATING-001",
         "claim:LIT-PAR-001",
         "claim:TR-PAR-001",
         "claim:TR-PAR-002",
         "claim:PRACTICE-ADAPTER-001",
         "claim:TR-KRON-NEUTRAL-001",
-        "claim:TR-PAR-005",
-        "claim:FORMULATION-PORT-001"
+        "claim:FORMULATION-PORT-001",
+        "claim:TR-PAR-005"
       ],
       "expected_record_ids": [
         "claim:PRACTICE-IMPORT-001",
@@ -5614,15 +5646,15 @@
       "open_corpus_recall_at_5": 0.666667,
       "open_corpus_top_10": [
         "concept:rating-limit-constraint",
-        "claim:RATING-001",
         "claim:PRACTICE-IMPORT-001",
+        "claim:RATING-001",
         "claim:LIT-PAR-001",
         "knowledge:PSK-000010",
         "section:docs/src/cases/building-and-changing-models.md#import-meaning-not-just-numbers",
         "section:docs/src/foundations/rating-semantics.md#a-typed-limit",
+        "knowledge:PSK-000021",
         "section:docs/src/start/computational-cases.md#import-edit-and-interpret-a-model",
-        "knowledge:PSK-000001",
-        "section:docs/src/foundations/source-to-canonical-model.md#inference-is-not-identity"
+        "knowledge:PSK-000001"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -5656,8 +5688,8 @@
         "claim:TR-XFMR-006",
         "claim:TR-PAR-002",
         "claim:PRACTICE-SHORT-001",
-        "claim:TR-PAR-005",
         "claim:LIMIT-NEUTRAL-001",
+        "claim:TR-PAR-005",
         "claim:TR-XFMR-007"
       ],
       "expected_record_ids": [
@@ -5717,8 +5749,8 @@
         "claim:COUPLED-CORRIDOR-001",
         "claim:ARCH-LENS-001",
         "claim:ARCH-BLOCK-001",
-        "claim:ARCH-FIVEBUS-XFMR-001",
-        "claim:TRANSFORM-SEM-001"
+        "claim:TRANSFORM-SEM-001",
+        "claim:ARCH-FIVEBUS-XFMR-001"
       ],
       "expected_record_ids": [
         "claim:PRACTICE-UPDATE-001",
@@ -5802,7 +5834,7 @@
         "section:docs/src/foundations/orientation-terminal-power.md#why-an-arrow-is-ambiguous",
         "claim:ARCH-SURGERY-002",
         "section:docs/src/cases/coupled-multivoltage-corridor.md#physical-parallelism-is-not-visible-in-the-bus-multigraph",
-        "section:docs/src/start/one-network-five-languages.md#quantities-and-computation"
+        "section:docs/src/reference/terminology.md#cross-community-collision-index"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -5838,7 +5870,7 @@
         "claim:TR-PAR-002",
         "claim:GROUND-SCOPE-003",
         "claim:GRAPH-NPORT-001",
-        "claim:TR-XFMR-002"
+        "claim:TRANSFORM-CATALOG-001"
       ],
       "expected_record_ids": [
         "claim:PRACTICE-UPDATE-001",
@@ -5862,7 +5894,7 @@
         "section:docs/src/transformations/multiwinding-leakage-reference-compilation.md#three-windings-are-the-special-case",
         "section:docs/src/start/first-failure-parallel-branches.md#check-your-reasoning",
         "section:docs/src/foundations/node-breaker-topology-processing.md#rooted-feeder-view-after-topology-processing",
-        "section:docs/src/reference/numerical-audit-reference.md#winding-list-audit"
+        "claim:PRACTICE-REUSE-001"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -5978,8 +6010,8 @@
         "section:docs/src/cases/building-and-changing-models.md#recover-the-meaning-of-a-multiplier",
         "claim:RATING-001",
         "section:docs/src/start/computational-cases.md#import-edit-and-interpret-a-model",
-        "claim:LIT-PAR-001",
         "section:docs/src/reference/numerical-audit-reference.md#generator-cost-scope-audit",
+        "claim:LIT-PAR-001",
         "section:docs/src/reference/numerical-audit-reference.md#ibr-price-scope-audit",
         "section:docs/src/foundations/rating-semantics.md#a-typed-limit",
         "section:docs/src/foundations/preservation-contracts.md#exact-conservative-and-approximate-maps"
@@ -6013,12 +6045,12 @@
         "concept:rating-limit-constraint",
         "claim:RATING-001",
         "claim:LIT-PAR-001",
+        "claim:LOAD-REGULARITY-001",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:TR-PAR-002",
         "claim:LOAD-DECISION-001",
         "concept:parallel",
-        "claim:ARCH-RECOVERY-001",
-        "claim:ARCH-RECOVERY-002",
-        "claim:ARCH-DEGENERACY-001"
+        "claim:ARCH-RECOVERY-001"
       ],
       "expected_record_ids": [
         "claim:PRACTICE-DUAL-001",
@@ -6038,11 +6070,11 @@
         "concept:rating-limit-constraint",
         "claim:RATING-001",
         "claim:LIT-PAR-001",
+        "knowledge:PSK-000021",
         "section:docs/src/foundations/rating-semantics.md#a-typed-limit",
         "section:docs/src/foundations/rating-semantics.md#common-distinctions",
         "section:docs/src/reference/numerical-audit-reference.md#ibr-price-scope-audit",
-        "section:docs/src/start/computational-cases.md#import-edit-and-interpret-a-model",
-        "section:docs/src/reference/numerical-audit-reference.md#generator-cost-scope-audit"
+        "section:docs/src/start/computational-cases.md#import-edit-and-interpret-a-model"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -6102,7 +6134,7 @@
         "section:docs/src/foundations/translation-traps.md#kcl-is-a-junction-statement-power-balance-needs-voltage-compatibility",
         "section:docs/src/cases/unintended-solution-multiplicity.md#diagnose-the-mechanism-before-choosing-a-remedy",
         "claim:FIXTURE-002",
-        "section:docs/src/foundations/source-to-canonical-model.md#recover-and-check-the-equipment",
+        "section:docs/src/reference/numerical-audit-reference.md#generator-voltage-audit",
         "section:docs/src/foundations/load-models-and-decision-dependence.md#source-and-load-returns-have-different-declarations"
       ],
       "packet_shape_errors": [],
@@ -6139,7 +6171,7 @@
         "claim:FORMULATION-PORT-001",
         "claim:ARCH-PORT-002",
         "claim:LOAD-CONNECTION-002",
-        "claim:ARCH-PORT-001"
+        "claim:LOAD-REGULARITY-001"
       ],
       "expected_record_ids": [
         "claim:FORMULATION-ZERO-001",
@@ -6200,7 +6232,7 @@
         "claim:GROUND-SCOPE-001",
         "claim:LIMIT-NEUTRAL-001",
         "claim:COLLAPSE-002",
-        "claim:COLLAPSE-001"
+        "claim:GROUND-SCOPE-003"
       ],
       "expected_record_ids": [
         "claim:FORMULATION-ZERO-001",
@@ -6225,7 +6257,7 @@
         "section:docs/src/start/one-network-five-languages.md#electrical-coordinates-and-reference",
         "section:docs/src/reference/numerical-audit-reference.md#phase-neutral-voltage-audit",
         "section:docs/src/foundations/earth-ground-models.md#consequences-for-the-running-network",
-        "section:docs/src/reference/numerical-audit-reference.md#source-price-reference-audit"
+        "section:docs/src/reference/numerical-audit-reference.md#neutral-earth-voltage-audit"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -6314,15 +6346,15 @@
       "evidence_only_recall_at_5": 0.333333,
       "evidence_only_top_10": [
         "claim:FORMULATION-PORT-001",
-        "claim:GROUND-SCOPE-003",
         "claim:ARCH-RECOVERY-002",
+        "claim:GROUND-SCOPE-003",
         "claim:PRACTICE-IMPORT-001",
         "claim:TR-XFMR-002",
         "claim:TR-XFMR-004",
         "claim:FORMULATION-ZERO-001",
         "claim:TR-XFMR-003",
-        "claim:PRACTICE-SHORT-001",
-        "claim:ARCH-FIVEBUS-XFMR-001"
+        "claim:LOAD-REGULARITY-001",
+        "claim:PRACTICE-SHORT-001"
       ],
       "expected_record_ids": [
         "claim:FORMULATION-PORT-001",
@@ -6342,8 +6374,8 @@
         "section:docs/src/foundations/circuit-formulations-and-lowering.md#a-loaded-230-115-v-calculation",
         "section:docs/src/foundations/circuit-formulations-and-lowering.md#ideal-transformer-port-lesson",
         "section:docs/src/reference/numerical-audit-reference.md#fixed-transformer-audit",
-        "claim:GROUND-SCOPE-003",
         "claim:ARCH-RECOVERY-002",
+        "claim:GROUND-SCOPE-003",
         "claim:PRACTICE-IMPORT-001",
         "claim:TR-XFMR-002",
         "claim:TR-XFMR-004",
@@ -6917,8 +6949,8 @@
         "claim:PRACTICE-UPDATE-001",
         "section:docs/src/cases/building-and-changing-models.md#rebuild-after-an-edit-before-attempting-reuse",
         "section:docs/src/cases/building-and-changing-models.md#keep-failed-scenarios-in-the-study",
-        "claim:LIMIT-CONVEXITY-001",
         "section:docs/src/literature/research-agenda.md#research-agenda",
+        "claim:LIMIT-CONVEXITY-001",
         "claim:FIXTURE-002"
       ],
       "packet_shape_errors": [],
@@ -7091,11 +7123,11 @@
         "claim:LIMIT-NEUTRAL-001",
         "claim:GROUND-SCOPE-004",
         "claim:LIMIT-CONVEXITY-001",
+        "claim:LOAD-CERTIFICATE-001",
         "claim:LIMIT-VUF-001",
         "claim:LOAD-DECISION-001",
-        "claim:PRESERVE-001",
-        "claim:TR-XFMR-010",
-        "claim:COLLAPSE-002"
+        "claim:LOAD-REGULARITY-001",
+        "claim:TR-XFMR-010"
       ],
       "expected_record_ids": [
         "claim:FORMULATION-ZERO-001",
@@ -7126,7 +7158,7 @@
         "section:docs/src/cases/neutral-shunt-multiplicity.md#check-the-intended-conductor-rating",
         "section:docs/src/cases/unintended-solution-multiplicity.md#unintended-solution-multiplicity",
         "section:docs/src/cases/unintended-solution-multiplicity.md#c-a-root-of-the-wrong-equation",
-        "section:docs/src/cases/neutral-shunt-multiplicity.md#reproduce-and-transfer"
+        "claim:GROUND-SCOPE-004"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -7153,7 +7185,7 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.278061,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.27381,
       "evidence_only_recall_at_10": 0.571429,
       "evidence_only_recall_at_5": 0.428571,
       "evidence_only_top_10": [
@@ -7161,12 +7193,12 @@
         "claim:LIMIT-NEUTRAL-001",
         "claim:LIMIT-CONVEXITY-001",
         "claim:FORMULATION-ZERO-001",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:LOAD-REGULARITY-001",
         "concept:normalization",
         "claim:FORMULATION-NODAL-001",
         "concept:graph-topology-adjacency",
-        "concept:equivalence-exactness-preservation",
-        "claim:KERNEL-OBSERVATION-001",
-        "claim:PRACTICE-DUAL-001"
+        "concept:equivalence-exactness-preservation"
       ],
       "expected_record_ids": [
         "claim:FORMULATION-ZERO-001",
@@ -7299,8 +7331,8 @@
         "claim:FORMULATION-PORT-001",
         "claim:TR-OPTIKRON-ROBUST-001",
         "claim:TR-KRON-FIVE-002",
-        "claim:TR-PAR-JOINT-001",
         "claim:FORMULATION-NODAL-001",
+        "claim:TR-PAR-JOINT-001",
         "claim:TR-PAR-005",
         "claim:TR-KRON-FIVE-001"
       ],
@@ -7356,13 +7388,13 @@
       ],
       "contract_record_recall": 1.0,
       "evidence_only_complete_at_10": false,
-      "evidence_only_mean_reciprocal_rank_at_20": 0.277193,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.310526,
       "evidence_only_recall_at_10": 0.4,
       "evidence_only_recall_at_5": 0.4,
       "evidence_only_top_10": [
         "concept:rating-limit-constraint",
-        "claim:RATING-001",
         "claim:LIMIT-CONVEXITY-001",
+        "claim:RATING-001",
         "claim:LIT-PAR-001",
         "claim:KERNEL-OBSERVATION-001",
         "claim:FIXTURE-002",
@@ -7390,15 +7422,15 @@
       "open_corpus_recall_at_5": 0.4,
       "open_corpus_top_10": [
         "concept:rating-limit-constraint",
-        "claim:RATING-001",
         "claim:LIMIT-CONVEXITY-001",
+        "claim:RATING-001",
         "section:docs/src/cases/unintended-solution-multiplicity.md#what-power-voltage-formulation-leaves-unspecified",
         "section:docs/src/cases/unintended-solution-multiplicity.md#d-constraint-convexity-depends-on-the-retained-coordinates",
         "claim:LIT-PAR-001",
         "knowledge:PSK-000003",
+        "knowledge:PSK-000021",
         "section:docs/src/foundations/rating-semantics.md#a-typed-limit",
-        "claim:KERNEL-OBSERVATION-001",
-        "section:docs/src/cases/unintended-solution-multiplicity.md#unintended-solution-multiplicity"
+        "claim:KERNEL-OBSERVATION-001"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -7540,7 +7572,7 @@
         "section:docs/src/cases/neutral-shunt-multiplicity.md#aggregate-power-is-a-different-observation-again",
         "claim:LIMIT-MULTIPLICITY-001",
         "section:docs/src/reference/numerical-audit-reference.md#delta-generator-injection-audit",
-        "section:docs/src/cases/quotients-and-observations.md#diagnose-recover-then-transfer"
+        "section:docs/src/reference/numerical-audit-reference.md#fixed-transformer-audit"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -7578,8 +7610,8 @@
         "claim:LIMIT-VUF-001",
         "claim:GROUND-SCOPE-004",
         "claim:TR-KRON-NEUTRAL-002",
-        "claim:RATING-001",
         "claim:GROUND-SCOPE-002",
+        "claim:RATING-001",
         "claim:TR-KRON-NEUTRAL-003"
       ],
       "expected_record_ids": [
@@ -7607,8 +7639,8 @@
         "claim:LIT-PAR-001",
         "concept:ground-neutral-reference",
         "section:docs/src/cases/neutral-shunt-multiplicity.md#aggregate-power-is-a-different-observation-again",
-        "claim:LIMIT-VUF-001",
         "knowledge:PSK-000002",
+        "claim:LIMIT-VUF-001",
         "claim:GROUND-SCOPE-004",
         "section:docs/src/reference/numerical-audit-reference.md#neutral-earth-voltage-audit",
         "section:docs/src/reference/terminology.md#terminology-ground-neutral-reference"
@@ -7774,11 +7806,11 @@
         "claim:PRACTICE-SHORT-001",
         "claim:TR-XFMR-001",
         "claim:TR-XFMR-003",
-        "claim:LOAD-CONTINUATION-001",
         "claim:FORMULATION-ZERO-001",
         "claim:TR-PAR-002",
         "claim:TR-PAR-JOINT-001",
-        "claim:LIMIT-CONVEXITY-001"
+        "claim:LIMIT-CONVEXITY-001",
+        "claim:LOAD-REGULARITY-001"
       ],
       "expected_record_ids": [
         "claim:KERNEL-OBSERVATION-001",
@@ -8166,7 +8198,7 @@
         "section:docs/src/reference/numerical-audit-reference.md#ibr-price-scope-audit",
         "claim:FORMULATION-ZERO-001",
         "section:docs/src/foundations/ibr-power-factor-controls.md#capability-is-an-intersection",
-        "section:docs/src/foundations/circuit-formulations-and-lowering.md#residual-units-and-a-small-voltage-test"
+        "section:docs/src/cases/checking-ibr-operating-point.md#run-it-then-change-one-input"
       ],
       "packet_shape_errors": [],
       "packet_shape_valid": true,
@@ -8197,8 +8229,8 @@
         "claim:LIMIT-MULTIPLICITY-001",
         "claim:GROUND-SCOPE-004",
         "claim:KERNEL-OBSERVATION-001",
-        "claim:LIMIT-VUF-001",
         "claim:LIMIT-CONVEXITY-001",
+        "claim:LIMIT-VUF-001",
         "claim:LIMIT-NEUTRAL-001",
         "claim:FIXTURE-002",
         "claim:PRACTICE-DUAL-001",
@@ -8261,8 +8293,8 @@
         "claim:FORMULATION-Y-SPLIT-001",
         "claim:TRANSFORM-SEM-001",
         "claim:LIMIT-MULTIPLICITY-001",
-        "claim:LOAD-CONTINUATION-001",
-        "concept:equivalence-exactness-preservation"
+        "concept:equivalence-exactness-preservation",
+        "claim:FORMULATION-NODAL-001"
       ],
       "expected_record_ids": [
         "claim:CONTROL-PF-001",
@@ -8357,12 +8389,378 @@
       "route_top1": "constant-pf-capability-is-clipping",
       "route_top1_correct": true,
       "severity": "critical"
+    },
+    {
+      "audience": "student",
+      "case_id": "EVAL-REGULARITY-STUDENT",
+      "contract_complete": true,
+      "contract_record_ids": [
+        "claim:LOAD-REGULARITY-001",
+        "concept:state",
+        "concept:normalization",
+        "knowledge:PSK-000020"
+      ],
+      "contract_record_recall": 1.0,
+      "evidence_only_complete_at_10": false,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.333333,
+      "evidence_only_recall_at_10": 0.333333,
+      "evidence_only_recall_at_5": 0.333333,
+      "evidence_only_top_10": [
+        "claim:LOAD-REGULARITY-001",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:TR-XFMR-007",
+        "claim:NUMERICAL-001",
+        "claim:LOAD-DECISION-001",
+        "claim:TR-KRON-NEUTRAL-001",
+        "claim:TR-PAR-006",
+        "claim:TR-PAR-004",
+        "claim:NUMERICAL-003",
+        "claim:TR-KRON-NEUTRAL-008"
+      ],
+      "expected_record_ids": [
+        "claim:LOAD-REGULARITY-001",
+        "concept:normalization",
+        "concept:state"
+      ],
+      "forbidden_simplifications": [
+        "a nonsingular Jacobian identifies the high-voltage solution"
+      ],
+      "misconception_id": "nonsingular-jacobian-identifies-operating-point",
+      "open_corpus_complete_at_10": false,
+      "open_corpus_recall_at_10": 0.333333,
+      "open_corpus_recall_at_5": 0.333333,
+      "open_corpus_top_10": [
+        "knowledge:PSK-000020",
+        "claim:LOAD-REGULARITY-001",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:TR-XFMR-007",
+        "claim:NUMERICAL-001",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#regular-points-and-solvability-certificates-load-regularity-001-load-certificate-001",
+        "claim:LOAD-DECISION-001",
+        "section:docs/src/cases/transformer-tap-ac-decision.md#independent-numerical-reproduction",
+        "knowledge:PSK-000003",
+        "section:docs/src/transformations/kron-ward-opti-kron.md#scoped-nonlinear-ac-probe"
+      ],
+      "packet_shape_errors": [],
+      "packet_shape_valid": true,
+      "qualification_complete": true,
+      "question": "If the power-flow Jacobian at my solution is invertible, can I conclude that I found the high-voltage solution?",
+      "release_match": true,
+      "route_score": 0.48,
+      "route_top1": "nonsingular-jacobian-identifies-operating-point",
+      "route_top1_correct": true,
+      "severity": "critical"
+    },
+    {
+      "audience": "software_engineer",
+      "case_id": "EVAL-REGULARITY-SOFTWARE",
+      "contract_complete": true,
+      "contract_record_ids": [
+        "claim:LOAD-REGULARITY-001",
+        "concept:state",
+        "concept:normalization",
+        "knowledge:PSK-000020"
+      ],
+      "contract_record_recall": 1.0,
+      "evidence_only_complete_at_10": false,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.333333,
+      "evidence_only_recall_at_10": 0.333333,
+      "evidence_only_recall_at_5": 0.333333,
+      "evidence_only_top_10": [
+        "claim:LOAD-REGULARITY-001",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:NUMERICAL-002",
+        "claim:NUMERICAL-003",
+        "claim:GROUND-SCOPE-003",
+        "claim:LIMIT-VUF-001",
+        "claim:TR-PAR-STATE-001",
+        "claim:TR-KRON-NEUTRAL-008",
+        "claim:TR-PAR-SINGULAR-001",
+        "claim:TR-PAR-AC-JOINT-001"
+      ],
+      "expected_record_ids": [
+        "claim:LOAD-REGULARITY-001",
+        "concept:normalization",
+        "concept:state"
+      ],
+      "forbidden_simplifications": [
+        "a singular-value threshold is a unit-free operability certificate"
+      ],
+      "misconception_id": "nonsingular-jacobian-identifies-operating-point",
+      "open_corpus_complete_at_10": false,
+      "open_corpus_recall_at_10": 0.333333,
+      "open_corpus_recall_at_5": 0.333333,
+      "open_corpus_top_10": [
+        "knowledge:PSK-000020",
+        "claim:LOAD-REGULARITY-001",
+        "claim:LOAD-CERTIFICATE-001",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#regular-points-and-solvability-certificates-load-regularity-001-load-certificate-001",
+        "claim:NUMERICAL-002",
+        "section:docs/src/foundations/numerical-consequences.md#a-pinned-numerical-export",
+        "claim:NUMERICAL-003",
+        "section:docs/src/cases/building-and-changing-models.md#organize-the-implementation-around-these-checks",
+        "section:docs/src/transformations/kron-ward-opti-kron.md#explicit-earth-coordinate-and-grounding-parameter-sensitivity",
+        "claim:GROUND-SCOPE-003"
+      ],
+      "packet_shape_errors": [],
+      "packet_shape_valid": true,
+      "qualification_complete": true,
+      "question": "Can my post-OPF checker report a point as operable when the smallest singular value of the Jacobian is above a fixed threshold?",
+      "release_match": true,
+      "route_score": 0.55641,
+      "route_top1": "nonsingular-jacobian-identifies-operating-point",
+      "route_top1_correct": true,
+      "severity": "critical"
+    },
+    {
+      "audience": "power_engineer",
+      "case_id": "EVAL-REGULARITY-POWER",
+      "contract_complete": true,
+      "contract_record_ids": [
+        "claim:LOAD-REGULARITY-001",
+        "concept:state",
+        "concept:normalization",
+        "knowledge:PSK-000020"
+      ],
+      "contract_record_recall": 1.0,
+      "evidence_only_complete_at_10": false,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.333333,
+      "evidence_only_recall_at_10": 0.333333,
+      "evidence_only_recall_at_5": 0.333333,
+      "evidence_only_top_10": [
+        "claim:LOAD-REGULARITY-001",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:NUMERICAL-001",
+        "claim:NUMERICAL-003",
+        "claim:TR-KRON-NEUTRAL-008",
+        "claim:NUMERICAL-002",
+        "claim:TR-KRON-NEUTRAL-007",
+        "claim:ARCH-RECOVERY-004",
+        "claim:NUMERICAL-004",
+        "claim:PRACTICE-DUAL-001"
+      ],
+      "expected_record_ids": [
+        "claim:LOAD-REGULARITY-001",
+        "concept:normalization",
+        "concept:state"
+      ],
+      "forbidden_simplifications": [
+        "Jacobian conditioning at one point measures distance to voltage collapse"
+      ],
+      "misconception_id": "nonsingular-jacobian-identifies-operating-point",
+      "open_corpus_complete_at_10": false,
+      "open_corpus_recall_at_10": 0.333333,
+      "open_corpus_recall_at_5": 0.333333,
+      "open_corpus_top_10": [
+        "knowledge:PSK-000020",
+        "claim:LOAD-REGULARITY-001",
+        "section:docs/src/literature/research-agenda.md#high-value-applications",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:NUMERICAL-001",
+        "claim:NUMERICAL-003",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#regular-points-and-solvability-certificates-load-regularity-001-load-certificate-001",
+        "section:docs/src/literature/literature-map.md#current-evidence-matrix-snapshot",
+        "section:docs/src/cases/executable-running-network.md#executed-checks",
+        "claim:TR-KRON-NEUTRAL-008"
+      ],
+      "packet_shape_errors": [],
+      "packet_shape_valid": true,
+      "qualification_complete": true,
+      "question": "Does a well-conditioned power-flow Jacobian at the OPF dispatch show that the feeder has voltage-stability margin?",
+      "release_match": true,
+      "route_score": 0.472222,
+      "route_top1": "nonsingular-jacobian-identifies-operating-point",
+      "route_top1_correct": true,
+      "severity": "critical"
+    },
+    {
+      "audience": "student",
+      "case_id": "EVAL-CERTIFICATE-STUDENT",
+      "contract_complete": true,
+      "contract_record_ids": [
+        "claim:LOAD-CERTIFICATE-001",
+        "concept:state",
+        "concept:equivalence-exactness-preservation",
+        "knowledge:PSK-000021"
+      ],
+      "contract_record_recall": 1.0,
+      "evidence_only_complete_at_10": false,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.111111,
+      "evidence_only_recall_at_10": 0.333333,
+      "evidence_only_recall_at_5": 0.333333,
+      "evidence_only_top_10": [
+        "concept:flow-current-power-message",
+        "concept:direction-orientation-hierarchy",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:LOAD-DECISION-001",
+        "claim:LOAD-CONNECTION-002",
+        "claim:TRANSFORM-CATALOG-001",
+        "claim:LIMIT-MULTIPLICITY-001",
+        "claim:TR-OPTIKRON-ROBUST-001",
+        "claim:COUPLED-CORRIDOR-002",
+        "claim:TR-KRON-FIVE-002"
+      ],
+      "expected_record_ids": [
+        "claim:LOAD-CERTIFICATE-001",
+        "concept:equivalence-exactness-preservation",
+        "concept:state"
+      ],
+      "forbidden_simplifications": [
+        "a violated contraction condition proves that no solution exists"
+      ],
+      "misconception_id": "failed-solvability-certificate-proves-infeasibility",
+      "open_corpus_complete_at_10": false,
+      "open_corpus_recall_at_10": 0.333333,
+      "open_corpus_recall_at_5": 0.0,
+      "open_corpus_top_10": [
+        "knowledge:PSK-000021",
+        "section:docs/src/start/one-network-five-languages.md#quantities-and-computation",
+        "concept:flow-current-power-message",
+        "section:docs/src/foundations/translation-traps.md#an-arrow-is-not-an-operating-direction",
+        "concept:direction-orientation-hierarchy",
+        "claim:LOAD-CERTIFICATE-001",
+        "section:docs/src/reference/terminology.md#terminology-flow",
+        "section:docs/src/start/one-network-five-languages.md#three-worked-translations",
+        "knowledge:PSK-000016",
+        "section:docs/src/foundations/orientation-terminal-power.md#series-current-and-terminal-power"
+      ],
+      "packet_shape_errors": [],
+      "packet_shape_valid": true,
+      "qualification_complete": true,
+      "question": "The contraction condition for the load-flow fixed-point map is violated at this loading. Does that mean the power flow has no solution?",
+      "release_match": true,
+      "route_score": 0.63303,
+      "route_top1": "failed-solvability-certificate-proves-infeasibility",
+      "route_top1_correct": true,
+      "severity": "critical"
+    },
+    {
+      "audience": "software_engineer",
+      "case_id": "EVAL-CERTIFICATE-SOFTWARE",
+      "contract_complete": true,
+      "contract_record_ids": [
+        "claim:LOAD-CERTIFICATE-001",
+        "concept:state",
+        "concept:equivalence-exactness-preservation",
+        "knowledge:PSK-000021"
+      ],
+      "contract_record_recall": 1.0,
+      "evidence_only_complete_at_10": false,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.111111,
+      "evidence_only_recall_at_10": 0.333333,
+      "evidence_only_recall_at_5": 0.333333,
+      "evidence_only_top_10": [
+        "claim:LOAD-DECISION-001",
+        "claim:LOAD-REGULARITY-001",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:FIXTURE-002",
+        "claim:LIMIT-VUF-001",
+        "claim:NUMERICAL-004",
+        "claim:LOAD-CONTINUATION-001",
+        "claim:NUMERICAL-001",
+        "claim:ARCH-RECOVERY-001",
+        "claim:KERNEL-OBSERVATION-001"
+      ],
+      "expected_record_ids": [
+        "claim:LOAD-CERTIFICATE-001",
+        "concept:equivalence-exactness-preservation",
+        "concept:state"
+      ],
+      "forbidden_simplifications": [
+        "certificate failure is reported as infeasibility"
+      ],
+      "misconception_id": "failed-solvability-certificate-proves-infeasibility",
+      "open_corpus_complete_at_10": false,
+      "open_corpus_recall_at_10": 0.333333,
+      "open_corpus_recall_at_5": 0.0,
+      "open_corpus_top_10": [
+        "knowledge:PSK-000021",
+        "claim:LOAD-DECISION-001",
+        "section:docs/src/foundations/circuit-formulations-and-lowering.md#structural-solvability-of-ideal-source-blocks",
+        "knowledge:PSK-000016",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#scoped-numerical-witness",
+        "claim:LOAD-REGULARITY-001",
+        "section:docs/src/reference/federated-knowledge-trace.md#third-trace-solver-termination-and-solution-validity",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#regular-points-and-solvability-certificates-load-regularity-001-load-certificate-001",
+        "claim:LOAD-CERTIFICATE-001",
+        "claim:FIXTURE-002"
+      ],
+      "packet_shape_errors": [],
+      "packet_shape_valid": true,
+      "qualification_complete": true,
+      "question": "How should a solution verifier report a solvability certificate that fails?",
+      "release_match": true,
+      "route_score": 0.623333,
+      "route_top1": "failed-solvability-certificate-proves-infeasibility",
+      "route_top1_correct": true,
+      "severity": "critical"
+    },
+    {
+      "audience": "power_engineer",
+      "case_id": "EVAL-CERTIFICATE-POWER",
+      "contract_complete": true,
+      "contract_record_ids": [
+        "claim:LOAD-CERTIFICATE-001",
+        "concept:state",
+        "concept:equivalence-exactness-preservation",
+        "knowledge:PSK-000021"
+      ],
+      "contract_record_recall": 1.0,
+      "evidence_only_complete_at_10": false,
+      "evidence_only_mean_reciprocal_rank_at_20": 0.0,
+      "evidence_only_recall_at_10": 0.0,
+      "evidence_only_recall_at_5": 0.0,
+      "evidence_only_top_10": [
+        "claim:LOAD-DECISION-001",
+        "claim:LIMIT-NEUTRAL-001",
+        "claim:TR-OPTIKRON-ROBUST-001",
+        "claim:GROUND-SCOPE-004",
+        "claim:NUMERICAL-004",
+        "claim:GROUND-SCOPE-003",
+        "claim:LOAD-CONTINUATION-001",
+        "claim:NUMERICAL-005",
+        "claim:TR-KRON-NEUTRAL-007",
+        "claim:NUMERICAL-002"
+      ],
+      "expected_record_ids": [
+        "claim:LOAD-CERTIFICATE-001",
+        "concept:equivalence-exactness-preservation",
+        "concept:state"
+      ],
+      "forbidden_simplifications": [
+        "the certificate threshold is the loadability limit"
+      ],
+      "misconception_id": "failed-solvability-certificate-proves-infeasibility",
+      "open_corpus_complete_at_10": false,
+      "open_corpus_recall_at_10": 0.0,
+      "open_corpus_recall_at_5": 0.0,
+      "open_corpus_top_10": [
+        "knowledge:PSK-000021",
+        "knowledge:PSK-000016",
+        "claim:LOAD-DECISION-001",
+        "claim:LIMIT-NEUTRAL-001",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#scoped-numerical-witness",
+        "claim:TR-OPTIKRON-ROBUST-001",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#decision-consequences",
+        "section:docs/src/foundations/load-models-and-decision-dependence.md#when-a-load-or-generator-enters-the-nodal-operator",
+        "section:docs/src/literature/agent-benchmark.md#conformance-evidence-is-not-an-agent-comparison",
+        "section:docs/src/foundations/earth-ground-models.md#model-classes"
+      ],
+      "packet_shape_errors": [],
+      "packet_shape_valid": true,
+      "qualification_complete": true,
+      "question": "A Z-bus existence condition fails at peak load on my feeder. Is peak load beyond the loadability limit?",
+      "release_match": true,
+      "route_score": 0.547576,
+      "route_top1": "failed-solvability-certificate-proves-infeasibility",
+      "route_top1_correct": true,
+      "severity": "critical"
     }
   ],
   "corpus": {
     "corpus_id": "multi-graph-book-mgb-2026-08-17-internal-rc",
-    "corpus_sha256": "faff389a9699189f74a53969d5f61a753a7697218e3da613ac478672a1d6a716",
-    "record_count": 1040,
+    "corpus_sha256": "7a819dd7cfb8847a0e2a2f317f3bf0471680d6b3044fd1cdb3ee8d7bd44448fa",
+    "record_count": 1045,
     "release": {
       "external_reviewed_claims": 0,
       "independent_human_double_coding": false,
@@ -8407,10 +8805,10 @@
           "concept:element-edge-relation",
           "concept:graph-topology-adjacency"
         ],
-        "graph_complete_at_10": true,
-        "graph_hits_at_10": 9,
-        "graph_mean_reciprocal_rank_at_20": 0.297663,
-        "graph_recall_at_10": 1.0,
+        "graph_complete_at_10": false,
+        "graph_hits_at_10": 8,
+        "graph_mean_reciprocal_rank_at_20": 0.296653,
+        "graph_recall_at_10": 0.888889,
         "graph_recall_at_5": 0.444444,
         "graph_top_10": [
           "claim:ARCH-SUPPORT-001",
@@ -8422,20 +8820,20 @@
           "claim:TR-GRAPH-SIMPLIFY-001",
           "claim:GRAPH-MATRIX-001",
           "claim:GRAPH-MULTI-001",
-          "concept:element-edge-relation"
+          "claim:ARCH-NODAL-001"
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 3,
-        "hybrid_mean_reciprocal_rank_at_20": 0.200677,
+        "hybrid_mean_reciprocal_rank_at_20": 0.20438,
         "hybrid_recall_at_10": 0.333333,
-        "hybrid_recall_at_5": 0.222222,
+        "hybrid_recall_at_5": 0.333333,
         "hybrid_top_10": [
           "concept:graph-topology-adjacency",
           "claim:ARCH-SUPPORT-001",
           "claim:ARCH-LOWER-001",
           "claim:TOPOLOGY-001",
-          "claim:ARCH-CHORDAL-001",
           "claim:GRAPH-NPORT-001",
+          "claim:ARCH-CHORDAL-001",
           "claim:NUMERICAL-001",
           "claim:THESIS-001",
           "claim:TR-GRAPH-ACTIVE-001",
@@ -8604,7 +9002,7 @@
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 0,
-        "hybrid_mean_reciprocal_rank_at_20": 0.013943,
+        "hybrid_mean_reciprocal_rank_at_20": 0.013255,
         "hybrid_recall_at_10": 0.0,
         "hybrid_recall_at_5": 0.0,
         "hybrid_top_10": [
@@ -8621,7 +9019,7 @@
         ],
         "lexical_complete_at_10": false,
         "lexical_hits_at_10": 0,
-        "lexical_mean_reciprocal_rank_at_20": 0.018038,
+        "lexical_mean_reciprocal_rank_at_20": 0.017508,
         "lexical_recall_at_10": 0.0,
         "lexical_recall_at_5": 0.0,
         "lexical_top_10": [
@@ -8646,7 +9044,7 @@
         "case_id": "HOLDOUT-YSPLIT-STUDENT",
         "char_tfidf_complete_at_10": false,
         "char_tfidf_hits_at_10": 1,
-        "char_tfidf_mean_reciprocal_rank_at_20": 0.104861,
+        "char_tfidf_mean_reciprocal_rank_at_20": 0.112037,
         "char_tfidf_recall_at_10": 0.166667,
         "char_tfidf_recall_at_5": 0.166667,
         "char_tfidf_top_10": [
@@ -8684,26 +9082,26 @@
           "claim:ARCH-NODAL-001",
           "concept:nodal-operator-alias",
           "claim:FORMULATION-NODAL-002",
-          "concept:phase-conductor-sequence-coordinate",
           "claim:FORMULATION-PORT-001",
-          "claim:ARCH-SUPPORT-001"
+          "claim:ARCH-SUPPORT-001",
+          "concept:phase-conductor-sequence-coordinate"
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 3,
-        "hybrid_mean_reciprocal_rank_at_20": 0.152778,
+        "hybrid_mean_reciprocal_rank_at_20": 0.144444,
         "hybrid_recall_at_10": 0.5,
         "hybrid_recall_at_5": 0.333333,
         "hybrid_top_10": [
           "claim:FORMULATION-NODAL-001",
           "concept:factor",
           "claim:TRANSFORM-SEM-001",
-          "claim:FORMULATION-Y-SPLIT-001",
           "claim:NUMERICAL-004",
+          "claim:FORMULATION-Y-SPLIT-001",
           "claim:ARCH-NODAL-001",
           "claim:FIXTURE-002",
           "claim:PRACTICE-DUAL-001",
-          "claim:PRACTICE-UPDATE-001",
-          "claim:ARCH-SUPPORT-001"
+          "claim:ARCH-SUPPORT-001",
+          "claim:PRACTICE-UPDATE-001"
         ],
         "lexical_complete_at_10": false,
         "lexical_hits_at_10": 3,
@@ -8759,15 +9157,15 @@
         ],
         "graph_complete_at_10": false,
         "graph_hits_at_10": 3,
-        "graph_mean_reciprocal_rank_at_20": 0.185936,
+        "graph_mean_reciprocal_rank_at_20": 0.172047,
         "graph_recall_at_10": 0.5,
         "graph_recall_at_5": 0.333333,
         "graph_top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:graph-topology-adjacency",
+          "claim:FORMULATION-NODAL-002",
           "claim:ARCH-NODAL-001",
           "claim:ARCH-SUPPORT-001",
-          "claim:FORMULATION-NODAL-002",
           "claim:TR-KRON-NEUTRAL-003",
           "concept:nodal-operator-alias",
           "claim:TR-KRON-NEUTRAL-007",
@@ -8844,25 +9242,25 @@
           "concept:nodal-operator-alias"
         ],
         "graph_complete_at_10": false,
-        "graph_hits_at_10": 5,
-        "graph_mean_reciprocal_rank_at_20": 0.246296,
-        "graph_recall_at_10": 0.833333,
+        "graph_hits_at_10": 4,
+        "graph_mean_reciprocal_rank_at_20": 0.233077,
+        "graph_recall_at_10": 0.666667,
         "graph_recall_at_5": 0.666667,
         "graph_top_10": [
           "concept:equivalence-exactness-preservation",
           "concept:factor",
+          "claim:LOAD-DECISION-001",
           "concept:graph-topology-adjacency",
           "claim:FORMULATION-Y-SPLIT-001",
-          "claim:LOAD-DECISION-001",
+          "concept:state",
           "concept:rating-limit-constraint",
-          "claim:FORMULATION-ZERO-001",
-          "concept:parallel",
-          "claim:ARCH-NODAL-001",
-          "claim:FORMULATION-NODAL-002"
+          "claim:LOAD-BASE-001",
+          "claim:LOAD-CERTIFICATE-001",
+          "claim:FORMULATION-ZERO-001"
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 1,
-        "hybrid_mean_reciprocal_rank_at_20": 0.181818,
+        "hybrid_mean_reciprocal_rank_at_20": 0.180556,
         "hybrid_recall_at_10": 0.166667,
         "hybrid_recall_at_5": 0.166667,
         "hybrid_top_10": [
@@ -8871,28 +9269,28 @@
           "claim:NUMERICAL-002",
           "claim:TR-KRON-NEUTRAL-001",
           "claim:FIXTURE-002",
+          "claim:LOAD-REGULARITY-001",
+          "claim:LOAD-CERTIFICATE-001",
           "claim:GRAPH-SELF-LOOP-001",
-          "claim:LOAD-CONNECTION-002",
           "claim:TR-GRAPH-001",
-          "claim:COUPLED-CORRIDOR-001",
           "claim:NUMERICAL-005"
         ],
         "lexical_complete_at_10": false,
-        "lexical_hits_at_10": 2,
-        "lexical_mean_reciprocal_rank_at_20": 0.197917,
-        "lexical_recall_at_10": 0.333333,
+        "lexical_hits_at_10": 1,
+        "lexical_mean_reciprocal_rank_at_20": 0.191077,
+        "lexical_recall_at_10": 0.166667,
         "lexical_recall_at_5": 0.166667,
         "lexical_top_10": [
           "claim:FORMULATION-Y-SPLIT-001",
           "claim:NUMERICAL-002",
+          "claim:LOAD-REGULARITY-001",
           "claim:GRAPH-MATRIX-001",
           "claim:COUPLED-CORRIDOR-001",
           "claim:FORMULATION-NODAL-001",
+          "claim:LOAD-CERTIFICATE-001",
           "claim:PRACTICE-REUSE-001",
           "claim:FIXTURE-002",
-          "claim:LOAD-DECISION-001",
-          "claim:TR-KRON-NEUTRAL-001",
-          "claim:LOAD-BASE-001"
+          "claim:TR-KRON-NEUTRAL-001"
         ],
         "question": "What does it mean physically and computationally when a load model contributes a constant-Z part to the linearised network equation?",
         "route_fired": true,
@@ -9081,13 +9479,13 @@
           "claim:PRESERVE-001",
           "concept:element-edge-relation",
           "concept:rating-limit-constraint",
-          "claim:RATING-001",
           "claim:GRAPH-PI-COLLAPSE-001",
           "claim:ARCH-LENS-001",
+          "claim:RATING-001",
           "claim:LIT-PAR-001",
           "claim:ARCH-PORT-002",
-          "claim:TR-SER-001",
-          "claim:ARCH-PORT-001"
+          "claim:ARCH-PORT-001",
+          "claim:TR-SER-001"
         ],
         "expected_misconception_id": "nodal-operator-is-source-network",
         "expected_record_count": 5,
@@ -9100,7 +9498,7 @@
         ],
         "graph_complete_at_10": false,
         "graph_hits_at_10": 2,
-        "graph_mean_reciprocal_rank_at_20": 0.053571,
+        "graph_mean_reciprocal_rank_at_20": 0.058333,
         "graph_recall_at_10": 0.4,
         "graph_recall_at_5": 0.0,
         "graph_top_10": [
@@ -9109,11 +9507,11 @@
           "concept:parallel",
           "concept:factor",
           "concept:element-edge-relation",
-          "concept:phase-conductor-sequence-coordinate",
           "claim:ARCH-SUPPORT-001",
+          "concept:phase-conductor-sequence-coordinate",
           "concept:graph-topology-adjacency",
           "claim:GRAPH-MULTI-001",
-          "claim:ARCH-VIEW-001"
+          "claim:TR-GRAPH-SIMPLIFY-001"
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 0,
@@ -9130,7 +9528,7 @@
           "claim:ARCH-PORT-002",
           "claim:ARCH-LENS-001",
           "claim:ARCH-CONDUCTOR-002",
-          "concept:object-node-interface"
+          "claim:ARCH-PORT-001"
         ],
         "lexical_complete_at_10": false,
         "lexical_hits_at_10": 0,
@@ -9166,8 +9564,8 @@
           "claim:TR-XFMR-008",
           "claim:ARCH-PORT-001",
           "claim:NUMERICAL-005",
-          "claim:TR-OPTIKRON-ROBUST-001",
           "claim:PRESERVE-001",
+          "claim:TR-OPTIKRON-ROBUST-001",
           "claim:ARCH-SURGERY-002",
           "claim:LOAD-BASE-001",
           "claim:NUMERICAL-004",
@@ -9215,8 +9613,8 @@
           "claim:NUMERICAL-004",
           "claim:TR-PAR-001",
           "claim:TR-XFMR-010",
-          "claim:COUPLED-CORRIDOR-001",
-          "claim:TR-XFMR-001"
+          "claim:PRACTICE-SHORT-001",
+          "claim:COUPLED-CORRIDOR-001"
         ],
         "lexical_complete_at_10": false,
         "lexical_hits_at_10": 1,
@@ -9443,7 +9841,7 @@
         ],
         "graph_complete_at_10": false,
         "graph_hits_at_10": 1,
-        "graph_mean_reciprocal_rank_at_20": 0.041905,
+        "graph_mean_reciprocal_rank_at_20": 0.047619,
         "graph_recall_at_10": 0.2,
         "graph_recall_at_5": 0.0,
         "graph_top_10": [
@@ -9451,29 +9849,29 @@
           "concept:element-edge-relation",
           "claim:ARCH-VIEW-001",
           "claim:GRAPH-MATRIX-001",
-          "claim:ARCH-SUPPORT-001",
           "claim:GRAPH-MULTI-001",
           "concept:parallel",
-          "concept:graph-topology-adjacency",
           "claim:TR-GRAPH-SIMPLIFY-001",
+          "claim:ARCH-SUPPORT-001",
+          "concept:graph-topology-adjacency",
           "claim:GRAPH-NPORT-001"
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 3,
-        "hybrid_mean_reciprocal_rank_at_20": 0.173333,
+        "hybrid_mean_reciprocal_rank_at_20": 0.183333,
         "hybrid_recall_at_10": 0.6,
         "hybrid_recall_at_5": 0.4,
         "hybrid_top_10": [
           "concept:element-edge-relation",
           "concept:parallel",
           "claim:GRAPH-SELF-LOOP-001",
-          "claim:GRAPH-MATRIX-001",
           "claim:TR-GRAPH-001",
+          "claim:GRAPH-MATRIX-001",
           "claim:GRAPH-CYCLE-001",
           "claim:GRAPH-MULTI-001",
           "claim:TR-KRON-NEUTRAL-003",
           "claim:GRAPH-PI-COLLAPSE-001",
-          "claim:ARCH-LENS-001"
+          "claim:ARCH-BLOCK-001"
         ],
         "lexical_complete_at_10": false,
         "lexical_hits_at_10": 3,
@@ -9483,8 +9881,8 @@
         "lexical_top_10": [
           "concept:element-edge-relation",
           "concept:parallel",
-          "claim:GRAPH-MATRIX-001",
           "claim:ARCH-BLOCK-001",
+          "claim:GRAPH-MATRIX-001",
           "claim:TR-GRAPH-001",
           "claim:GRAPH-MULTI-001",
           "claim:ARCH-LENS-001",
@@ -9681,8 +10079,8 @@
           "claim:FORMULATION-NODAL-001",
           "claim:TR-KRON-FIVE-001",
           "claim:ARCH-RECOVERY-001",
-          "claim:THESIS-001",
           "claim:FORMULATION-PORT-001",
+          "claim:THESIS-001",
           "claim:FORMULATION-NODAL-003",
           "claim:TR-XFMR-004",
           "claim:TR-KRON-001"
@@ -9783,7 +10181,7 @@
         ],
         "graph_complete_at_10": false,
         "graph_hits_at_10": 3,
-        "graph_mean_reciprocal_rank_at_20": 0.35636,
+        "graph_mean_reciprocal_rank_at_20": 0.355833,
         "graph_recall_at_10": 0.6,
         "graph_recall_at_5": 0.4,
         "graph_top_10": [
@@ -9854,8 +10252,8 @@
           "claim:TR-SER-003",
           "claim:ARCH-FIVEBUS-XFMR-001",
           "claim:PRACTICE-IMPORT-001",
-          "claim:ARCH-DEGENERACY-001",
-          "claim:GROUND-SCOPE-003"
+          "claim:GROUND-SCOPE-003",
+          "claim:ARCH-DEGENERACY-001"
         ],
         "expected_misconception_id": "kron-reduction-preserves-everything",
         "expected_record_count": 5,
@@ -9962,10 +10360,10 @@
           "concept:rating-limit-constraint",
           "concept:graph-topology-adjacency",
           "claim:ARCH-SUPPORT-001",
+          "claim:LOAD-CONNECTION-001",
           "claim:ARCH-NODAL-001",
-          "claim:FORMULATION-ZERO-001",
-          "claim:FORMULATION-Y-SPLIT-001",
-          "claim:PRACTICE-SHORT-001"
+          "claim:LOAD-DECISION-001",
+          "claim:FORMULATION-ZERO-001"
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 2,
@@ -10011,7 +10409,7 @@
         "case_id": "HOLDOUT-SEQUENCE-SOFTWARE",
         "char_tfidf_complete_at_10": false,
         "char_tfidf_hits_at_10": 3,
-        "char_tfidf_mean_reciprocal_rank_at_20": 0.47619,
+        "char_tfidf_mean_reciprocal_rank_at_20": 0.475,
         "char_tfidf_recall_at_10": 0.75,
         "char_tfidf_recall_at_5": 0.75,
         "char_tfidf_top_10": [
@@ -10022,8 +10420,8 @@
           "claim:TR-XFMR-002",
           "claim:TR-PAR-SINGULAR-001",
           "claim:LIMIT-VUF-001",
-          "claim:PRACTICE-ADAPTER-001",
           "claim:FORMULATION-NODAL-003",
+          "claim:PRACTICE-ADAPTER-001",
           "claim:ARCH-DEGENERACY-002"
         ],
         "expected_misconception_id": "transposition-implies-positive-sequence-exactness",
@@ -10064,8 +10462,8 @@
           "claim:IMPEDANCE-LADDER-001",
           "claim:TR-NEG-001",
           "claim:ARCH-DEGENERACY-002",
-          "claim:COUPLED-CORRIDOR-001",
           "claim:FORMULATION-NODAL-003",
+          "claim:COUPLED-CORRIDOR-001",
           "claim:PRACTICE-ADAPTER-001"
         ],
         "lexical_complete_at_10": false,
@@ -10095,15 +10493,15 @@
         "case_id": "HOLDOUT-SEQUENCE-POWER",
         "char_tfidf_complete_at_10": false,
         "char_tfidf_hits_at_10": 3,
-        "char_tfidf_mean_reciprocal_rank_at_20": 0.425,
+        "char_tfidf_mean_reciprocal_rank_at_20": 0.4375,
         "char_tfidf_recall_at_10": 0.75,
         "char_tfidf_recall_at_5": 0.75,
         "char_tfidf_top_10": [
           "concept:phase-conductor-sequence-coordinate",
           "claim:COLLAPSE-001",
-          "claim:RATING-001",
           "claim:IMPEDANCE-LADDER-001",
           "claim:COLLAPSE-002",
+          "claim:RATING-001",
           "concept:rating-limit-constraint",
           "claim:LIMIT-VUF-001",
           "claim:PRACTICE-IMPEDANCE-001",
@@ -10120,7 +10518,7 @@
         ],
         "graph_complete_at_10": true,
         "graph_hits_at_10": 4,
-        "graph_mean_reciprocal_rank_at_20": 0.396825,
+        "graph_mean_reciprocal_rank_at_20": 0.392361,
         "graph_recall_at_10": 1.0,
         "graph_recall_at_5": 0.5,
         "graph_top_10": [
@@ -10130,22 +10528,22 @@
           "concept:parallel",
           "concept:factor",
           "claim:PRESERVE-001",
-          "claim:COLLAPSE-001",
           "concept:transformation-family",
+          "claim:COLLAPSE-001",
           "claim:COLLAPSE-002",
-          "claim:TR-KRON-001"
+          "claim:TR-PAR-002"
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 3,
-        "hybrid_mean_reciprocal_rank_at_20": 0.4375,
+        "hybrid_mean_reciprocal_rank_at_20": 0.458333,
         "hybrid_recall_at_10": 0.75,
         "hybrid_recall_at_5": 0.75,
         "hybrid_top_10": [
           "concept:phase-conductor-sequence-coordinate",
           "claim:COLLAPSE-001",
-          "claim:RATING-001",
           "claim:COLLAPSE-002",
           "claim:IMPEDANCE-LADDER-001",
+          "claim:RATING-001",
           "concept:rating-limit-constraint",
           "claim:LIMIT-VUF-001",
           "claim:PRACTICE-IMPEDANCE-001",
@@ -10272,11 +10670,11 @@
           "claim:GROUND-SCOPE-002",
           "claim:TR-KRON-NEUTRAL-002",
           "claim:PRACTICE-IMPEDANCE-001",
-          "claim:ARCH-SURGERY-001",
           "claim:GROUND-SCOPE-003",
+          "claim:ARCH-SURGERY-001",
           "claim:TR-KRON-NEUTRAL-001",
           "claim:ARCH-PORT-002",
-          "claim:ARCH-CONDUCTOR-002"
+          "claim:LOAD-CONNECTION-001"
         ],
         "expected_misconception_id": "ground-neutral-reference-are-one-node",
         "expected_record_count": 4,
@@ -10312,8 +10710,8 @@
           "claim:GROUND-SCOPE-001",
           "concept:ground-neutral-reference",
           "claim:GROUND-SCOPE-002",
-          "claim:TR-KRON-NEUTRAL-002",
           "claim:GROUND-SCOPE-003",
+          "claim:TR-KRON-NEUTRAL-002",
           "claim:ARCH-SURGERY-001",
           "claim:ARCH-PORT-002",
           "claim:ARCH-PORT-001",
@@ -10398,11 +10796,11 @@
           "concept:direction-orientation-hierarchy",
           "claim:TR-KRON-NEUTRAL-002",
           "claim:GROUND-SCOPE-001",
-          "claim:ARCH-SURGERY-002",
           "claim:ARCH-PORT-001",
           "claim:GROUND-SCOPE-003",
+          "claim:ARCH-SURGERY-002",
           "claim:ARCH-PORT-002",
-          "claim:TRANSFORM-SEM-001"
+          "claim:TR-KRON-NEUTRAL-003"
         ],
         "lexical_complete_at_10": false,
         "lexical_hits_at_10": 3,
@@ -10440,8 +10838,8 @@
           "claim:LIMIT-MULTIPLICITY-001",
           "claim:ARCH-LENS-001",
           "claim:TR-XFMR-001",
-          "claim:GRAPH-LOOPY-001",
           "claim:LIMIT-CONVEXITY-001",
+          "claim:GRAPH-LOOPY-001",
           "concept:loss",
           "claim:TR-OPTIKRON-ROBUST-001",
           "claim:GROUND-SCOPE-001"
@@ -10468,9 +10866,9 @@
           "claim:NUMERICAL-004",
           "claim:NUMERICAL-005",
           "claim:NUMERICAL-001",
+          "concept:state",
           "claim:FORMULATION-ZERO-001",
-          "claim:ARCH-VIEW-001",
-          "concept:state"
+          "claim:ARCH-VIEW-001"
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 0,
@@ -10613,8 +11011,8 @@
           "claim:ARCH-NODAL-001",
           "claim:GRAPH-CYCLE-001",
           "claim:TR-GRAPH-SIMPLIFY-001",
-          "claim:ARCH-SURGERY-002",
-          "claim:CONTROL-PF-001"
+          "claim:CONTROL-PF-001",
+          "claim:ARCH-SURGERY-002"
         ],
         "expected_misconception_id": "mutual-coupling-is-an-ordinary-parallel-network",
         "expected_record_count": 5,
@@ -10661,12 +11059,12 @@
         ],
         "lexical_complete_at_10": false,
         "lexical_hits_at_10": 2,
-        "lexical_mean_reciprocal_rank_at_20": 0.122222,
+        "lexical_mean_reciprocal_rank_at_20": 0.222222,
         "lexical_recall_at_10": 0.4,
         "lexical_recall_at_5": 0.2,
         "lexical_top_10": [
-          "concept:element-edge-relation",
           "concept:mutual-coupling-relation",
+          "concept:element-edge-relation",
           "claim:ARCH-NODAL-001",
           "claim:ARCH-LOWER-001",
           "claim:ARCH-CHORDAL-001",
@@ -10698,8 +11096,8 @@
           "claim:TR-SER-003",
           "concept:rating-limit-constraint",
           "claim:TRANSFORM-SEM-001",
-          "claim:RATING-001",
-          "claim:LIMIT-NEUTRAL-001"
+          "claim:LIMIT-NEUTRAL-001",
+          "claim:RATING-001"
         ],
         "expected_misconception_id": "mutual-coupling-is-an-ordinary-parallel-network",
         "expected_record_count": 5,
@@ -10742,7 +11140,7 @@
           "claim:COUPLED-CORRIDOR-001",
           "claim:ARCH-SURGERY-002",
           "claim:TRANSFORM-SEM-001",
-          "claim:TR-SER-003"
+          "claim:LIMIT-NEUTRAL-001"
         ],
         "lexical_complete_at_10": false,
         "lexical_hits_at_10": 3,
@@ -10840,8 +11238,8 @@
           "concept:graph-topology-adjacency",
           "claim:GRAPH-LOOPY-001",
           "claim:ARCH-LOWER-001",
-          "claim:TRANSFORM-SEM-001",
           "claim:GRAPH-CYCLE-001",
+          "claim:TRANSFORM-SEM-001",
           "claim:GRAPH-PI-COLLAPSE-001",
           "claim:ARCH-NODAL-001",
           "claim:TR-KRON-FIVE-002",
@@ -11055,7 +11453,7 @@
         ],
         "graph_complete_at_10": false,
         "graph_hits_at_10": 1,
-        "graph_mean_reciprocal_rank_at_20": 0.2125,
+        "graph_mean_reciprocal_rank_at_20": 0.213333,
         "graph_recall_at_10": 0.2,
         "graph_recall_at_5": 0.2,
         "graph_top_10": [
@@ -11099,8 +11497,8 @@
           "claim:TR-XFMR-007",
           "claim:PRACTICE-ADAPTER-001",
           "claim:DATA-XWALK-001",
-          "claim:ARCH-LENS-001",
           "claim:PRACTICE-IMPORT-001",
+          "claim:ARCH-LENS-001",
           "claim:FIXTURE-002",
           "claim:TR-KRON-NEUTRAL-004"
         ],
@@ -11157,7 +11555,7 @@
         ],
         "hybrid_complete_at_10": false,
         "hybrid_hits_at_10": 0,
-        "hybrid_mean_reciprocal_rank_at_20": 0.01,
+        "hybrid_mean_reciprocal_rank_at_20": 0.011111,
         "hybrid_recall_at_10": 0.0,
         "hybrid_recall_at_5": 0.0,
         "hybrid_top_10": [
@@ -11201,7 +11599,7 @@
       "char_tfidf": {
         "complete_at_10": 0.0,
         "complete_at_10_count": 0,
-        "mean_reciprocal_rank_at_20": 0.217351,
+        "mean_reciprocal_rank_at_20": 0.217911,
         "recall_at_10": 0.433333,
         "recall_at_5": 0.346128,
         "recall_expected_records_at_10": 180,
@@ -11209,35 +11607,35 @@
         "zero_recall_at_10_count": 7
       },
       "graph": {
-        "complete_at_10": 0.181818,
-        "complete_at_10_count": 6,
-        "mean_reciprocal_rank_at_20": 0.24712,
-        "recall_at_10": 0.583502,
+        "complete_at_10": 0.151515,
+        "complete_at_10_count": 5,
+        "mean_reciprocal_rank_at_20": 0.246459,
+        "recall_at_10": 0.575084,
         "recall_at_5": 0.365993,
         "recall_expected_records_at_10": 180,
-        "recall_hits_at_10": 108,
+        "recall_hits_at_10": 106,
         "zero_recall_at_10_count": 3
       },
       "hybrid": {
         "complete_at_10": 0.0,
         "complete_at_10_count": 0,
-        "mean_reciprocal_rank_at_20": 0.21235,
+        "mean_reciprocal_rank_at_20": 0.213118,
         "recall_at_10": 0.465825,
-        "recall_at_5": 0.356397,
+        "recall_at_5": 0.359764,
         "recall_expected_records_at_10": 180,
         "recall_hits_at_10": 80,
         "zero_recall_at_10_count": 5
       },
       "hybrid_complete_at_10_minus_lexical": 0.0,
-      "hybrid_recall_at_10_minus_lexical": 0.033333,
+      "hybrid_recall_at_10_minus_lexical": 0.038384,
       "lexical": {
         "complete_at_10": 0.0,
         "complete_at_10_count": 0,
-        "mean_reciprocal_rank_at_20": 0.191675,
-        "recall_at_10": 0.432492,
+        "mean_reciprocal_rank_at_20": 0.194482,
+        "recall_at_10": 0.427441,
         "recall_at_5": 0.329966,
         "recall_expected_records_at_10": 180,
-        "recall_hits_at_10": 74,
+        "recall_hits_at_10": 73,
         "zero_recall_at_10_count": 6
       },
       "router_fired_count": 22,
@@ -11267,7 +11665,7 @@
     },
     "evaluation_cases": {
       "path": "llm/evaluation-cases.toml",
-      "sha256": "430ab5689ef8ab3f4e6ce0076adbfb711199bc3077129fcbcbd3f4ce9a04825e"
+      "sha256": "ebd111b16c36ef6119383cd62d4237a551c3f4a404736820316889f8d998dd89"
     },
     "heldout_paraphrases": {
       "path": "llm/heldout-paraphrases.toml",
@@ -11275,7 +11673,7 @@
     },
     "misconceptions": {
       "path": "llm/misconceptions.toml",
-      "sha256": "8d484a32a356c99fda0a64b99b300a7851261676743a081757f91ad104e0082b"
+      "sha256": "83a4f47cba8a9e2506f62fe0c0004320633777d7317ab985f312fa65292b8ce0"
     },
     "router": {
       "path": "scripts/llm_retrieval.py",
@@ -11297,16 +11695,16 @@
   "schema_version": "0.1.0",
   "status": "pass",
   "summary": {
-    "cases": 120,
+    "cases": 126,
     "contract_complete_rate": 1.0,
     "contract_record_recall": 1.0,
-    "evidence_only_complete_at_10": 0.016667,
-    "evidence_only_mean_reciprocal_rank_at_20": 0.263763,
-    "evidence_only_recall_at_10": 0.416224,
-    "evidence_only_recall_at_5": 0.360569,
-    "open_corpus_complete_at_10": 0.008333,
-    "open_corpus_recall_at_10": 0.341845,
-    "open_corpus_recall_at_5": 0.283261,
+    "evidence_only_complete_at_10": 0.015873,
+    "evidence_only_mean_reciprocal_rank_at_20": 0.259704,
+    "evidence_only_recall_at_10": 0.407647,
+    "evidence_only_recall_at_5": 0.354642,
+    "open_corpus_complete_at_10": 0.007937,
+    "open_corpus_recall_at_10": 0.338794,
+    "open_corpus_recall_at_5": 0.277708,
     "packet_shape_valid_rate": 1.0,
     "qualification_complete_rate": 1.0,
     "release_match_rate": 1.0,

@@ -2756,15 +2756,15 @@
     }
   ],
   "compatibility": {
-    "archived_on": "2026-11-26",
+    "archived_on": "2026-12-16",
     "current_corpus_id": "multi-graph-book-mgb-2026-08-17-internal-rc",
-    "current_corpus_sha256": "faff389a9699189f74a53969d5f61a753a7697218e3da613ac478672a1d6a716",
+    "current_corpus_sha256": "7a819dd7cfb8847a0e2a2f317f3bf0471680d6b3044fd1cdb3ee8d7bd44448fa",
     "current_heldout_sha256": "171857dd883acf3ed9a091fac0e2e7485cbd13d5f0477a56af37d010cec16592",
     "current_lexical_summary": {
       "char_tfidf": {
         "complete_at_10": 0.0,
         "complete_at_10_count": 0,
-        "mean_reciprocal_rank_at_20": 0.217351,
+        "mean_reciprocal_rank_at_20": 0.217911,
         "recall_at_10": 0.433333,
         "recall_at_5": 0.346128,
         "recall_expected_records_at_10": 180,
@@ -2774,9 +2774,9 @@
       "hybrid": {
         "complete_at_10": 0.0,
         "complete_at_10_count": 0,
-        "mean_reciprocal_rank_at_20": 0.21235,
+        "mean_reciprocal_rank_at_20": 0.213118,
         "recall_at_10": 0.465825,
-        "recall_at_5": 0.356397,
+        "recall_at_5": 0.359764,
         "recall_expected_records_at_10": 180,
         "recall_hits_at_10": 80,
         "zero_recall_at_10_count": 5
@@ -2784,15 +2784,15 @@
       "lexical": {
         "complete_at_10": 0.0,
         "complete_at_10_count": 0,
-        "mean_reciprocal_rank_at_20": 0.191675,
-        "recall_at_10": 0.432492,
+        "mean_reciprocal_rank_at_20": 0.194482,
+        "recall_at_10": 0.427441,
         "recall_at_5": 0.329966,
         "recall_expected_records_at_10": 180,
-        "recall_hits_at_10": 74,
+        "recall_hits_at_10": 73,
         "zero_recall_at_10_count": 6
       }
     },
-    "current_record_count": 1040,
+    "current_record_count": 1045,
     "required_action": "rerun both pinned neural retriever and reranker before comparing them with the current corpus",
     "status": "archived_prior_corpus"
   },

@@ -363,6 +363,72 @@ residual row, and the CP failure scale. This independently reproduces the
 algorithm-scoped observation; it still does not convert iteration failure into
 an infeasibility certificate or a mathematically continued nose curve.
 
+### Regular points and solvability certificates (LOAD-REGULARITY-001, LOAD-CERTIFICATE-001)
+
+The constant-power row of the same fixture has a closed form, so its nose can be
+located without an iteration. With source voltage ``V_0``, impedance ``z`` and
+demand ``\lambda s``, the load voltage satisfies
+
+```math
+V = V_0 - \frac{z\,\overline{\lambda s}}{\overline{V}},\qquad
+|V|^4 - \bigl(V_0^2 - 2\lambda\,\mathrm{Re}(z\bar s)\bigr)|V|^2
+  + \lambda^2 |z|^2 |s|^2 = 0 .
+```
+
+Two roots exist up to the nose
+``\lambda^\star = V_0^2 / \bigl(2(\mathrm{Re}(z\bar s) + |z||s|)\bigr)``,
+which is 1.7915 for this fixture. It lies inside the interval between the last
+converged scale, 1.7, and the first failed one, 1.8, of the continuation probe.
+That agreement comes from the closed form; the iteration alone did not
+establish it.
+
+Write the current balance at the load as
+``F(V) = (V - V_0)/z + \overline{\lambda s}/\overline{V}``. Its Jacobian with
+respect to the real and imaginary parts of ``V`` has determinant
+
+```math
+\det J = \frac{1}{|z|^2} - \frac{\lambda^2 |s|^2}{|V|^4},
+```
+
+which is positive on the high-voltage root, negative on the low-voltage root,
+and zero only at the nose, where the two roots meet at
+``|V|^2 = \lambda |z||s|``. Away from the nose both roots are regular points.
+A nonsingular Jacobian at a solved point therefore says that the point is
+locally isolated, not that it is the high-voltage one. In this scalar case the
+determinant sign separates the two roots; in a multiconductor network the sign
+of a real Jacobian depends on how the coordinates are ordered and oriented,
+and it does not separate branches. The smallest singular value, often used as
+a voltage-stability index [Lof1992](@cite), also depends on the base: the SI
+Jacobian is the per-unit one divided by the base impedance, so a fixed
+threshold on it is a statement about coordinates. The rank and the determinant
+sign do not change with the base.
+
+A region argument can identify the branch. The map
+``V \mapsto V_0 - z\,\overline{\lambda s}/\overline{V}`` sends the disc
+``|V - V_0| \le r`` into itself and contracts on it for some radius
+``0 < r < V_0`` exactly when ``4\lambda|z||s| < V_0^2``; the best radius is
+``V_0/2``. By the Banach fixed-point theorem the disc then holds exactly one
+root. Because the product of the squared root magnitudes is
+``\lambda^2|z|^2|s|^2``, the low-voltage root has ``|V|^2 < V_0^2/4`` there and
+lies outside the disc, so the certified root is the high-voltage one.
+Conditions of this kind for distribution networks are derived by
+[Bolognani2016](@cite), and for multiphase wye and delta loads by
+[Bernstein2018](@cite).
+
+The certificate is sufficient only. For this fixture it holds below
+``\lambda_c = V_0^2/(4|z||s|)``, which is 1.4962, while roots exist up to
+1.7915. Between the two, the high-voltage root exists and the certificate does
+not certify it. A failed certificate is inconclusive: it establishes neither
+infeasibility nor a nose. A passed one establishes a unique root in its region,
+under its load and control model, and nothing outside that region.
+
+The generated artifact `experiments/generated/operability-regularity-witness.json`
+records both roots at four demand scales, their residuals, Jacobian
+determinants against the closed form, the nose, the certificate threshold, and
+the singular values in per-unit and SI coordinates. No power-flow solver is
+used. The recorded high-voltage magnitude at scale 1 is 0.8592, the
+constant-power row of the table above.
+
 The [quotient and observation lesson](@ref quotients-and-observations) closes
 the delta terminal-map example with explicit resistive coil laws: an unchanged
 terminal current and total power can coexist with a failed coil equation.

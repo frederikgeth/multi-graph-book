@@ -117,7 +117,7 @@
     "schema_version": "0.6.0"
   },
   "book": {
-    "corpus_sha256": "6e70f6d8b87239d71b6db0ca11f1463a4c627a16a55d96fa4ab0cdcebae443fd",
+    "corpus_sha256": "227f43d51e84e2a54f731a56c27df9b85d42d08fc9fff65ccb3ff4efa98d3cac",
     "knowledge_ids": [
       "PSK-000001",
       "PSK-000002",
@@ -137,9 +137,11 @@
       "PSK-000016",
       "PSK-000017",
       "PSK-000018",
-      "PSK-000019"
+      "PSK-000019",
+      "PSK-000020",
+      "PSK-000021"
     ],
-    "manifest_sha256": "d27948f30e4eab606f959c5aeb8b3c293e2281c9287de515bc334f698ad9c674",
+    "manifest_sha256": "75eefc6861cabd60cf26521715bb1b09a0e1ff9b4ce7dca855978fabbc1c2221",
     "release": {
       "external_reviewed_claims": 0,
       "independent_human_double_coding": false,
@@ -574,9 +576,19 @@
       "contracts": [],
       "implementation_status": "not_applicable",
       "repository": null
+    },
+    "PSK-000020": {
+      "contracts": [],
+      "implementation_status": "not_applicable",
+      "repository": null
+    },
+    "PSK-000021": {
+      "contracts": [],
+      "implementation_status": "not_applicable",
+      "repository": null
     }
   },
   "pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-  "pair_sha256": "e4841896a7a1f8f6d3d81899cd0a62b0e9f36427b37c2f73c22072d5d7509753",
+  "pair_sha256": "405d3601ce29de09b5ebf0feb00a65842db0862468a57fdd3a6a6a65f0c6e62b",
   "schema_version": "0.2.0"
 }

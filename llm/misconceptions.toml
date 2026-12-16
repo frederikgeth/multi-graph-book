@@ -606,3 +606,40 @@ require_token_groups = ['opti\w*|kron|reduc\w*|supernode\w*|cluster\w*', 'scenar
 exclude_tokens = 'newton\w*|raphson|diverg\w*|converg\w*|stability|iteration\w*'
 curated_phrase_bypass = false
 
+[[misconception]]
+id = "nonsingular-jacobian-identifies-operating-point"
+title = "A nonsingular power-flow Jacobian at a solved point shows it is the intended high-voltage operating point"
+severity = "critical"
+query_patterns = ["nonsingular jacobian high voltage solution", "jacobian regular so operable", "smallest singular value voltage stability margin", "jacobian condition number operability", "opf point jacobian invertible stable", "low voltage solution jacobian", "post opf operability jacobian", "singular value threshold voltage collapse"]
+tempting_answer = "If the power-flow Jacobian is nonsingular at the OPF solution, and its smallest singular value is not small, the point is a healthy high-voltage operating point with margin to collapse."
+required_qualification = "Away from the nose both roots of the constant-power equation are regular points, so nonsingularity establishes local uniqueness near the point, not which branch it is on or how far the nose is. The smallest singular value changes with the choice of base; it can rank points in one coordinate system but carries no unit-free threshold. Identifying the high-voltage branch needs a region argument, such as a fixed-point certificate whose region contains the no-load solution."
+safe_shorthand = "A regular Jacobian means the solution is locally isolated, not that it is the high-voltage one."
+operational_consequence = "Treating Jacobian regularity as an operability certificate can accept a low-voltage solution, or quote a singular-value margin whose size is an artifact of the base, as evidence that a dispatch is safe to operate."
+mandatory_claim_ids = ["LOAD-REGULARITY-001"]
+mandatory_concept_ids = ["state", "normalization"]
+source_paths = ["docs/src/foundations/load-models-and-decision-dependence.md"]
+
+[misconception.router_scope]
+rationale = "The contract concerns what Jacobian regularity or a singular-value index says about a solved operating point. Iteration failure and certificate failure have their own contracts."
+require_token_groups = ['jacobian\w*|singular\w*|regular\w*|nonsingular\w*|condition\w*', 'operab\w*|stab\w*|collapse|branch\w*|solution\w*|margin\w*|high.voltage|low.voltage']
+exclude_tokens = 'kkt|fill\w*|sparsity|sparse'
+curated_phrase_bypass = false
+
+[[misconception]]
+id = "failed-solvability-certificate-proves-infeasibility"
+title = "A power-flow solvability certificate that fails shows that no operating point exists"
+severity = "critical"
+query_patterns = ["fixed point certificate fails no solution", "contraction condition violated infeasible", "solvability certificate failed", "banach certificate power flow fails", "existence condition not satisfied power flow", "sufficient condition power flow solvability", "certificate inconclusive load flow", "z-bus contraction fails"]
+tempting_answer = "If the fixed-point (contraction) certificate for the load-flow equations fails at a loading, the network has no operating point at that loading."
+required_qualification = "These certificates are sufficient conditions. On the scalar constant-power fixture the Banach condition holds only below 4 lambda |z||s| < V0^2, about 84 percent of the nose loading, so between that threshold and the nose a root exists that the certificate does not certify. A passed certificate establishes a unique solution inside its region under its model; a failed one establishes nothing about existence."
+safe_shorthand = "A failed sufficient certificate is inconclusive; only a passed one is evidence, and only inside its region."
+operational_consequence = "Reading certificate failure as infeasibility rejects operable dispatches and invents collapse limits below the true loadability."
+mandatory_claim_ids = ["LOAD-CERTIFICATE-001"]
+mandatory_concept_ids = ["state", "equivalence-exactness-preservation"]
+source_paths = ["docs/src/foundations/load-models-and-decision-dependence.md"]
+
+[misconception.router_scope]
+rationale = "The contract concerns sufficient solvability certificates (fixed-point, contraction, Z-bus conditions). Iteration nonconvergence without a certificate belongs to the continuation contract."
+require_token_groups = ['certif\w*|contraction\w*|banach|sufficient|fixed.point|z.bus|existence', 'fail\w*|violat\w*|infeasib\w*|inconclusive|no solution|not satisfied|exist\w*']
+exclude_tokens = 'opti\w*kron|supernode\w*|reduc\w*'
+curated_phrase_bypass = false
