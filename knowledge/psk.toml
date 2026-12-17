@@ -886,11 +886,22 @@ source_paths = [
 ]
 
 [knowledge.executable]
-implementation_status = "not_applicable"
-contract_ids = []
-finding_codes = []
-related_finding_codes = []
-fixture_ids = []
+repository = "frederikgeth/BMOPFTools.jl"
+implementation_status = "implemented"
+contract_ids = ["solved_point_operability"]
+finding_codes = [
+  "W.SOL.JACOBIAN_SINGULAR",
+  "W.SOL.JACOBIAN_NEAR_SINGULAR",
+  "I.SOL.OPERABILITY_LOCAL_REGULARITY",
+  "I.SOL.OPERABILITY_LOCAL_UNIQUENESS",
+  "I.SOL.OPERABILITY_NO_LOAD_CONNECTED",
+  "W.SOL.OPERABILITY_OUTSIDE_CERTIFIED_REGION",
+  "I.SOL.OPERABILITY_CERTIFICATE_INCONCLUSIVE",
+  "W.SOL.OPERABILITY_INDETERMINATE",
+  "I.SOL.OPERABILITY_NOT_APPLICABLE",
+]
+related_finding_codes = ["I.SOL.OPERABILITY_CONTROLLERS_FROZEN", "I.SOL.OPERABILITY_LIMIT_MARGIN"]
+fixture_ids = ["operability-low-voltage-root-001"]
 
 [[knowledge]]
 id = "PSK-000021"
@@ -921,8 +932,19 @@ source_paths = [
 ]
 
 [knowledge.executable]
-implementation_status = "not_applicable"
-contract_ids = []
-finding_codes = []
-related_finding_codes = []
-fixture_ids = []
+repository = "frederikgeth/BMOPFTools.jl"
+implementation_status = "implemented"
+contract_ids = ["solved_point_operability"]
+finding_codes = [
+  "W.SOL.JACOBIAN_SINGULAR",
+  "W.SOL.JACOBIAN_NEAR_SINGULAR",
+  "I.SOL.OPERABILITY_LOCAL_REGULARITY",
+  "I.SOL.OPERABILITY_LOCAL_UNIQUENESS",
+  "I.SOL.OPERABILITY_NO_LOAD_CONNECTED",
+  "W.SOL.OPERABILITY_OUTSIDE_CERTIFIED_REGION",
+  "I.SOL.OPERABILITY_CERTIFICATE_INCONCLUSIVE",
+  "W.SOL.OPERABILITY_INDETERMINATE",
+  "I.SOL.OPERABILITY_NOT_APPLICABLE",
+]
+related_finding_codes = ["I.SOL.OPERABILITY_CONTROLLERS_FROZEN"]
+fixture_ids = ["operability-low-voltage-root-001"]
