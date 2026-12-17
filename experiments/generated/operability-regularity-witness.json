@@ -1,0 +1,195 @@
+{
+    "checks": {
+        "determinant_matches_closed_form": true,
+        "certified_disc_holds_high_root_only": true,
+        "jacobian_singular_at_nose": true,
+        "base_change_rescales_singular_values_not_rank_or_sign": true,
+        "certificate_fails_where_a_root_exists": true,
+        "determinant_positive_on_high_negative_on_low": true,
+        "both_roots_solve_the_equation": true,
+        "no_root_beyond_nose": true,
+        "certificate_threshold_below_nose": true,
+        "both_roots_have_full_rank_jacobian": true
+    },
+    "certificate_scale": 1.4961746829660043,
+    "model": {
+        "series_impedance_pu": {
+            "real": 0.08,
+            "imag": 0.16
+        },
+        "method": "closed-form roots, nose, real Jacobian and Banach certificate threshold; no power-flow solver",
+        "network": "scalar two-bus constant-power fixture of LoadGroundingWitness, in per unit",
+        "nominal_demand_pu": {
+            "real": 0.9,
+            "imag": 0.25
+        },
+        "source_voltage_pu": 1,
+        "equation": "V = V0 - z conj(lambda s) / conj(V); residual F(V) = (V - V0)/z + conj(lambda s)/conj(V)"
+    },
+    "nose_singular_ratio": 0,
+    "certificate_scale_formula": "V0^2 / (4 |z||s|), Banach self-map and contraction on |V - V0| <= V0/2",
+    "claim_id": "LOAD-REGULARITY-001",
+    "source_fixture": "operability_regularity_witness_v0.1.0",
+    "nose_scale": 1.7915188798661348,
+    "witness_id": "LOAD-REGULARITY-001",
+    "related_claim_ids": [
+        "LOAD-CERTIFICATE-001",
+        "LOAD-CONTINUATION-001"
+    ],
+    "nose_residual_magnitude": 4.965068306494546e-16,
+    "base_change": {
+        "determinant_sign_si": 1,
+        "smallest_singular_value_si_S": 0.8175399795128686,
+        "rank_pu": 2,
+        "s_base_VA": 10000,
+        "determinant_sign_pu": 1,
+        "rank_si": 2,
+        "v_base_V": 230,
+        "z_base_ohm": 5.29,
+        "smallest_singular_value_pu": 4.324786491623075
+    },
+    "rows": [
+        {
+            "inside_certificate_disc": true,
+            "closed_form_determinant": 30.968374359201807,
+            "jacobian_determinant": 30.96837435920181,
+            "distance_from_source_voltage": 0.08905727420659626,
+            "voltage_magnitude": 0.9381198227896537,
+            "smallest_singular_value_pu": 5.059485818493976,
+            "voltage": {
+                "real": 0.9360688019108911,
+                "imag": -0.062000000000000006
+            },
+            "certificate_holds": true,
+            "branch": "high",
+            "jacobian_rank": 2,
+            "residual_magnitude": 1.2412670766236366e-16,
+            "demand_scale": 0.5
+        },
+        {
+            "inside_certificate_disc": false,
+            "closed_form_determinant": -3436.3408671958728,
+            "jacobian_determinant": -3436.3408671958723,
+            "distance_from_source_voltage": 0.9381198227896536,
+            "voltage_magnitude": 0.08905727420659632,
+            "smallest_singular_value_pu": 53.296083691507974,
+            "voltage": {
+                "real": 0.06393119808910892,
+                "imag": -0.062000000000000006
+            },
+            "certificate_holds": true,
+            "branch": "low",
+            "jacobian_rank": 2,
+            "residual_magnitude": 2.7012892057857038e-15,
+            "demand_scale": 0.5
+        },
+        {
+            "inside_certificate_disc": true,
+            "closed_form_determinant": 29.648804719084676,
+            "jacobian_determinant": 29.64880471908468,
+            "distance_from_source_voltage": 0.19448110948925446,
+            "voltage_magnitude": 0.8591723331508229,
+            "smallest_singular_value_pu": 4.324786491623075,
+            "voltage": {
+                "real": 0.8501770980518286,
+                "imag": -0.12400000000000001
+            },
+            "certificate_holds": true,
+            "branch": "high",
+            "jacobian_rank": 2,
+            "residual_magnitude": 2.2887833992611187e-16,
+            "demand_scale": 1
+        },
+        {
+            "inside_certificate_disc": false,
+            "closed_form_determinant": -578.6459393895713,
+            "jacobian_determinant": -578.6459393895716,
+            "distance_from_source_voltage": 0.8591723331508229,
+            "voltage_magnitude": 0.19448110948925448,
+            "smallest_singular_value_pu": 19.1059013913753,
+            "voltage": {
+                "real": 0.1498229019481714,
+                "imag": -0.12400000000000001
+            },
+            "certificate_holds": true,
+            "branch": "low",
+            "jacobian_rank": 2,
+            "residual_magnitude": 4.440892098500626e-16,
+            "demand_scale": 1
+        },
+        {
+            "inside_certificate_disc": true,
+            "closed_form_determinant": 22.247528715908658,
+            "jacobian_determinant": 22.247528715908654,
+            "distance_from_source_voltage": 0.37880593571629734,
+            "voltage_magnitude": 0.7057662949348746,
+            "smallest_singular_value_pu": 2.589758091337985,
+            "voltage": {
+                "real": 0.6773060630661004,
+                "imag": -0.19840000000000002
+            },
+            "certificate_holds": false,
+            "branch": "high",
+            "jacobian_rank": 2,
+            "residual_magnitude": 0,
+            "demand_scale": 1.6
+        },
+        {
+            "inside_certificate_disc": false,
+            "closed_form_determinant": -77.22715801390284,
+            "jacobian_determinant": -77.2271580139029,
+            "distance_from_source_voltage": 0.7057662949348746,
+            "voltage_magnitude": 0.37880593571629734,
+            "smallest_singular_value_pu": 4.825066876117027,
+            "voltage": {
+                "real": 0.3226939369338996,
+                "imag": -0.19840000000000002
+            },
+            "certificate_holds": false,
+            "branch": "low",
+            "jacobian_rank": 2,
+            "residual_magnitude": 6.280369834735101e-16,
+            "demand_scale": 1.6
+        },
+        {
+            "inside_certificate_disc": true,
+            "closed_form_determinant": 17.78488680590069,
+            "jacobian_determinant": 17.784886805900687,
+            "distance_from_source_voltage": 0.4318106117482525,
+            "voltage_magnitude": 0.6578294578244425,
+            "smallest_singular_value_pu": 1.9206858936275342,
+            "voltage": {
+                "real": 0.6231395955815999,
+                "imag": -0.21080000000000002
+            },
+            "certificate_holds": false,
+            "branch": "high",
+            "jacobian_rank": 2,
+            "residual_magnitude": 2.220446049250313e-16,
+            "demand_scale": 1.7
+        },
+        {
+            "inside_certificate_disc": false,
+            "closed_form_determinant": -41.27538362826013,
+            "jacobian_determinant": -41.27538362826015,
+            "distance_from_source_voltage": 0.6578294578244425,
+            "voltage_magnitude": 0.4318106117482525,
+            "smallest_singular_value_pu": 2.92601368674254,
+            "voltage": {
+                "real": 0.3768604044184001,
+                "imag": -0.21080000000000002
+            },
+            "certificate_holds": false,
+            "branch": "low",
+            "jacobian_rank": 2,
+            "residual_magnitude": 4.440892098500626e-16,
+            "demand_scale": 1.7
+        }
+    ],
+    "interpretation": "Away from the nose both roots of the scalar constant-power equation are regular points, so a nonsingular Jacobian does not identify the high-voltage root; in this scalar case the determinant sign does. The smallest singular value changes with the choice of base, unlike the rank. The Banach certificate holds only below the demand scale V0^2/(4|z||s|), below the nose, so between the two a root exists that the certificate does not certify; where it holds, its disc contains the high-voltage root and excludes the low one.",
+    "nose_voltage": {
+        "real": 0.5,
+        "imag": -0.22214834110340073
+    },
+    "nose_scale_formula": "V0^2 / (2 (Re(z conj(s)) + |z||s|))"
+}

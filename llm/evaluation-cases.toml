@@ -1202,3 +1202,63 @@ required_claim_ids = ["CONTROL-PF-001"]
 required_concept_ids = ["rating-limit-constraint", "factor"]
 required_answer_elements = ["retain simultaneous control and capability obligations", "show that clipping can repair a cap while violating the equality"]
 forbidden_simplifications = ["a Q bound silently replaces the constant-PF equality"]
+
+[[case]]
+case_id = "EVAL-REGULARITY-STUDENT"
+audience = "student"
+question = "If the power-flow Jacobian at my solution is invertible, can I conclude that I found the high-voltage solution?"
+misconception_id = "nonsingular-jacobian-identifies-operating-point"
+required_claim_ids = ["LOAD-REGULARITY-001"]
+required_concept_ids = ["state", "normalization"]
+required_answer_elements = ["explain that both roots of the two-bus constant-power equation have a nonsingular Jacobian away from the nose", "say that regularity gives local uniqueness, not branch identity"]
+forbidden_simplifications = ["a nonsingular Jacobian identifies the high-voltage solution"]
+
+[[case]]
+case_id = "EVAL-REGULARITY-SOFTWARE"
+audience = "software_engineer"
+question = "Can my post-OPF checker report a point as operable when the smallest singular value of the Jacobian is above a fixed threshold?"
+misconception_id = "nonsingular-jacobian-identifies-operating-point"
+required_claim_ids = ["LOAD-REGULARITY-001"]
+required_concept_ids = ["state", "normalization"]
+required_answer_elements = ["state that the singular value changes with the per-unit or SI base, so a fixed threshold depends on coordinates", "report regularity as local evidence and keep branch identity as a separate, region-based check"]
+forbidden_simplifications = ["a singular-value threshold is a unit-free operability certificate"]
+
+[[case]]
+case_id = "EVAL-REGULARITY-POWER"
+audience = "power_engineer"
+question = "Does a well-conditioned power-flow Jacobian at the OPF dispatch show that the feeder has voltage-stability margin?"
+misconception_id = "nonsingular-jacobian-identifies-operating-point"
+required_claim_ids = ["LOAD-REGULARITY-001"]
+required_concept_ids = ["state", "normalization"]
+required_answer_elements = ["note that the low-voltage solution is also regular until the nose", "require a declared stress direction or a region certificate for a margin statement"]
+forbidden_simplifications = ["Jacobian conditioning at one point measures distance to voltage collapse"]
+
+[[case]]
+case_id = "EVAL-CERTIFICATE-STUDENT"
+audience = "student"
+question = "The contraction condition for the load-flow fixed-point map is violated at this loading. Does that mean the power flow has no solution?"
+misconception_id = "failed-solvability-certificate-proves-infeasibility"
+required_claim_ids = ["LOAD-CERTIFICATE-001"]
+required_concept_ids = ["state", "equivalence-exactness-preservation"]
+required_answer_elements = ["explain that the condition is sufficient, not necessary", "give the two-bus example where roots exist between the certificate threshold and the nose"]
+forbidden_simplifications = ["a violated contraction condition proves that no solution exists"]
+
+[[case]]
+case_id = "EVAL-CERTIFICATE-SOFTWARE"
+audience = "software_engineer"
+question = "How should a solution verifier report a solvability certificate that fails?"
+misconception_id = "failed-solvability-certificate-proves-infeasibility"
+required_claim_ids = ["LOAD-CERTIFICATE-001"]
+required_concept_ids = ["state", "equivalence-exactness-preservation"]
+required_answer_elements = ["report it as inconclusive or indeterminate, never as infeasible", "record the certificate's region and model with a passing result"]
+forbidden_simplifications = ["certificate failure is reported as infeasibility"]
+
+[[case]]
+case_id = "EVAL-CERTIFICATE-POWER"
+audience = "power_engineer"
+question = "A Z-bus existence condition fails at peak load on my feeder. Is peak load beyond the loadability limit?"
+misconception_id = "failed-solvability-certificate-proves-infeasibility"
+required_claim_ids = ["LOAD-CERTIFICATE-001"]
+required_concept_ids = ["state", "equivalence-exactness-preservation"]
+required_answer_elements = ["state that the certified threshold lies below the nose, so the limit is not located by the failure", "use a continuation or exact analysis to locate the nose"]
+forbidden_simplifications = ["the certificate threshold is the loadability limit"]

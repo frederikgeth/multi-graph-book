@@ -5,11 +5,11 @@
 **Model:** `sentence-transformers/all-MiniLM-L6-v2` at revision `ea78891063587eb050ed4166b20062eaf978037c`
 **Embedding artifact hash:** `507dfbc0b17cb6138f2a9f9e0894df3198cab2bebb23fc46759021e6ee458d02`
 **Current-corpus compatibility:** `archived_prior_corpus`
-**Archived on:** `2026-11-26`
-**Current corpus hash:** `faff389a9699189f74a53969d5f61a753a7697218e3da613ac478672a1d6a716`
+**Archived on:** `2026-12-16`
+**Current corpus hash:** `d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3`
 **Current held-out input hash:** `171857dd883acf3ed9a091fac0e2e7485cbd13d5f0477a56af37d010cec16592`
 **Required action:** rerun both pinned neural retriever and reranker before comparing them with the current corpus
-**Current lexical baseline:** lexical recall@10=43.2%; char_tfidf recall@10=43.3%; hybrid recall@10=46.6%
+**Current lexical baseline:** lexical recall@10=42.7%; char_tfidf recall@10=43.3%; hybrid recall@10=46.6%
 
 This report is an opt-in comparison. It does not promote neural retrieval into the release path
 or prove answer faithfulness; it measures only held-out evidence-record retrieval.

@@ -531,3 +531,24 @@ status = "verified"
 verification_source = "https://arxiv.org/pdf/2211.03969v3"
 verified_on = "2026-10-26"
 note = "Title, author and version-3 date checked against the author manuscript. Section II-B, equations (21)-(22), identifies the zero-voltage power-balance relaxation. The book's scalar roots and rating example are independently written self-checks, not reproduced paper data or an external review."
+
+[[entry]]
+key = "Lof1992"
+status = "verified"
+verification_source = "https://doi.org/10.1109/59.141687"
+verified_on = "2026-12-16"
+note = "Bibliographic record (title, authors, IEEE Trans. Power Syst. 7(1), 54-64, 1992) checked against the DOI and repository metadata. Cited only for the minimum singular value of the power-flow Jacobian as a static voltage-stability index; the book's scalar computation is an independently written self-check."
+
+[[entry]]
+key = "Bolognani2016"
+status = "verified"
+verification_source = "https://arxiv.org/abs/1403.5031"
+verified_on = "2026-12-16"
+note = "Title and authors checked against the arXiv record. Cited for Banach fixed-point existence conditions in distribution networks; the book's scalar threshold is derived independently and is not reproduced paper data."
+
+[[entry]]
+key = "Bernstein2018"
+status = "verified"
+verification_source = "https://arxiv.org/abs/1702.03310"
+verified_on = "2026-12-16"
+note = "Title, authors and IEEE Trans. Power Syst. 33(6), 5832-5843 checked against the arXiv and publisher records. Cited for multiphase wye/delta ZIP existence, uniqueness and Jacobian non-singularity conditions; no result of the paper is reproduced here."

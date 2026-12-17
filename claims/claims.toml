@@ -2108,3 +2108,36 @@ reviewer = ""
 review_date = ""
 unresolved_issue = "The witness concerns the linear voltage model; AC error, injections outside the declared set, Wasserstein and ellipsoidal sets, three-phase coupling, and source-faithful reproduction of the published feeder studies are not covered here. Independent scientific review remains pending."
 
+[[claim]]
+claim_id = "LOAD-REGULARITY-001"
+exactness_object = "boundary_behavior"
+preservation_dimensions = ['terminal_behavior', 'numerical_structure', 'decision']
+chapter = "docs/src/foundations/load-models-and-decision-dependence.md"
+claim_text = "On the scalar two-bus constant-power fixture (V0 = 1, z = 0.08 + 0.16j, s = 0.90 + 0.25j per unit), every demand scale below the nose lambda* = V0^2 / (2(Re(z conj(s)) + |z||s|)) = 1.7915 has two roots, and the real Jacobian of the current residual is nonsingular at both, with determinant 1/|z|^2 - lambda^2|s|^2/|V|^4: positive on the high-voltage root, negative on the low-voltage root, zero only at the nose, where the roots coincide. A nonsingular Jacobian therefore does not identify the high-voltage root; in this scalar case the determinant sign does. A change of base rescales the smallest singular value but not the rank or the determinant sign."
+status = "established_result"
+claim_type = "theorem"
+verification = "self-checked"
+evidence_type = "closed_form_roots_and_real_jacobian_of_a_scalar_fixture"
+citation_keys = ["Lof1992"]
+model_scope = "real-coordinate Jacobian of the scalar constant-power current balance with a fixed source voltage, the declared impedance and demand, and demand scales 0.5, 1.0, 1.6 and 1.7 plus the nose"
+assumptions = "fixed source voltage and angle; constant-power demand; no controls; the Jacobian is taken with respect to the real and imaginary parts of the load voltage; per-unit coordinates for the recorded singular values"
+reviewer = ""
+review_date = ""
+unresolved_issue = "In a multiconductor network the determinant sign of a real Jacobian depends on the ordering and orientation of coordinates and does not by itself separate solution branches; a branch statement there needs a region argument such as a fixed-point certificate. Independent scientific review remains pending."
+
+[[claim]]
+claim_id = "LOAD-CERTIFICATE-001"
+exactness_object = "feasible_set"
+preservation_dimensions = ['terminal_behavior', 'decision']
+chapter = "docs/src/foundations/load-models-and-decision-dependence.md"
+claim_text = "For the same scalar constant-power fixture, the Banach fixed-point argument for V -> V0 - z conj(lambda s)/conj(V) on a disc |V - V0| <= r is a self-map and a contraction for some r in (0, V0) exactly when 4 lambda |z||s| < V0^2, that is below lambda_c = 1.4962, while roots exist up to the nose lambda* = 1.7915. Between the two, a high-voltage root exists that the certificate does not certify, so a failed certificate is inconclusive. Where it holds, the disc of radius V0/2 contains exactly one root, the high-voltage one, and excludes the low-voltage root."
+status = "established_result"
+claim_type = "theorem"
+verification = "self-checked"
+evidence_type = "closed_form_banach_threshold_against_exact_roots"
+citation_keys = ["Bolognani2016", "Bernstein2018"]
+model_scope = "scalar two-bus constant-power current balance with fixed source voltage; the certificate family is the Banach self-map and contraction bound on discs centered at the source voltage"
+assumptions = "fixed source voltage; constant-power demand; the bound uses |V| >= V0 - r on the disc; the low-root exclusion follows from |V_low|^2 <= |z||s| lambda < V0^2/4 when the certificate holds"
+reviewer = ""
+review_date = ""
+unresolved_issue = "Multiphase, meshed and ZIP generalizations (for example Bernstein et al. 2018) have their own, generally conservative thresholds; how often they hold at heavily loaded OPF optima is not measured here. Independent scientific review remains pending."

@@ -6,13 +6,13 @@ These are registry counts and audit queues, not newly measured scientific result
 
 | Inventory | Count |
 |---|---:|
-| Claims | 124 |
+| Claims | 126 |
 | Claim verification: `externally-reviewed` | 0 |
 | Claim verification: `independently-implemented` | 6 |
-| Claim verification: `self-checked` | 118 |
-| PSK records | 19 |
-| Stable misconception IDs | 38 |
-| Misconception IDs with a PSK link | 19 |
+| Claim verification: `self-checked` | 120 |
+| PSK records | 21 |
+| Stable misconception IDs | 40 |
+| Misconception IDs with a PSK link | 21 |
 | Misconception IDs without a PSK link | 19 |
 | Full pinned package Finding registry | 383 |
 | Finding records in the curated executable export | 57 |
@@ -90,5 +90,5 @@ promote a finite numerical test into a general theorem through a status label.
 
 - BMOPFTools revision: `dfb8937e0c343e3fa5e6c2b8901401d29c4cbefe`
 - Finding registry SHA-256: `e8d4a76ee90d8210df3c871fb48732086a5c4182a98cd6c0218cf19c579f48ee`
-- Federated pair SHA-256: `e4841896a7a1f8f6d3d81899cd0a62b0e9f36427b37c2f73c22072d5d7509753`
+- Federated pair SHA-256: `31c778f67b06570b8ea735c9d3c420b7bac8d480ee2ca0472aee1bad6a388207`
 - [Machine-readable inventory and source hashes](delivery-inventory.json)

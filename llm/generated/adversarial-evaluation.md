@@ -14,14 +14,14 @@ Recall is averaged over the 35 cases with target evidence; empty target sets are
 | Unsupported-query abstention | 100.0% | yes |
 | Unqualified-query status accuracy | 100.0% | yes |
 | False qualification on unqualified queries | 0/25 (0.0%) | covered by status gate |
-| Hybrid retrieval recall@10 | 39.7% | diagnostic |
-| Graph retrieval recall@10 | 59.5% | diagnostic |
+| Hybrid retrieval recall@10 | 39.2% | diagnostic |
+| Graph retrieval recall@10 | 61.1% | diagnostic |
 
 | Case | Expected status | Observed status | Hybrid recall@10 | Graph recall@10 | Contract complete |
 | --- | --- | --- | ---: | ---: | --- |
 | `ADV-YSPLIT-TYPO` | `qualified` | `qualified` | 33.3% | 83.3% | yes |
 | `ADV-YSPLIT-SYNONYM` | `qualified` | `qualified` | 50.0% | 83.3% | yes |
-| `ADV-PARALLEL-ABBREVIATION` | `qualified` | `qualified` | 50.0% | 50.0% | yes |
+| `ADV-PARALLEL-ABBREVIATION` | `qualified` | `qualified` | 33.3% | 50.0% | yes |
 | `ADV-KRON-SYNONYM` | `qualified` | `qualified` | 20.0% | 100.0% | yes |
 | `ADV-GRAPH-API` | `qualified` | `qualified` | 40.0% | 100.0% | yes |
 | `ADV-GROUND-ABBREVIATION` | `qualified` | `qualified` | 75.0% | 25.0% | yes |
@@ -33,11 +33,11 @@ Recall is averaged over the 35 cases with target evidence; empty target sets are
 | `ADV-ZERO-VOLTAGE-IMBALANCE` | `qualified` | `qualified` | 66.7% | 100.0% | yes |
 | `ADV-ZERO-NEUTRAL-RESIDUAL` | `qualified` | `qualified` | 33.3% | 33.3% | yes |
 | `ADV-KCL-ALL-VOLTAGES` | `qualified` | `qualified` | 33.3% | 100.0% | yes |
-| `ADV-IDEAL-SWITCH-SHARING` | `qualified` | `qualified` | 25.0% | 75.0% | yes |
+| `ADV-IDEAL-SWITCH-SHARING` | `qualified` | `qualified` | 25.0% | 25.0% | yes |
 | `ADV-TINY-RESISTANCE-SHARING` | `qualified` | `qualified` | 25.0% | 50.0% | yes |
 | `ADV-IDEAL-CURRENT-LIMIT` | `qualified` | `qualified` | 25.0% | 25.0% | yes |
 | `ADV-PARAMETER-REUSE` | `qualified` | `qualified` | 25.0% | 75.0% | yes |
-| `ADV-DELTA-COIL-CIRCULATION` | `qualified` | `qualified` | 75.0% | 75.0% | yes |
+| `ADV-DELTA-COIL-CIRCULATION` | `qualified` | `qualified` | 75.0% | 100.0% | yes |
 | `ADV-DELTA-INRUSH-BOUNDARY` | `under_retrieved` | `under_retrieved` | — | — | — |
 | `ADV-DELTA-COIL-TRANSIENT-BOUNDARY` | `under_retrieved` | `under_retrieved` | — | — | — |
 | `ADV-DELTA-EXACT-PHRASE-TRANSIENT` | `under_retrieved` | `under_retrieved` | — | — | — |
@@ -62,9 +62,9 @@ Recall is averaged over the 35 cases with target evidence; empty target sets are
 | `ADV-DELTA-INJECTION-AMBIGUOUS` | `under_retrieved` | `under_retrieved` | — | — | — |
 | `ADV-DELTA-VOLTAGE-AMBIGUOUS` | `under_retrieved` | `under_retrieved` | — | — | — |
 | `ADV-DELTA-NOMINAL-OPERATING-POINT` | `under_retrieved` | `under_retrieved` | — | — | — |
-| `ADV-DELTA-VOLTAGE-BASE` | `qualified` | `qualified` | 40.0% | 0.0% | yes |
+| `ADV-DELTA-VOLTAGE-BASE` | `qualified` | `qualified` | 40.0% | 40.0% | yes |
 | `ADV-DELTA-VNOM` | `qualified` | `qualified` | 40.0% | 40.0% | yes |
-| `ADV-DELTA-BASE-WITH-INCIDENCE` | `qualified` | `qualified` | 40.0% | 0.0% | yes |
+| `ADV-DELTA-BASE-WITH-INCIDENCE` | `qualified` | `qualified` | 40.0% | 40.0% | yes |
 | `ADV-VUF-ZERO-RATIO-DOMAIN` | `qualified` | `qualified` | 33.3% | 66.7% | yes |
 | `ADV-DELTA-GENERATOR-COIL-LIMITS` | `qualified` | `qualified` | 75.0% | 75.0% | yes |
 | `ADV-SOLVER-LABEL-PHYSICAL-TOLERANCE` | `qualified` | `qualified` | 25.0% | 25.0% | yes |
