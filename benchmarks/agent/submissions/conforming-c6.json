@@ -43,7 +43,7 @@
   ],
   "condition_id": "C6_NEGATIVE_KNOWLEDGE",
   "provenance": {
-    "bmopftools_executable_corpus_sha256": "99eaca7aed18f194925611e2c9827a1b02ee3a5a0bfbea9245f0b17b8d3895db",
+    "bmopftools_executable_corpus_sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce",
     "book_llm_corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
     "federated_pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0"
   },

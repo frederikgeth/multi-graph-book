@@ -9,10 +9,10 @@
       "recipe": 6
     },
     "finding_registry": {
-      "finding_count": 383,
-      "sha256": "e8d4a76ee90d8210df3c871fb48732086a5c4182a98cd6c0218cf19c579f48ee"
+      "finding_count": 475,
+      "sha256": "8d8194ef89833d1b39198e0d29012ffb498c272c625eb9da6d6f53dcb2af280e"
     },
-    "revision": "dfb8937e0c343e3fa5e6c2b8901401d29c4cbefe"
+    "revision": "5af5f0c8303d760e81ab9ecd934d9e7e1bc58ea6"
   },
   "claims": {
     "established_without_citation_keys": [
@@ -175,11 +175,11 @@
       "zero-parameter-means-absent-term"
     ]
   },
-  "pair_sha256": "31c778f67b06570b8ea735c9d3c420b7bac8d480ee2ca0472aee1bad6a388207",
+  "pair_sha256": "29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d",
   "schema_version": "1.0.0",
   "source_sha256": {
     "claims/claims.toml": "28d99a8c55365d5d799c0b8ced6811bff8c14d68df45a2830891bdcf23b28039",
-    "generated/federated-knowledge-pair-manifest.json": "654b5511155c66c002a08ea8fa1de57124e6d685033eff866c4a72bebc46bfd5",
+    "generated/federated-knowledge-pair-manifest.json": "61750d4eff39bb6608b8b0f0f5a32320c33ce02915ba64c21d34c808dcfdd022",
     "knowledge/psk.toml": "79588c923aa9d543736334e65cc398bb678b17bbe92859a397edf0cc1b8f915d",
     "llm/misconceptions.toml": "4e24a926647f5691d3633cafef1716f9684f0e2e330314efb6ef3a8cbf454373"
   }

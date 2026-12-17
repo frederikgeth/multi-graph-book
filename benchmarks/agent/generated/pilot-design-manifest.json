@@ -1,6 +1,6 @@
 {
   "benchmark_id": "ABENCH-PARALLEL-LIMITS-001",
-  "benchmark_manifest_sha256": "b517ca4037659a7decd20d2add46ae2e302c42a60428b4099a07eb79031cbec7",
+  "benchmark_manifest_sha256": "9c7e2d64accfc2127bbc54f809bcafe2c17841146460f2167ba5069aa41e7340",
   "dry_run_status": "synthetic_dry_run_harness_only_not_agent_results",
   "human_review_gate": "reviewed_changes_required_before_preregistration_or_execution",
   "local_sources": [
@@ -26,7 +26,7 @@
     },
     {
       "path": "benchmarks/agent/pilot/dry-runs/conforming-c6-run.json",
-      "sha256": "95c1d97ff83eaea1ab9f7f883ba0b8e1f093a5580efb13ca223cca8d7dc4b9d3"
+      "sha256": "20d20009fefd3665ec70a676ac71eb901e249599fab0374bbe95dacaeb97b277"
     },
     {
       "path": "benchmarks/agent/pilot/dry-runs/unsafe-c0-run.json",
@@ -40,37 +40,37 @@
   "pilot_id": "APILOT-PARALLEL-LIMITS-001",
   "pilot_schema_sha256": "840f5324b0f127a153b155545c6a1ebc1eab2b198b05a4df6a7e07f83201066e",
   "provenance": {
-    "bmopftools_executable_corpus_sha256": "99eaca7aed18f194925611e2c9827a1b02ee3a5a0bfbea9245f0b17b8d3895db",
-    "bmopftools_manifest_sha256": "9c9ef6387ae6ec77fb21a8bab6d473d1162eeb5a5c5409b30f27125f30f8dfc5",
+    "bmopftools_executable_corpus_sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce",
+    "bmopftools_manifest_sha256": "eb73908b7db99c191877df53957d0f86ce7a010fb6dfb316352a517e80888559",
     "book_llm_corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
     "federated_pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-    "federated_pair_sha256": "31c778f67b06570b8ea735c9d3c420b7bac8d480ee2ca0472aee1bad6a388207"
+    "federated_pair_sha256": "29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d"
   },
   "resource_sources": {
     "BMOPFTools.jl": [
       {
         "path": "README.md",
-        "sha256": "d0831c385a7b9277f5c3cfd69033490953397ca1f9f50144ec10a4f9e1258cb5"
+        "sha256": "df1a4d6b2fc66573716c43395d82c06ee84255b6fdf31a527d5fdc537d175253"
       },
       {
         "path": "ARCHITECTURE.md",
-        "sha256": "1e19c3d8ee48eecb26b5263a6a481a24f6e654d2e0515ac3418f305424d78e45"
+        "sha256": "8af9e3a491e92657fb0d94ace121468645d3478f6e588a09b63f1d98d8644bee"
       },
       {
         "path": "docs/src/ai_assistants.md",
-        "sha256": "d41dbb5be55418a92be4b6502639758688f19215d03fb3ce00694e821ddd9ad9"
+        "sha256": "9e232a75e9ce674eb04ff1df80ce6ade0a84fecce2b130fdda664b2a5e0d3f9a"
       },
       {
         "path": "generated/executable_knowledge.jsonl",
-        "sha256": "99eaca7aed18f194925611e2c9827a1b02ee3a5a0bfbea9245f0b17b8d3895db"
+        "sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce"
       },
       {
         "path": "AGENTS.md",
-        "sha256": "148ab158c4c4d28fbf574a2cd7e45577c2467e198727d1aad76418fe5027f9b8"
+        "sha256": "f12e5858de0f02f46feeed9d43afde050194ccd478affc3e3ec3887896f0b62b"
       },
       {
         "path": "recipes/parallel_member_limits/metadata.toml",
-        "sha256": "13fd52da92d1f98a458a6cc5f71821de1fc175a8ac44186cd14f8bf935a64072"
+        "sha256": "f889f3ab17b10520a34eadade7cc62ff3297ac7b6951db88663b99e411ea6099"
       },
       {
         "path": "recipes/parallel_member_limits/README.md",
@@ -90,7 +90,7 @@
       },
       {
         "path": "scripts/bmopf_mcp.jl",
-        "sha256": "4b89028c1486855fa0c8d07bc2ef6fd49659cc260318953f0d961c7888f506cd"
+        "sha256": "434171e26f4d273c463d8b11f0c5ce25c6e1f08b8405274fa2b085297f51df86"
       }
     ],
     "multi-graph-book": [

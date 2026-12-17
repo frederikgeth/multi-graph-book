@@ -14,7 +14,7 @@ These are registry counts and audit queues, not newly measured scientific result
 | Stable misconception IDs | 40 |
 | Misconception IDs with a PSK link | 21 |
 | Misconception IDs without a PSK link | 19 |
-| Full pinned package Finding registry | 383 |
+| Full pinned package Finding registry | 475 |
 | Finding records in the curated executable export | 57 |
 
 The full Finding catalogue and the curated executable export have different scopes.
@@ -88,7 +88,7 @@ promote a finite numerical test into a general theorem through a status label.
 
 ## Pinned source identity
 
-- BMOPFTools revision: `dfb8937e0c343e3fa5e6c2b8901401d29c4cbefe`
-- Finding registry SHA-256: `e8d4a76ee90d8210df3c871fb48732086a5c4182a98cd6c0218cf19c579f48ee`
-- Federated pair SHA-256: `31c778f67b06570b8ea735c9d3c420b7bac8d480ee2ca0472aee1bad6a388207`
+- BMOPFTools revision: `5af5f0c8303d760e81ab9ecd934d9e7e1bc58ea6`
+- Finding registry SHA-256: `8d8194ef89833d1b39198e0d29012ffb498c272c625eb9da6d6f53dcb2af280e`
+- Federated pair SHA-256: `29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d`
 - [Machine-readable inventory and source hashes](delivery-inventory.json)
