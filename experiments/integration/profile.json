@@ -1,11 +1,11 @@
 {
   "environment_sha256": {
-    "Manifest.toml": "b3aeda6253f42c02d1de5141f8f749907446fd732399aadb3a8b2f089e14c656",
-    "Project.toml": "8eff3f4a144040d15666d16b0f79e497de3ae50fa4dc87fac3d678d54b1fd94a"
+    "Manifest.toml": "6f9b91d291790f0a4764b1d7dda3012cdd672edd0d8b8c9569d3aaccd5dd23cc",
+    "Project.toml": "22dba3baad215ffb868ba9f7a50424b47a71281d8b977afcd26c268ee1977bff"
   },
-  "git_tree_sha1": "ef83599aca75d9cee74ec933a86d92e92b69037a",
+  "git_tree_sha1": "e64c559905754d0bcf2562070fbaeb35e0b629cd",
   "julia_version": "1.12.6",
   "repository": "frederikgeth/BMOPFTools.jl",
-  "revision": "5af5f0c8303d760e81ab9ecd934d9e7e1bc58ea6",
+  "revision": "a7b00f37b314e0b07e6ee59dedbef1ed46ed1790",
   "schema_version": "1.0.0"
 }
