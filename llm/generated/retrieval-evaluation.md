@@ -4,7 +4,7 @@
 
 **Status:** `pass`<br>
 **Corpus:** `multi-graph-book-mgb-2026-08-17-internal-rc`<br>
-**Corpus hash:** `d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3`<br>
+**Corpus hash:** `3d6e8e5985234bb8f559723e22c0061d319b66619c1dc34d61f9b1310aee63c7`<br>
 **Cases:** 126
 
 This report separates ordinary lexical ranking from qualification-aware contract expansion.

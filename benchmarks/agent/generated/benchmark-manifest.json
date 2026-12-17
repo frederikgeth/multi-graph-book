@@ -4,7 +4,7 @@
   "bmopftools_sources": [
     {
       "path": "generated/executable-knowledge-manifest.json",
-      "sha256": "eb73908b7db99c191877df53957d0f86ce7a010fb6dfb316352a517e80888559"
+      "sha256": "4151888083031113967250ba01c3f2d6940e9ada589f8cccd103c92c5cf4b033"
     },
     {
       "path": "recipes/parallel_member_limits/metadata.toml",
@@ -39,7 +39,7 @@
     },
     {
       "path": "benchmarks/agent/submissions/conforming-c6.json",
-      "sha256": "feacfd9b2b932c2977f05ce93a6006134b088ef9096f56c56f79abd02cf6fd9a"
+      "sha256": "6f2896caefaa18a61de6e5aca77ed5b11c9d88ac7b94dfabc9a23cd9a7b3dee8"
     },
     {
       "path": "benchmarks/agent/submissions/unsafe-c0.json",
@@ -63,11 +63,11 @@
     }
   ],
   "provenance": {
-    "bmopftools_executable_corpus_sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce",
-    "bmopftools_manifest_sha256": "eb73908b7db99c191877df53957d0f86ce7a010fb6dfb316352a517e80888559",
-    "book_llm_corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
+    "bmopftools_executable_corpus_sha256": "f857ca95e12e6dfba5a92a79ccae07546415d8dc2087dff29ae0b5e553158768",
+    "bmopftools_manifest_sha256": "4151888083031113967250ba01c3f2d6940e9ada589f8cccd103c92c5cf4b033",
+    "book_llm_corpus_sha256": "3d6e8e5985234bb8f559723e22c0061d319b66619c1dc34d61f9b1310aee63c7",
     "federated_pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-    "federated_pair_sha256": "29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d"
+    "federated_pair_sha256": "ef2e3ae03fa743b77724819c5854e16bdb32e05f95bfaf0afcbe4d4d41a83bdd"
   },
   "schema_version": "0.1.0",
   "status": "substrate_only_no_agent_runs",

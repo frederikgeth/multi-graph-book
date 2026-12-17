@@ -43,8 +43,8 @@
   ],
   "condition_id": "C6_NEGATIVE_KNOWLEDGE",
   "provenance": {
-    "bmopftools_executable_corpus_sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce",
-    "book_llm_corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
+    "bmopftools_executable_corpus_sha256": "f857ca95e12e6dfba5a92a79ccae07546415d8dc2087dff29ae0b5e553158768",
+    "book_llm_corpus_sha256": "3d6e8e5985234bb8f559723e22c0061d319b66619c1dc34d61f9b1310aee63c7",
     "federated_pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0"
   },
   "run_id": "CONFORMANCE-CORRECT-001",
