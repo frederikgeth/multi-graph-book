@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import hashlib
 import json
 import re
@@ -18,6 +19,8 @@ SCIENTIFIC_MANIFEST = ROOT / "generated/scientific-knowledge-manifest.json"
 PAIR_MANIFEST = ROOT / "generated/federated-knowledge-pair-manifest.json"
 SHA256 = re.compile(r"^[0-9a-f]{64}$")
 SCHEMA_VERSION = "0.2.0"
+BMOPF_EXPORT_SCHEMA_VERSION = "0.7.0"
+BMOPF_FINDING_REGISTRY_SCHEMA_VERSION = "0.2.0"
 
 
 def canonical_json(value: object) -> str:
@@ -48,6 +51,44 @@ def book_identity() -> dict:
     }
 
 
+def record_seal(record: dict) -> str:
+    """Digest of a BMOPFTools export record over every field except source.sha256.
+
+    Since export schema 0.7.0 each record's source.sha256 seals the record's own
+    content instead of hashing shared source files.
+    """
+    unsealed = json.loads(json.dumps(record))
+    unsealed["source"].pop("sha256", None)
+    return sha256_bytes(canonical_json(unsealed).encode())
+
+
+def check_executable_records(executable: list[dict], manifest: dict) -> None:
+    """Check per-record seals and the manifest's ID lists against the corpus itself.
+
+    Schema 0.7.0 dropped the manifest's whole-corpus hash and record counts, so
+    the pair binds the corpus file by its own hash and derives counts from it.
+    """
+    record_ids = [item["record_id"] for item in executable]
+    if len(set(record_ids)) != len(record_ids):
+        raise ValueError("BMOPFTools executable record IDs are not unique")
+    for item in executable:
+        observed = item.get("source", {}).get("sha256", "")
+        if not SHA256.fullmatch(observed) or observed != record_seal(item):
+            raise ValueError(f"{item['record_id']}: BMOPFTools record seal differs from its content")
+    contract_ids = sorted(
+        item["contract_id"] for item in executable if item["record_type"] == "executable_contract"
+    )
+    if contract_ids != sorted(manifest["contract_ids"]):
+        raise ValueError("BMOPFTools manifest contract IDs differ from its executable corpus")
+    knowledge_ids = sorted({
+        knowledge_id
+        for item in executable if item["record_type"] == "executable_contract"
+        for knowledge_id in item["knowledge_ids"]
+    })
+    if knowledge_ids != sorted(manifest["knowledge_ids"]):
+        raise ValueError("BMOPFTools manifest knowledge IDs differ from its executable contracts")
+
+
 def bmopf_identity(root: Path) -> tuple[dict, dict[str, dict]]:
     profile = load_profile()
     validate_checkout(root, profile)
@@ -56,12 +97,21 @@ def bmopf_identity(root: Path) -> tuple[dict, dict[str, dict]]:
     manifest = json.loads(manifest_path.read_text())
     finding_path = root / "generated/finding-registry.json"
     findings = json.loads(finding_path.read_text())
+    if manifest.get("schema_version") != BMOPF_EXPORT_SCHEMA_VERSION:
+        raise ValueError(
+            f"BMOPFTools executable export schema {manifest.get('schema_version')} is not "
+            f"the supported {BMOPF_EXPORT_SCHEMA_VERSION}"
+        )
+    if findings.get("schema_version") != BMOPF_FINDING_REGISTRY_SCHEMA_VERSION:
+        raise ValueError(
+            f"BMOPFTools Finding registry schema {findings.get('schema_version')} is not "
+            f"the supported {BMOPF_FINDING_REGISTRY_SCHEMA_VERSION}"
+        )
     finding_codes = [item["code"] for item in findings["findings"]]
-    if len(set(finding_codes)) != len(finding_codes) or len(finding_codes) != findings["finding_count"]:
-        raise ValueError("BMOPFTools Finding registry count or code uniqueness is invalid")
+    if len(set(finding_codes)) != len(finding_codes):
+        raise ValueError("BMOPFTools Finding registry codes are not unique")
     executable = records(corpus_path)
-    if sha256_file(corpus_path) != manifest["corpus_sha256"]:
-        raise ValueError("BMOPFTools executable corpus hash differs from its manifest")
+    check_executable_records(executable, manifest)
     by_id = {item["record_id"]: item for item in executable}
     recipes_by_contract: dict[str, list[dict]] = {}
     property_suites_by_contract: dict[str, list[dict]] = {}
@@ -181,18 +231,18 @@ def bmopf_identity(root: Path) -> tuple[dict, dict[str, dict]]:
         "repository": "frederikgeth/BMOPFTools.jl",
         "revision": profile["revision"],
         "integration_profile_sha256": sha256_file(PROFILE),
-        "finding_registry": {"sha256": sha256_file(finding_path), "finding_count": findings["finding_count"]},
+        "finding_registry": {"sha256": sha256_file(finding_path), "finding_count": len(finding_codes)},
         "schema_version": manifest["schema_version"],
         "manifest_id": manifest["manifest_id"],
         "manifest_sha256": sha256_file(manifest_path),
-        "corpus_sha256": manifest["corpus_sha256"],
+        "corpus_sha256": sha256_file(corpus_path),
         "package": manifest["package"],
         "knowledge_ids": manifest["knowledge_ids"],
         "contract_ids": manifest["contract_ids"],
         "property_suite_ids": exported_property_suite_ids,
         "recipe_ids": exported_recipe_ids,
         "operation_recipes": sorted(operation_recipes, key=lambda value: value["recipe_id"]),
-        "record_counts": manifest["record_counts"],
+        "record_counts": dict(sorted(Counter(item["record_type"] for item in executable).items())),
     }
     return identity, links
 

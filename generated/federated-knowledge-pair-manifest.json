@@ -16,12 +16,12 @@
       "transformer_winding_convention_preservation",
       "unit_base_serialization_invariance"
     ],
-    "corpus_sha256": "99eaca7aed18f194925611e2c9827a1b02ee3a5a0bfbea9245f0b17b8d3895db",
+    "corpus_sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce",
     "finding_registry": {
-      "finding_count": 383,
-      "sha256": "e8d4a76ee90d8210df3c871fb48732086a5c4182a98cd6c0218cf19c579f48ee"
+      "finding_count": 475,
+      "sha256": "8d8194ef89833d1b39198e0d29012ffb498c272c625eb9da6d6f53dcb2af280e"
     },
-    "integration_profile_sha256": "df134496081ce41d71f84214f3577e3b0f972bb3158d64cbc2b51ccea7164604",
+    "integration_profile_sha256": "39b7779168c79c0c8cbe93761533801f6b346a7f6683a88334afd85fcab387ef",
     "knowledge_ids": [
       "PSK-000001",
       "PSK-000002",
@@ -39,7 +39,7 @@
       "PSK-000014"
     ],
     "manifest_id": "bmopftools-executable-knowledge-0.1.0",
-    "manifest_sha256": "9c9ef6387ae6ec77fb21a8bab6d473d1162eeb5a5c5409b30f27125f30f8dfc5",
+    "manifest_sha256": "eb73908b7db99c191877df53957d0f86ce7a010fb6dfb316352a517e80888559",
     "operation_recipes": [
       {
         "command": "julia --startup-file=no --project=. recipes/analyze_case/recipe.jl",
@@ -52,7 +52,7 @@
         "knowledge_ids": [],
         "operation": "analyze_case",
         "recipe_id": "analyze_case",
-        "source_sha256": "608306677db7ed59c2d50c92ccb9f50a846d6d1dbb1bb09a9007110858cf66f0"
+        "source_sha256": "4c3f7e5c9605f88b4bc0975e2ce462532852b3d66bd37c2d53bd3ba05d3f7fde"
       },
       {
         "command": "julia --startup-file=no --project=. recipes/explain_finding/recipe.jl",
@@ -63,7 +63,7 @@
         "knowledge_ids": [],
         "operation": "explain_finding",
         "recipe_id": "explain_finding",
-        "source_sha256": "07f5f11f3d9998e72d3d7e3d452310ff9bcf528bb8c4eba2c8c92e44202de771"
+        "source_sha256": "dc13e4d410da18266f95d45a162ab513b42a1cc86b45f27fe7f224cb8b1aff92"
       },
       {
         "command": "julia --startup-file=no --project=. recipes/parse_case/recipe.jl",
@@ -74,7 +74,7 @@
         "knowledge_ids": [],
         "operation": "parse_case",
         "recipe_id": "parse_case",
-        "source_sha256": "0b6d6f8084c107381971e5138a3c8e85800249d48603d9354c74ce27189a90df"
+        "source_sha256": "b93be8b95f4914b1dd1896c71bd8d5c014a7d9c4440d5b97fb053e18f1381a42"
       },
       {
         "command": "julia --startup-file=no --project=. recipes/verify_solution/recipe.jl",
@@ -85,7 +85,7 @@
         "knowledge_ids": [],
         "operation": "verify_solution",
         "recipe_id": "verify_solution",
-        "source_sha256": "3b353a291ef8fe5baa74142beeca817f57878f09437d947eb87c084819b119cd"
+        "source_sha256": "753d4dbb36bd7eddbc711e736d1cf4efee1491bcab04b2766f37cf5824b7909c"
       }
     ],
     "package": {
@@ -113,8 +113,8 @@
       "recipe": 6
     },
     "repository": "frederikgeth/BMOPFTools.jl",
-    "revision": "dfb8937e0c343e3fa5e6c2b8901401d29c4cbefe",
-    "schema_version": "0.6.0"
+    "revision": "5af5f0c8303d760e81ab9ecd934d9e7e1bc58ea6",
+    "schema_version": "0.7.0"
   },
   "book": {
     "corpus_sha256": "227f43d51e84e2a54f731a56c27df9b85d42d08fc9fff65ccb3ff4efa98d3cac",
@@ -177,10 +177,10 @@
               "expected_status": "failed",
               "operation": "check_contract",
               "recipe_id": "parallel_member_limits",
-              "source_sha256": "5fe979caf83dbf8895f1c4d3fff1bdf42815b02b67dcc99b5ba80d27836ddd6e"
+              "source_sha256": "960c690e881f48d298074632104a1e86f03eccdee5f273b8b96c2041d5b0a734"
             }
           ],
-          "source_sha256": "b7671a8abda8f6a3d56bb598bd9cd2e1404b05cdec320ff6ce3e68edd3277215"
+          "source_sha256": "640db5c287ab1c3d9079dc50f51cc5d2b4e92351a45f1d31e5352dcfeb50c7d4"
         }
       ],
       "implementation_status": "implemented",
@@ -212,10 +212,10 @@
               "expected_status": "failed",
               "operation": "check_contract",
               "recipe_id": "neutral_ground_reference",
-              "source_sha256": "ffbcd99f6dca37e4471da1ff96412be792886dd5c151735e8e20ff2f1bbe2fd9"
+              "source_sha256": "8cb8e80b438745f6dd9081917e931163c15b826a682a27b4b0b77243e4052dd0"
             }
           ],
-          "source_sha256": "74609e12e44640b7efaaccee569cd855cb0878787fe189e3115420a4dba8e141"
+          "source_sha256": "5f253e13fa5369b823895a37c9c75d9b0e4a37dfd3e00f737442341681302a8c"
         }
       ],
       "implementation_status": "implemented",
@@ -236,7 +236,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "b615531e4a3e51ee652aaa5933a6caab943259688966c6b1c3df56c939dca1bb"
+          "source_sha256": "63b2533bdec6ca08ecc7cea12ef47a7ef2eb08ed02e147ca2a53999d22de8e99"
         }
       ],
       "implementation_status": "implemented",
@@ -257,7 +257,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "3d338bb49036238b5daef65dd78653ab77bdda1a37f8659d6487d18df96846a7"
+          "source_sha256": "bd75c11453cf4bd3aafe4b123e53fd0d334c0c31d7c7ab113449b3774c83cda8"
         }
       ],
       "implementation_status": "implemented",
@@ -278,7 +278,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "b7671a8abda8f6a3d56bb598bd9cd2e1404b05cdec320ff6ce3e68edd3277215"
+          "source_sha256": "ac989ed9e717d4b1795a23f7af8e00eae037fae703c5927015aceb45495d7501"
         }
       ],
       "implementation_status": "implemented",
@@ -300,7 +300,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "0ce74f05f14c2f6624faad370947311af9233100916161f86495138d9832b115"
+          "source_sha256": "9aeca69961b086e7e27236ed9ac2d972aa7b9926eb3c777dc4d10c283d2a25f3"
         }
       ],
       "implementation_status": "implemented",
@@ -322,7 +322,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "e8ddae8afb9afc66bdc8ef4916869bd46804f3713e22f74129fe1efa2d844b4c"
+          "source_sha256": "71f85a841ce1e88e581eb5241f5457db2f566ed3f2fc1b2bb386d3c47e275bc1"
         }
       ],
       "implementation_status": "implemented",
@@ -345,7 +345,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "b230c4f49d91b782f757a448d47bcfacc95c27591428ae89174b817b1573876b"
+          "source_sha256": "95363e4187c91d7ce6b8c982eb8bc62d98dac2eaa30f069040fe1e544cabf350"
         }
       ],
       "implementation_status": "implemented",
@@ -368,7 +368,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "5332127f661d92aefba77723cc52988d14132bc66f0c755066a904e98237150e"
+          "source_sha256": "ca2c3fccd764ace2b7d5eb0996ef8d5e4bba9e3a7b9a7e4ca2c33874ce7f6d18"
         }
       ],
       "implementation_status": "implemented",
@@ -391,7 +391,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "b7671a8abda8f6a3d56bb598bd9cd2e1404b05cdec320ff6ce3e68edd3277215"
+          "source_sha256": "2ecdcaf2321d234fded4f915d3033572ff5c3fbf0299b3f7e55fc9a705b11542"
         }
       ],
       "implementation_status": "implemented",
@@ -413,7 +413,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "b7671a8abda8f6a3d56bb598bd9cd2e1404b05cdec320ff6ce3e68edd3277215"
+          "source_sha256": "8678a7ca9efb8c793e9da357e2a09b22d4d346e4bc00a2dfc611898c45ad03b3"
         }
       ],
       "implementation_status": "implemented",
@@ -462,11 +462,11 @@
               "property_suite_id": "terminal_permutation_seeded_properties",
               "seed": "0x6d5a56da4b9c2f17",
               "seed_algorithm": "splitmix64-v1",
-              "source_sha256": "ff71509825ba1a28d5980b7c2d80ef1442bc8bdf3005426d12690777a9452b4f"
+              "source_sha256": "92d12cbb099aa91e1afd7a77e9c47be1f797c32aa0c661f7f13b582cc3c56877"
             }
           ],
           "recipes": [],
-          "source_sha256": "397abb95e08f652ad47311598216233264f22d00c1b354e264ad922abb582881"
+          "source_sha256": "b0d2b604b35ba6b871cb8a85bd1dcef748c68661c24f435263e3d30436c887d1"
         }
       ],
       "implementation_status": "implemented",
@@ -488,7 +488,7 @@
           ],
           "property_suites": [],
           "recipes": [],
-          "source_sha256": "6f2dc0911a0a49715e221cf45e65617a3713fd7e6420dbe67632bc5a5f3e26cb"
+          "source_sha256": "2a8cfa66b0f36066859f11a487d1de4c4627e63b6d62d88fb1567bf0241dd70a"
         }
       ],
       "implementation_status": "implemented",
@@ -542,11 +542,11 @@
               "property_suite_id": "unit_base_serialization_seeded_properties",
               "seed": "0x4f1bbcdc6762c7a9",
               "seed_algorithm": "splitmix64-v1",
-              "source_sha256": "33a07ad38116acb243c3789b5bea8b3d8f384a1a1d2f13c7440cca9cbefd2842"
+              "source_sha256": "47d33e10e1e0db9e6676d5607a8ed935670c0cd08312ceadb52987b5c29a9988"
             }
           ],
           "recipes": [],
-          "source_sha256": "1fc4f456d50fab4571af247bb5a44d9b2ddbb3fb56f1a811ef03e8fb8d4db09e"
+          "source_sha256": "c5c55969c3328946178aa030abda0820d7a2ec76075342a5906702ca798ce8d9"
         }
       ],
       "implementation_status": "implemented",
@@ -589,6 +589,6 @@
     }
   },
   "pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-  "pair_sha256": "31c778f67b06570b8ea735c9d3c420b7bac8d480ee2ca0472aee1bad6a388207",
+  "pair_sha256": "29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d",
   "schema_version": "0.2.0"
 }

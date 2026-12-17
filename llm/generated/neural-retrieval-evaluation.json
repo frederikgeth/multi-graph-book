@@ -2756,7 +2756,7 @@
     }
   ],
   "compatibility": {
-    "archived_on": "2026-12-16",
+    "archived_on": "2026-12-17",
     "current_corpus_id": "multi-graph-book-mgb-2026-08-17-internal-rc",
     "current_corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
     "current_heldout_sha256": "171857dd883acf3ed9a091fac0e2e7485cbd13d5f0477a56af37d010cec16592",
