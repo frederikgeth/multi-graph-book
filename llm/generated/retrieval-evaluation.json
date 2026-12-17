@@ -8759,7 +8759,7 @@
   ],
   "corpus": {
     "corpus_id": "multi-graph-book-mgb-2026-08-17-internal-rc",
-    "corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
+    "corpus_sha256": "3d6e8e5985234bb8f559723e22c0061d319b66619c1dc34d61f9b1310aee63c7",
     "record_count": 1045,
     "release": {
       "external_reviewed_claims": 0,
@@ -10829,7 +10829,7 @@
         "case_id": "HOLDOUT-DECISION-STUDENT",
         "char_tfidf_complete_at_10": false,
         "char_tfidf_hits_at_10": 0,
-        "char_tfidf_mean_reciprocal_rank_at_20": 0.01,
+        "char_tfidf_mean_reciprocal_rank_at_20": 0.010526,
         "char_tfidf_recall_at_10": 0.0,
         "char_tfidf_recall_at_5": 0.0,
         "char_tfidf_top_10": [
@@ -11599,7 +11599,7 @@
       "char_tfidf": {
         "complete_at_10": 0.0,
         "complete_at_10_count": 0,
-        "mean_reciprocal_rank_at_20": 0.217911,
+        "mean_reciprocal_rank_at_20": 0.217927,
         "recall_at_10": 0.433333,
         "recall_at_5": 0.346128,
         "recall_expected_records_at_10": 180,

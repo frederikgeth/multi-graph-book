@@ -10,18 +10,19 @@
       "positive_sequence_collapse_applicability",
       "reference_singularity_validation",
       "solved_network_feasibility_validation",
+      "solved_point_operability",
       "state_dependent_equivalent_provenance",
       "terminal_permutation_invariance",
       "transformer_tap_domain_preservation",
       "transformer_winding_convention_preservation",
       "unit_base_serialization_invariance"
     ],
-    "corpus_sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce",
+    "corpus_sha256": "f857ca95e12e6dfba5a92a79ccae07546415d8dc2087dff29ae0b5e553158768",
     "finding_registry": {
       "finding_count": 475,
-      "sha256": "8d8194ef89833d1b39198e0d29012ffb498c272c625eb9da6d6f53dcb2af280e"
+      "sha256": "2aa755ed7c5c06d5b5b80e95db21bef3d94f63108e78e8702a73873e021c9331"
     },
-    "integration_profile_sha256": "39b7779168c79c0c8cbe93761533801f6b346a7f6683a88334afd85fcab387ef",
+    "integration_profile_sha256": "b0a9c742b10053af10b49daf22f35528065e2fd67a81f188a2be12b71fbc7b64",
     "knowledge_ids": [
       "PSK-000001",
       "PSK-000002",
@@ -36,10 +37,12 @@
       "PSK-000011",
       "PSK-000012",
       "PSK-000013",
-      "PSK-000014"
+      "PSK-000014",
+      "PSK-000020",
+      "PSK-000021"
     ],
     "manifest_id": "bmopftools-executable-knowledge-0.1.0",
-    "manifest_sha256": "eb73908b7db99c191877df53957d0f86ce7a010fb6dfb316352a517e80888559",
+    "manifest_sha256": "4151888083031113967250ba01c3f2d6940e9ada589f8cccd103c92c5cf4b033",
     "operation_recipes": [
       {
         "command": "julia --startup-file=no --project=. recipes/analyze_case/recipe.jl",
@@ -105,19 +108,19 @@
       "verify_solution"
     ],
     "record_counts": {
-      "api_operation": 14,
-      "executable_contract": 14,
-      "finding": 57,
-      "fixture": 14,
+      "api_operation": 15,
+      "executable_contract": 15,
+      "finding": 66,
+      "fixture": 15,
       "property_suite": 2,
       "recipe": 6
     },
     "repository": "frederikgeth/BMOPFTools.jl",
-    "revision": "5af5f0c8303d760e81ab9ecd934d9e7e1bc58ea6",
+    "revision": "a7b00f37b314e0b07e6ee59dedbef1ed46ed1790",
     "schema_version": "0.7.0"
   },
   "book": {
-    "corpus_sha256": "227f43d51e84e2a54f731a56c27df9b85d42d08fc9fff65ccb3ff4efa98d3cac",
+    "corpus_sha256": "d5d4cc9ff33f3a5e49fc1cd80cea2bd2cb2e698b3fd3bcb99ead1fcd82f70e7b",
     "knowledge_ids": [
       "PSK-000001",
       "PSK-000002",
@@ -141,7 +144,7 @@
       "PSK-000020",
       "PSK-000021"
     ],
-    "manifest_sha256": "c50523114cc3be7448cdffe24d0607cc1dd87d1b5cb55882c3730f772c23c877",
+    "manifest_sha256": "d5c885dc085ef69a85f48410928545a82c1f87c1862165cbe6018af690b095f3",
     "release": {
       "external_reviewed_claims": 0,
       "independent_human_double_coding": false,
@@ -578,17 +581,61 @@
       "repository": null
     },
     "PSK-000020": {
-      "contracts": [],
-      "implementation_status": "not_applicable",
-      "repository": null
+      "contracts": [
+        {
+          "contract_id": "solved_point_operability",
+          "entrypoint": "check_operability",
+          "finding_codes": [
+            "W.SOL.JACOBIAN_SINGULAR",
+            "W.SOL.JACOBIAN_NEAR_SINGULAR",
+            "I.SOL.OPERABILITY_LOCAL_REGULARITY",
+            "I.SOL.OPERABILITY_LOCAL_UNIQUENESS",
+            "I.SOL.OPERABILITY_NO_LOAD_CONNECTED",
+            "W.SOL.OPERABILITY_OUTSIDE_CERTIFIED_REGION",
+            "I.SOL.OPERABILITY_CERTIFICATE_INCONCLUSIVE",
+            "W.SOL.OPERABILITY_INDETERMINATE",
+            "I.SOL.OPERABILITY_NOT_APPLICABLE"
+          ],
+          "fixture_ids": [
+            "operability-low-voltage-root-001"
+          ],
+          "property_suites": [],
+          "recipes": [],
+          "source_sha256": "532a744080bd64aebe73c1816bf0a4672c90bb620e3686a217588a76db0524e9"
+        }
+      ],
+      "implementation_status": "implemented",
+      "repository": "frederikgeth/BMOPFTools.jl"
     },
     "PSK-000021": {
-      "contracts": [],
-      "implementation_status": "not_applicable",
-      "repository": null
+      "contracts": [
+        {
+          "contract_id": "solved_point_operability",
+          "entrypoint": "check_operability",
+          "finding_codes": [
+            "W.SOL.JACOBIAN_SINGULAR",
+            "W.SOL.JACOBIAN_NEAR_SINGULAR",
+            "I.SOL.OPERABILITY_LOCAL_REGULARITY",
+            "I.SOL.OPERABILITY_LOCAL_UNIQUENESS",
+            "I.SOL.OPERABILITY_NO_LOAD_CONNECTED",
+            "W.SOL.OPERABILITY_OUTSIDE_CERTIFIED_REGION",
+            "I.SOL.OPERABILITY_CERTIFICATE_INCONCLUSIVE",
+            "W.SOL.OPERABILITY_INDETERMINATE",
+            "I.SOL.OPERABILITY_NOT_APPLICABLE"
+          ],
+          "fixture_ids": [
+            "operability-low-voltage-root-001"
+          ],
+          "property_suites": [],
+          "recipes": [],
+          "source_sha256": "532a744080bd64aebe73c1816bf0a4672c90bb620e3686a217588a76db0524e9"
+        }
+      ],
+      "implementation_status": "implemented",
+      "repository": "frederikgeth/BMOPFTools.jl"
     }
   },
   "pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-  "pair_sha256": "29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d",
+  "pair_sha256": "ef2e3ae03fa743b77724819c5854e16bdb32e05f95bfaf0afcbe4d4d41a83bdd",
   "schema_version": "0.2.0"
 }

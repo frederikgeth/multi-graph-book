@@ -1,5 +1,5 @@
 {
-  "corpus_sha256": "227f43d51e84e2a54f731a56c27df9b85d42d08fc9fff65ccb3ff4efa98d3cac",
+  "corpus_sha256": "d5d4cc9ff33f3a5e49fc1cd80cea2bd2cb2e698b3fd3bcb99ead1fcd82f70e7b",
   "knowledge_ids": [
     "PSK-000001",
     "PSK-000002",
@@ -224,7 +224,7 @@
     },
     {
       "path": "knowledge/psk.toml",
-      "sha256": "79588c923aa9d543736334e65cc398bb678b17bbe92859a397edf0cc1b8f915d"
+      "sha256": "413afa8df7386ec24f946607e1d73ea133e9d353b59e6cc54b9ee542581e5d3e"
     },
     {
       "path": "llm/README.md",

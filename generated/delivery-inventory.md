@@ -15,7 +15,7 @@ These are registry counts and audit queues, not newly measured scientific result
 | Misconception IDs with a PSK link | 21 |
 | Misconception IDs without a PSK link | 19 |
 | Full pinned package Finding registry | 475 |
-| Finding records in the curated executable export | 57 |
+| Finding records in the curated executable export | 66 |
 
 The full Finding catalogue and the curated executable export have different scopes.
 A PSK link alone establishes neither an executable implementation nor independent review.
@@ -88,7 +88,7 @@ promote a finite numerical test into a general theorem through a status label.
 
 ## Pinned source identity
 
-- BMOPFTools revision: `5af5f0c8303d760e81ab9ecd934d9e7e1bc58ea6`
-- Finding registry SHA-256: `8d8194ef89833d1b39198e0d29012ffb498c272c625eb9da6d6f53dcb2af280e`
-- Federated pair SHA-256: `29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d`
+- BMOPFTools revision: `a7b00f37b314e0b07e6ee59dedbef1ed46ed1790`
+- Finding registry SHA-256: `2aa755ed7c5c06d5b5b80e95db21bef3d94f63108e78e8702a73873e021c9331`
+- Federated pair SHA-256: `ef2e3ae03fa743b77724819c5854e16bdb32e05f95bfaf0afcbe4d4d41a83bdd`
 - [Machine-readable inventory and source hashes](delivery-inventory.json)

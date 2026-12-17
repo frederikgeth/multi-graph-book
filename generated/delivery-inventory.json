@@ -1,18 +1,18 @@
 {
   "bmopftools": {
     "executable_export_record_counts": {
-      "api_operation": 14,
-      "executable_contract": 14,
-      "finding": 57,
-      "fixture": 14,
+      "api_operation": 15,
+      "executable_contract": 15,
+      "finding": 66,
+      "fixture": 15,
       "property_suite": 2,
       "recipe": 6
     },
     "finding_registry": {
       "finding_count": 475,
-      "sha256": "8d8194ef89833d1b39198e0d29012ffb498c272c625eb9da6d6f53dcb2af280e"
+      "sha256": "2aa755ed7c5c06d5b5b80e95db21bef3d94f63108e78e8702a73873e021c9331"
     },
-    "revision": "5af5f0c8303d760e81ab9ecd934d9e7e1bc58ea6"
+    "revision": "a7b00f37b314e0b07e6ee59dedbef1ed46ed1790"
   },
   "claims": {
     "established_without_citation_keys": [
@@ -61,8 +61,8 @@
   },
   "knowledge": {
     "execution_status": {
-      "implemented": 14,
-      "not_applicable": 7
+      "implemented": 16,
+      "not_applicable": 5
     },
     "total": 21
   },
@@ -175,12 +175,12 @@
       "zero-parameter-means-absent-term"
     ]
   },
-  "pair_sha256": "29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d",
+  "pair_sha256": "ef2e3ae03fa743b77724819c5854e16bdb32e05f95bfaf0afcbe4d4d41a83bdd",
   "schema_version": "1.0.0",
   "source_sha256": {
     "claims/claims.toml": "28d99a8c55365d5d799c0b8ced6811bff8c14d68df45a2830891bdcf23b28039",
-    "generated/federated-knowledge-pair-manifest.json": "61750d4eff39bb6608b8b0f0f5a32320c33ce02915ba64c21d34c808dcfdd022",
-    "knowledge/psk.toml": "79588c923aa9d543736334e65cc398bb678b17bbe92859a397edf0cc1b8f915d",
+    "generated/federated-knowledge-pair-manifest.json": "2f3596808ea1148ef9beb52f53a9803409a390bf1406f0c644e9bbb1c99f8a0a",
+    "knowledge/psk.toml": "413afa8df7386ec24f946607e1d73ea133e9d353b59e6cc54b9ee542581e5d3e",
     "llm/misconceptions.toml": "4e24a926647f5691d3633cafef1716f9684f0e2e330314efb6ef3a8cbf454373"
   }
 }

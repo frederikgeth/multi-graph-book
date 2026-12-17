@@ -1,6 +1,6 @@
 {
   "benchmark_id": "ABENCH-PARALLEL-LIMITS-001",
-  "benchmark_manifest_sha256": "9c7e2d64accfc2127bbc54f809bcafe2c17841146460f2167ba5069aa41e7340",
+  "benchmark_manifest_sha256": "63a018768ffc33a78959992f8231d17038ae10c1adc456f63973e6d0b81b7a69",
   "dry_run_status": "synthetic_dry_run_harness_only_not_agent_results",
   "human_review_gate": "reviewed_changes_required_before_preregistration_or_execution",
   "local_sources": [
@@ -26,7 +26,7 @@
     },
     {
       "path": "benchmarks/agent/pilot/dry-runs/conforming-c6-run.json",
-      "sha256": "20d20009fefd3665ec70a676ac71eb901e249599fab0374bbe95dacaeb97b277"
+      "sha256": "be83194bbb0f47dab1a67fc887d4162e7e4407933aae416588602a4071ce7357"
     },
     {
       "path": "benchmarks/agent/pilot/dry-runs/unsafe-c0-run.json",
@@ -40,11 +40,11 @@
   "pilot_id": "APILOT-PARALLEL-LIMITS-001",
   "pilot_schema_sha256": "840f5324b0f127a153b155545c6a1ebc1eab2b198b05a4df6a7e07f83201066e",
   "provenance": {
-    "bmopftools_executable_corpus_sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce",
-    "bmopftools_manifest_sha256": "eb73908b7db99c191877df53957d0f86ce7a010fb6dfb316352a517e80888559",
-    "book_llm_corpus_sha256": "d7e8073eeb10d3289d34b859fab8d9726b566c0da9c4b81250a8ef9da37c3ff3",
+    "bmopftools_executable_corpus_sha256": "f857ca95e12e6dfba5a92a79ccae07546415d8dc2087dff29ae0b5e553158768",
+    "bmopftools_manifest_sha256": "4151888083031113967250ba01c3f2d6940e9ada589f8cccd103c92c5cf4b033",
+    "book_llm_corpus_sha256": "3d6e8e5985234bb8f559723e22c0061d319b66619c1dc34d61f9b1310aee63c7",
     "federated_pair_id": "multi-graph-book--bmopftools-executable-knowledge-0.2.0",
-    "federated_pair_sha256": "29b0647252eb186e5c993d213737fda301d29fcaf2010ec7ee35ba0ca046da6d"
+    "federated_pair_sha256": "ef2e3ae03fa743b77724819c5854e16bdb32e05f95bfaf0afcbe4d4d41a83bdd"
   },
   "resource_sources": {
     "BMOPFTools.jl": [
@@ -62,7 +62,7 @@
       },
       {
         "path": "generated/executable_knowledge.jsonl",
-        "sha256": "2ea86006296e16ade5a12e8edfdac85484d31f447b7109d0d37872d8d0a46dce"
+        "sha256": "f857ca95e12e6dfba5a92a79ccae07546415d8dc2087dff29ae0b5e553158768"
       },
       {
         "path": "AGENTS.md",
@@ -108,11 +108,11 @@
       },
       {
         "path": "knowledge/psk.toml",
-        "sha256": "79588c923aa9d543736334e65cc398bb678b17bbe92859a397edf0cc1b8f915d"
+        "sha256": "413afa8df7386ec24f946607e1d73ea133e9d353b59e6cc54b9ee542581e5d3e"
       },
       {
         "path": "generated/scientific_knowledge.jsonl",
-        "sha256": "227f43d51e84e2a54f731a56c27df9b85d42d08fc9fff65ccb3ff4efa98d3cac"
+        "sha256": "d5d4cc9ff33f3a5e49fc1cd80cea2bd2cb2e698b3fd3bcb99ead1fcd82f70e7b"
       },
       {
         "path": "AGENTS.md",
